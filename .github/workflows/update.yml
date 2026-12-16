@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       # always start from the newest main, not the commit that queued this run,
       # so history pushed by the previous run is not lost
@@ -120,6 +120,14 @@ jobs:
         with:
           path: kuryente-watch
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # GitHub sometimes can't see the just-uploaded artifact yet: wait and try once more
+      - name: Wait before retrying deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       # mark the run red (GitHub emails the owner) when a source could not be read
