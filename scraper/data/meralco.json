@@ -1,0 +1,161 @@
+{
+  "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
+  "fetched_at": "2026-12-16T19:07:27+08:00",
+  "schedules": {
+    "maintenancesched1214-20-1": {
+      "id": "maintenancesched1214-20-1",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-20",
+      "region": "Laguna and Quezon Province",
+      "title": "December 20, 2026 - Laguna (San Pablo City Rizal And Nagcarlan) And Quezon Province (Candelaria)",
+      "city_slugs": [
+        "san-pablo",
+        "rizal",
+        "nagcarlan",
+        "candelaria"
+      ],
+      "windows": [
+        {
+          "label": "12:01–12:59 AM",
+          "start": "2026-12-20T00:01:00+08:00",
+          "end": "2026-12-20T00:59:00+08:00"
+        },
+        {
+          "label": "7:01–8:00 AM",
+          "start": "2026-12-20T07:01:00+08:00",
+          "end": "2026-12-20T08:00:00+08:00"
+        }
+      ],
+      "areas": [
+        {
+          "when": "BETWEEN 12:01AM AND 12:59AM AND THEN BETWEEN 7:01AM AND 8:00AM",
+          "circuit": "THE WHOLE OF CIRCUIT SAN PABLO II 42WJ; AND PORTION OF CIRCUIT SAN PABLO II 426WJ",
+          "text": [
+            "Portion of J. Rizal Ave. from Meralco – San Pablo II substation along Cosico Ave. to and including T. Azucena, Inocencio Barleta, Marciano Brion, Paseo De Escudero, Lauro Dizon, Artemio Fule, P. Zulueta, General Malvar, Andres Bonifacio, M. Basa, A. Flores, Lopez Jaena, Jacinto Zamora, Pedro Alcantara and A. Mabini Sts. in San Pablo City Proper, San Pablo City, Laguna.",
+            "Along A. Mabini St. from J. Rizal Ave. to and including Dolores Road in Bgys. Sta. Catalina, San Buenaventura, San Lorenzo, San Pedro, Dolores and San Lucas I & II in San Pablo City, Laguna.",
+            "Along Werner Schetelig Ave. and Nagcarlan – Rizal National Road from T. Azucena St. in San Pablo City Proper, San Pablo City, Laguna to and including the whole towns of Nagcarlan and Rizal, Laguna; Bgys. Sto. Angel, Sta. Isabel and Concepcion in San Pablo City, Laguna.",
+            "Portion of Maharlika Highway from Tiaong – Candelaria Municipal boundary to Tibangan Road including Bgys. Bukal Sur, Buenavista East, Buenavista West, Masin Norte, Masin Sur, Masalukot I - IV, Mayabobo, Malabanan Norte, Malabanan Sur and Poblacion in Candelaria, Quezon Province.",
+            "Portion of Rosario – San Juan – Candelaria Road from Maharlika Highway in Bgy. Malabanan Sur to and including Bgy. Manggalang – Bantilan in Sariaya, Quezon Province; Bgys. Sta. Catalina Norte, Sta. Catalina Sur, San Isidro and San Andres in Candelaria, Quezon Province."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Sta. Catalina",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "San Buenaventura",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "San Lorenzo",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "San Pedro",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "Dolores",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "San Lucas I",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "San Lucas II",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "Sto. Angel",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "Sta. Isabel",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "Concepcion",
+            "town": "San Pablo City"
+          },
+          {
+            "name": "Bukal Sur",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Buenavista East",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Buenavista West",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Masin Norte",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Masin Sur",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Masalukot I - IV",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Mayabobo",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Malabanan Norte",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Malabanan Sur",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Poblacion",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Manggalang – Bantilan",
+            "town": "Sariaya"
+          },
+          {
+            "name": "Sta. Catalina Norte",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Sta. Catalina Sur",
+            "town": "Candelaria"
+          },
+          {
+            "name": "San Isidro",
+            "town": "Candelaria"
+          },
+          {
+            "name": "San Andres",
+            "town": "Candelaria"
+          }
+        ],
+        "towns": [
+          "Nagcarlan",
+          "Rizal",
+          "San Pablo City"
+        ]
+      },
+      "reason": "Replacement of pole along Calauan – San Pablo Highway in Bgy. Imok, Calauan, Laguna.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-20-1",
+      "hash": "5120adeec945",
+      "changes": [],
+      "first_seen": "2026-12-16T18:58:25+08:00",
+      "last_seen": "2026-12-16T19:07:27+08:00",
+      "status": "listed"
+    }
+  }
+}

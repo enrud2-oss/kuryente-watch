@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuryente Watch</title>
+<meta name="claude:search" content="A prototype website that shows scheduled and rotational power interruptions in the Philippines by barangay, with a seven-day outage timeline, grid alert levels for Luzon, Visayas and Mindanao, community outage reports and alert sign-up. It also has a backup power calculator that leads to installer quotes, free and paid plans with GCash checkout, and a partner referral programme. Planned maintenance from the utility's official notices is loaded from a data file and marked as official; the rest is sample data. It resembles a brownout schedule tracker or load-shedding app, on a bright cobalt band with coral outage bars.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c0f1c);--ink:light-dark(#10131c,#eef0f7);--mute:light-dark(#596072,#a3a9bb);
+--line:light-dark(#e2e5ee,#262c44);--card:light-dark(#f3f5fb,#141a30);
+--band:light-dark(#1638e8,#142a9c);--bandink:#fff;--soft:light-dark(#dfe6ff,#1d2a66);
+--out:#ff4d3d;--plan:light-dark(#1638e8,#6f8bff);--yel:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand,.big{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:6px}
+h3{font-size:18px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.mute{color:var(--mute)}
+.small{font-size:13px}
+.blue{background:var(--band);color:var(--bandink)}
+.blue .mute{color:#c9d3ff}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:14px max(5vw,16px);background:var(--band);color:#fff;border-bottom:1px solid #ffffff2a}
+nav .brand{font-size:22px;font-weight:800;margin-right:auto;display:flex;gap:10px;align-items:center}
+nav a{text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+.hero{padding-top:28px}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:end}
+@media(max-width:860px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+label{font-weight:600;font-size:14px;display:block;margin-bottom:6px}
+input,select,textarea,button{font:inherit;font-size:16px}
+input,select,textarea{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+button{min-height:44px;padding:10px 18px;border-radius:10px;border:0;background:var(--out);color:#fff;font-weight:600;cursor:pointer}
+button.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+.pick{display:flex;gap:10px;margin-top:18px}
+.pick input{border:0;font-size:18px;font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{min-height:36px;padding:6px 12px;border-radius:99px;background:#ffffff22;color:inherit;border:1px solid #ffffff55;font-weight:500;font-size:14px}
+.chip[aria-pressed=true]{background:#fff;color:#10131c}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gridst{background:#ffffff18;border-radius:14px;padding:14px}
+.gridst b{display:block;font-family:Archivo;font-size:18px}
+.pill{display:inline-block;white-space:nowrap;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:700;margin-top:6px}
+.p-n{background:#ffffff;color:#10131c}.p-y{background:var(--yel);color:#10131c}.p-r{background:var(--out);color:#fff}
+.panel{background:var(--bg);color:var(--ink);border-radius:18px;padding:clamp(18px,3vw,30px);margin-top:28px;box-shadow:0 18px 40px #0a144a33}
+.next{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start;margin-bottom:22px}
+.big{font-size:clamp(30px,4.6vw,46px);font-weight:800}
+.big em{font-style:normal;color:var(--out)}
+.count{text-align:right}
+.count .big{color:var(--out)}
+.tl{display:grid;grid-template-columns:86px minmax(0,1fr);gap:6px 12px;align-items:center}
+.ticks{position:relative;height:18px;font-size:13px;color:var(--mute)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.day{font-size:14px;font-weight:600}
+.day.today{color:var(--out)}
+.bar{position:relative;height:30px;background:var(--card);border-radius:8px;overflow:hidden}
+.bar i{position:absolute;top:0;bottom:0;border-radius:6px}
+.bar .r{background:var(--out)}.bar .m{background:var(--plan)}
+.bar .u{background:repeating-linear-gradient(135deg,var(--ink) 0 6px,transparent 6px 11px);opacity:.55}
+.bar .now{width:2px;background:var(--ink);border-radius:0;z-index:2}
+.bar b{position:absolute;top:50%;transform:translateY(-50%);font-size:12px;color:#fff;font-weight:600;padding-left:6px;white-space:nowrap;pointer-events:none}
+.key{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:14px}
+.key span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px;background:var(--c)}
+.sample{font-size:13px;color:var(--mute);margin-top:10px}
+.sec{border-top:1px solid var(--line)}
+.head{display:flex;gap:16px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}
+.filters{display:flex;gap:10px;flex-wrap:wrap}
+.filters select,.filters input{width:auto;min-width:160px}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.mine td{background:light-dark(#fff4f2,#2a1618)}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:13px;font-weight:600;white-space:nowrap}
+.t-o{background:transparent;color:var(--ink);border:1px solid currentColor;text-decoration:none;margin-top:4px}
+.live{display:inline-block;margin-top:14px;padding:6px 12px;border-radius:99px;background:#fff;color:#10131c;font-weight:600;font-size:14px}
+.live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--out);margin-right:8px;vertical-align:1px}
+.t-r{background:var(--out);color:#fff}.t-m{background:var(--plan);color:#fff}.t-u{background:var(--ink);color:var(--bg)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:14px;align-content:start}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{display:flex;gap:8px;align-items:center;margin:0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-weight:500;cursor:pointer;min-height:44px}
+.seg input{width:auto;min-height:0}
+.seg label:has(input:checked){border-color:var(--out);background:light-dark(#fff4f2,#2a1618)}
+.msg{font-size:14px;padding:12px 14px;border-radius:10px;background:var(--card);display:none}
+.msg.on{display:block}
+.feed{list-style:none;padding:0;margin:0}
+.feed li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--out)}
+.dot.on{background:var(--plan)}
+.calc{background:var(--card);border-radius:18px;padding:clamp(18px,3vw,30px)}
+.dev{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:14px}
+.dev label{display:flex;gap:8px;align-items:center;margin:0;padding:10px 12px;border-radius:10px;background:var(--bg);font-weight:500;cursor:pointer;min-height:44px}
+.dev input{width:auto;min-height:0}
+.dev small{color:var(--mute);margin-left:auto}
+input[type=range]{padding:0;border:0;accent-color:var(--out)}
+.res{display:flex;gap:24px;flex-wrap:wrap;align-items:end;margin:18px 0}
+.res .big{color:var(--plan)}
+.exp{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.exp button{font-weight:500}
+.ptag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;background:var(--out);color:#fff;font-size:12px;font-weight:700}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}}
+.plan{background:var(--bg);color:var(--ink);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;border:3px solid transparent}
+.plan.hot{border-color:var(--out)}
+.plan .big{font-size:40px}
+.plan .big small{font-size:16px;font-weight:500;color:var(--mute)}
+.plan ul{margin:0;padding-left:20px;flex:1}
+.plan li{margin-bottom:6px}
+.plan button{width:100%}
+.plan button.ghost{color:var(--ink)}
+.life{display:flex;gap:20px;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-top:16px;padding:20px 24px;border-radius:18px;background:var(--yel);color:#10131c}
+.life .mute{color:#4a4520}
+.life div{flex:1 1 280px}
+#pricing .seg label{border-color:#ffffff55}
+#pricing .seg label:has(input:checked){background:#fff;color:#10131c;border-color:#fff}
+.dlg{position:fixed;inset:0;background:#0a0d1ccc;display:grid;place-items:center;padding:16px;z-index:9}
+.dlg[hidden]{display:none}
+.box{background:var(--bg);color:var(--ink);border-radius:18px;padding:24px;width:min(420px,100%)}
+.paym{display:grid;gap:10px}
+.gcash{background:#0a5cff}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;counter-increment:s}
+.steps li::before{content:counter(s);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--out);color:#fff;display:grid;place-items:center;font-weight:700;font-family:Archivo}
+footer{background:var(--band);color:#fff}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+footer h3{margin-bottom:8px}
+footer p,footer li{color:#d6ddff;font-size:15px}
+footer ul{margin:0;padding-left:18px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.stack tr{border-bottom:1px solid var(--line)}.tl{grid-template-columns:58px minmax(0,1fr)}.count{text-align:left}.next{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav aria-label="Main">
+  <span class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#ff4d3d"/><path d="M14.5 4 7.5 14.5h5L11 22l7.5-11h-5z" fill="#fff"/></svg>Kuryente Watch</span>
+  <a href="#schedule">Schedule</a><a href="#alerts">Alerts</a><a href="#backup">Backup power</a><a href="#pricing">Pricing</a><a href="#partners">Partners</a>
+</nav>
+
+<header class="band blue hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <h1>Brownouts near you, before they happen</h1>
+        <p class="mute" style="margin-top:12px;max-width:60ch">Planned maintenance, rotational brownouts and live reports from neighbours, by barangay, in one place.</p>
+        <p class="live" id="live" hidden></p>
+        <div class="pick">
+          <div style="flex:1">
+            <label for="area" class="mute" style="color:#c9d3ff">Your barangay</label>
+            <input id="area" list="areas" autocomplete="off" placeholder="Type a barangay or city">
+            <datalist id="areas"></datalist>
+          </div>
+        </div>
+        <div class="chips" id="saved" aria-label="Saved areas"></div>
+      </div>
+      <div>
+        <p class="small mute" style="margin-bottom:8px">Grid alert level today</p>
+        <div class="grid3" id="grid"></div>
+      </div>
+    </div>
+
+    <section class="panel" aria-labelledby="nextT">
+      <div class="next">
+        <div>
+          <p class="mute small" id="areaName"></p>
+          <p class="big" id="nextT"></p>
+          <p class="mute" id="nextD" style="margin-top:6px"></p>
+        </div>
+        <div class="count"><p class="mute small">Starts in</p><p class="big" id="cd"></p></div>
+      </div>
+      <div class="tl" id="tl"></div>
+      <div class="key">
+        <span style="--c:var(--out)">Rotational brownout</span>
+        <span style="--c:var(--plan)">Planned maintenance</span>
+        <span style="--c:repeating-linear-gradient(135deg,var(--ink) 0 4px,transparent 4px 7px)">Reported by residents</span>
+      </div>
+      <div class="exp">
+        <button type="button" class="ghost pro" data-plan="home">Add this week to my calendar <span class="ptag">Home</span></button>
+        <button type="button" class="ghost pro" data-plan="biz">Export 90-day history (CSV) <span class="ptag">Business</span></button>
+      </div>
+      <p class="sample" id="pnote">Prototype with sample schedules and alert levels. These are not real advisories.</p>
+    </section>
+  </div>
+</header>
+
+<section class="band" id="schedule">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>All interruptions this week</h2><p class="mute">From utility advisories and grid operator alerts. Your saved areas are highlighted.</p></div>
+      <div class="filters">
+        <select id="fReg" aria-label="Region"><option value="">All regions</option><option>Luzon</option><option>Visayas</option><option>Mindanao</option></select>
+        <select id="fType" aria-label="Type"><option value="">All types</option><option value="r">Rotational</option><option value="m">Maintenance</option><option value="u">Reported</option></select>
+        <input id="fQ" type="search" placeholder="Search area or street" aria-label="Search">
+      </div>
+    </div>
+    <div class="tbl"><table class="stack"><thead><tr><th>When</th><th>Area</th><th>Type</th><th>Utility</th><th>Details</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <p class="sample" id="rcount"></p>
+  </div>
+</section>
+
+<section class="band sec" id="report">
+  <div class="wrap two">
+    <div>
+      <h2>Power out right now?</h2>
+      <p class="mute" style="margin-bottom:18px">Tell your neighbours. Reports help others know if it's just their house or the whole street.</p>
+      <form id="rf">
+        <div class="row">
+          <div><label for="rArea">Barangay</label><select id="rArea"></select></div>
+          <div><label for="rStreet">Street or landmark</label><input id="rStreet" placeholder="e.g. near the chapel"></div>
+        </div>
+        <div><span class="mute small" style="display:block;margin-bottom:6px">Status</span>
+          <div class="seg"><label><input type="radio" name="rs" value="out" checked> No power</label><label><input type="radio" name="rs" value="on"> Power is back</label></div>
+        </div>
+        <div><button type="submit">Send report</button></div>
+        <p class="msg" id="rMsg" role="status"></p>
+      </form>
+    </div>
+    <div>
+      <h3 style="margin-bottom:6px">Latest reports</h3>
+      <ul class="feed" id="feed"></ul>
+      <p class="sample">Your reports are kept in this browser only. Other entries are sample data.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="alerts">
+  <div class="wrap two">
+    <div>
+      <h2>Get a heads-up before the lights go out</h2>
+      <p class="mute">Pick your areas and how you want to be told. We send one message when a schedule is posted and a reminder before it starts.</p>
+    </div>
+    <form id="af">
+      <div><span class="mute small" style="display:block;margin-bottom:6px">Areas</span><div class="chips" id="aAreas" style="margin-top:0"></div></div>
+      <div class="row">
+        <div><label for="aCh">Send to</label><select id="aCh"><option>Messenger (free, 1 area)</option><option>Email (free, 1 area)</option><option>SMS (Home plan)</option></select></div>
+        <div><label for="aLead">Reminder</label><select id="aLead"><option>1 hour before</option><option>3 hours before</option><option>The night before</option></select></div>
+      </div>
+      <div><label for="aTo">Mobile number or email</label><input id="aTo" placeholder="0917 555 0123"></div>
+      <div><button type="submit">Turn on alerts</button></div>
+      <p class="msg" id="aMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band sec" id="backup">
+  <div class="wrap">
+    <div class="head"><div><h2>How much backup power do you need?</h2><p class="mute">Tick what you want running during a brownout.</p></div></div>
+    <div class="calc">
+      <div class="dev" id="dev"></div>
+      <label for="hrs">Hours to cover: <span id="hrsV"></span></label>
+      <input type="range" id="hrs" min="1" max="12" step="1">
+      <div class="res">
+        <div><p class="mute small">You need about</p><p class="big" id="wh"></p></div>
+        <div><p class="mute small">Good fit</p><p style="font-weight:700;font-size:20px" id="fit"></p></div>
+      </div>
+      <form id="qf">
+        <h3>Get 3 quotes from installers near you</h3>
+        <div class="row">
+          <div><label for="qName">Name</label><input id="qName" autocomplete="name"></div>
+          <div><label for="qPhone">Mobile</label><input id="qPhone" inputmode="tel" placeholder="0917 555 0123"></div>
+        </div>
+        <div><button type="submit">Request quotes</button></div>
+        <p class="msg" id="qMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="band blue" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Checking is free. Always.</h2><p class="mute">Pay only when you want alerts on more areas, SMS, calendar sync or tools for your business.</p></div>
+      <div class="seg" role="radiogroup" aria-label="Billing">
+        <label><input type="radio" name="bill" value="m" checked> Monthly</label>
+        <label><input type="radio" name="bill" value="y"> Yearly, 2 months free</label>
+      </div>
+    </div>
+    <div class="plans" id="plans"></div>
+    <div class="life">
+      <div><h3>Founding member lifetime</h3><p class="mute">Home plan forever, one payment. Only for the first 200 members.</p></div>
+      <p class="big">₱1,999</p>
+      <button type="button" data-buy="life">Get lifetime</button>
+    </div>
+  </div>
+</section>
+
+<div class="dlg" id="pay" hidden>
+  <div class="box" role="dialog" aria-modal="true" aria-labelledby="payT">
+    <h3 id="payT"></h3>
+    <p class="mute" id="payP" style="margin:4px 0 16px"></p>
+    <div class="paym">
+      <button type="button" class="gcash" data-m="GCash">Pay with GCash</button>
+      <button type="button" class="ghost" data-m="Maya">Maya</button>
+      <button type="button" class="ghost" data-m="card">Credit or debit card</button>
+    </div>
+    <p class="msg" id="payMsg" role="status"></p>
+    <button type="button" class="ghost" id="payX" style="margin-top:14px">Close</button>
+  </div>
+</div>
+
+<section class="band" id="partners">
+  <div class="wrap two">
+    <div>
+      <h2>Earn 30% when your community signs up</h2>
+      <p class="mute" style="margin-bottom:20px">For electricians, solar installers, condo and subdivision admins, and anyone running a barangay Facebook page. You share your link, we pay you every month by GCash.</p>
+      <ol class="steps">
+        <li><b>Get your link</b><span class="mute">Sign up below. It takes a minute.</span></li>
+        <li><b>Share it</b><span class="mute">Post it when the next brownout schedule comes out.</span></li>
+        <li><b>Get paid monthly</b><span class="mute">30% of every payment, for 12 months, sent to your GCash.</span></li>
+      </ol>
+      <div class="calc" style="margin-top:22px">
+        <label for="refN">People who subscribe through you: <span id="refV"></span></label>
+        <input type="range" id="refN" min="5" max="300" step="5" value="40">
+        <div class="res" style="margin-bottom:0">
+          <div><p class="mute small">Home subscribers</p><p class="big" id="refHome"></p></div>
+          <div><p class="mute small">Plus 2 businesses</p><p class="big" id="refBiz"></p></div>
+        </div>
+        <p class="sample">Estimated per month at full price. Not a promise of earnings.</p>
+      </div>
+    </div>
+    <form id="pf">
+      <h3>Become a partner</h3>
+      <div><label for="pName">Name or page name</label><input id="pName"></div>
+      <div><label for="pType">I am a</label><select id="pType"><option>Electrician or solar installer</option><option>Condo or subdivision admin</option><option>Community page admin</option><option>Other</option></select></div>
+      <div><label for="pG">GCash number for payouts</label><input id="pG" inputmode="tel" placeholder="0917 555 0123"></div>
+      <div><button type="submit">Get my partner link</button></div>
+      <p class="msg" id="pMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap cols">
+    <div><h3>Kuryente Watch</h3><p>Every brownout schedule in the Philippines, by barangay. A prototype.</p></div>
+    <div><h3>Where the data comes from</h3><ul><li>Utility maintenance advisories</li><li>Grid operator alert notices</li><li>Reports from residents</li></ul></div>
+    <div><h3>Please note</h3><p>Schedules can change at short notice. Always check your utility's official announcement.</p></div>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const st={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+const U={VECO:'Visayan Electric',MECO:'Mactan Electric',MER:'Meralco',DLP:'Davao Light'};
+const A=[
+['lahug','Lahug','Cebu City','VECO','Visayas'],['apas','Apas','Cebu City','VECO','Visayas'],['banilad','Banilad','Cebu City','VECO','Visayas'],
+['guadalupe','Guadalupe','Cebu City','VECO','Visayas'],['mabolo','Mabolo','Cebu City','VECO','Visayas'],['talamban','Talamban','Cebu City','VECO','Visayas'],
+['subangdaku','Subangdaku','Mandaue City','VECO','Visayas'],['bakilid','Bakilid','Mandaue City','VECO','Visayas'],['tabunok','Tabunok','Talisay City','VECO','Visayas'],
+['pusok','Pusok','Lapu-Lapu City','MECO','Visayas'],['gunob','Gun-ob','Lapu-Lapu City','MECO','Visayas'],
+['diliman','Diliman','Quezon City','MER','Luzon'],['commonwealth','Commonwealth','Quezon City','MER','Luzon'],['poblacion','Poblacion','Makati','MER','Luzon'],
+['kapitolyo','Kapitolyo','Pasig','MER','Luzon'],['ugong','Ugong','Pasig','MER','Luzon'],
+['buhangin','Buhangin','Davao City','DLP','Mindanao'],['talomo','Talomo','Davao City','DLP','Mindanao']
+].map(([id,b,c,u,reg])=>({id,b,c,u,reg,name:b+', '+c}));
+const byId=Object.fromEntries(A.map(a=>[a.id,a]));
+
+// [area, type, day offset, start hour, hours, details]
+const E=[
+['lahug','r',0,18,1,'Group B rotation, grid red alert'],['lahug','m',2,8,6,'Line upgrading along Gorordo Ave'],['lahug','r',3,13,1,'Group B rotation'],['lahug','r',5,19,1,'Group B rotation'],
+['apas','r',0,19,1,'Group C rotation'],['apas','r',2,14,1,'Group C rotation'],['apas','r',4,18,1,'Group C rotation'],
+['banilad','m',1,9,4,'Pole replacement, A.S. Fortuna St'],['banilad','r',3,15,1,'Group A rotation'],
+['guadalupe','r',1,13,1,'Group A rotation'],['guadalupe','r',4,20,1,'Group A rotation'],
+['mabolo','u',0,10.5,1.5,'Several residents report no power'],['mabolo','r',2,19,1,'Group C rotation'],
+['talamban','m',6,7,8,'Substation maintenance'],['talamban','r',1,18,1,'Group B rotation'],
+['subangdaku','r',1,14,1,'Group D rotation'],['subangdaku','m',5,8,5,'Tree trimming near lines'],['bakilid','r',3,19,1,'Group D rotation'],
+['tabunok','r',2,13,2,'Group E rotation'],['tabunok','r',5,14,2,'Group E rotation'],
+['pusok','m',4,9,3,'Transformer replacement'],['gunob','r',1,19,1,'Load reduction order'],
+['diliman','m',3,22,6,'Overnight line reconductoring'],['commonwealth','m',6,9,4,'Pole relocation, road widening'],
+['poblacion','m',5,23,5,'Underground cable works'],['kapitolyo','u',0,8,1,'Residents report outage, now restored'],['ugong','m',2,10,3,'Meter centre upgrade'],
+['buhangin','m',1,8,5,'Line maintenance'],['buhangin','r',4,15,1,'Yellow alert load management'],['talomo','m',3,8,4,'Substation tie-in works']
+];
+const TN={r:'Rotational',m:'Maintenance',u:'Reported'};
+const GRID=[['Luzon','Normal','n'],['Visayas','Red alert','r'],['Mindanao','Yellow alert','y']];
+
+// everything is shown in Philippine time, whatever the viewer's clock says
+const mw=d=>new Date(d.toLocaleString('en-US',{timeZone:'Asia/Manila'}));
+let now=mw(new Date());
+const day0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+let ev=E.map(([a,t,d,s,h,x],i)=>{const st=new Date(day0);st.setDate(st.getDate()+d);st.setMinutes(s*60);const en=new Date(st.getTime()+h*36e5);return{i,a,t,d,s,h,x,st,en,off:0}}).sort((p,q)=>p.st-q.st);
+const fD=d=>d.toLocaleDateString('en-PH',{weekday:'short',day:'numeric',month:'short'});
+const fT=d=>d.toLocaleTimeString('en-PH',{hour:'numeric',minute:'2-digit'});
+
+let saved=st.get('kw.saved',['lahug']).filter(id=>byId[id]);
+if(!saved.length)saved=['lahug'];
+let cur=st.get('kw.cur',saved[0]);if(!byId[cur])cur=saved[0];
+
+function fillAreas(){
+  $('#areas').innerHTML=A.map(a=>`<option value="${esc(a.name)}">`).join('');
+  $('#rArea').innerHTML=A.map(a=>`<option value="${esc(a.id)}">${esc(a.name)}</option>`).join('');
+  $('#rArea').value=cur;
+}
+fillAreas();
+$('#grid').innerHTML=GRID.map(([g,l,c])=>`<div class="gridst"><b>${g}</b><span class="pill p-${c}">${l}</span></div>`).join('');
+
+function renderSaved(){
+  $('#saved').innerHTML=saved.map(id=>`<button type="button" class="chip" data-id="${id}" aria-pressed="${id===cur}">${byId[id].name}</button>`).join('')+
+    (saved.includes(cur)?'':`<button type="button" class="chip" id="addSave">+ Save ${byId[cur].b}</button>`);
+  $('#aAreas').innerHTML=saved.map(id=>`<span class="chip" style="background:var(--card);border-color:var(--line)">${byId[id].name} <button type="button" data-rm="${id}" aria-label="Remove ${byId[id].name}" style="min-height:0;padding:0 4px;background:none;color:inherit">×</button></span>`).join('')||'<span class="mute small">Save an area above first.</span>';
+}
+function renderArea(){
+  const a=byId[cur];$('#area').value='';$('#area').placeholder=a.name;
+  $('#areaName').textContent=a.name+' · '+U[a.u];
+  const mine=ev.filter(e=>e.a===cur);
+  $('#pnote').textContent=mine.some(e=>e.off)?`Official Meralco schedule, last checked ${OFF.at}. Times can change, so check Meralco's notice before planning around it.`:'Prototype with sample schedules and alert levels. These are not real advisories.';
+  const nx=mine.find(e=>e.en>now);
+  if(nx){
+    const live=nx.st<=now;
+    $('#nextT').innerHTML=live?`<em>Power is off now</em>`:`${fD(nx.st)}, ${fT(nx.st)}`;
+    $('#nextD').textContent=`${TN[nx.t]} · ${fT(nx.st)} to ${fT(nx.en)} · ${nx.x}`;
+    const ms=(live?nx.en:nx.st)-now,h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);
+    $('#cd').textContent=h>=24?`${Math.floor(h/24)}d ${h%24}h`:`${h}h ${m}m`;
+    $('.count .mute').textContent=live?'Back in about':'Starts in';
+  }else{$('#nextT').textContent='No interruptions scheduled';$('#nextD').textContent='Nothing posted for the next 7 days.';$('#cd').textContent='—'}
+  const pct=x=>(x/24*100).toFixed(2)+'%';
+  let html=`<span></span><div class="ticks">${[0,6,12,18,24].map(t=>`<span style="left:${pct(t)}">${t===0||t===24?'12 AM':t===12?'12 PM':t<12?t+' AM':t-12+' PM'}</span>`).join('')}</div>`;
+  for(let d=0;d<7;d++){
+    const dt=new Date(day0);dt.setDate(dt.getDate()+d);
+    const blocks=mine.filter(e=>e.d===d).map(e=>`<i class="${e.t}" style="left:${pct(e.s)};width:${pct(Math.min(e.h,24-e.s))}" title="${TN[e.t]} ${fT(e.st)}–${fT(e.en)}"></i>${e.h>=3?`<b style="left:${pct(e.s)}">${fT(e.st)}</b>`:''}`).join('');
+    const nowM=d===0?`<i class="now" style="left:${pct(now.getHours()+now.getMinutes()/60)}" title="Now"></i>`:'';
+    html+=`<span class="day${d===0?' today':''}">${d===0?'Today':fD(dt).replace(/,.*/,'')+' '+dt.getDate()}</span><div class="bar" role="img" aria-label="${fD(dt)}: ${mine.filter(e=>e.d===d).map(e=>TN[e.t]+' '+fT(e.st)+' to '+fT(e.en)).join(', ')||'no interruptions'}">${blocks}${nowM}</div>`;
+  }
+  $('#tl').innerHTML=html;
+  renderSaved();renderRows();
+  const h=Math.max(2,...mine.map(e=>Math.ceil(e.h)));$('#hrs').value=Math.min(h,12);calc();
+}
+function renderRows(){
+  const r=$('#fReg').value,t=$('#fType').value,q=$('#fQ').value.trim().toLowerCase();
+  const list=ev.filter(e=>e.en>now&&(!r||byId[e.a].reg===r)&&(!t||e.t===t)&&(!q||(byId[e.a].name+' '+e.x).toLowerCase().includes(q)));
+  // one official notice covers many barangays: show it once per time window
+  const groups=new Map(),rows=[];
+  for(const e of list){
+    if(!e.off){rows.push({e,areas:[byId[e.a]]});continue}
+    const k=e.url+'|'+e.st.getTime();
+    if(!groups.has(k)){const g={e,areas:[]};groups.set(k,g);rows.push(g)}
+    groups.get(k).areas.push(byId[e.a]);
+  }
+  const areaCell=g=>{if(!g.e.off)return g.areas[0].name;const b=g.areas.filter(a=>a.b!=='Whole town'),towns=[...new Set(g.areas.map(a=>a.c))];return`<b>${b.length} barangays</b>${g.areas.length>b.length?' and whole towns':''}<br><span class="mute small">${towns.join(', ')}</span>`};
+  $('#rows').innerHTML=rows.map(g=>{const e=g.e,a=byId[e.a];return`<tr class="${g.areas.some(x=>saved.includes(x.id))?'mine':''}"><td><b>${fD(e.st)}</b><br>${fT(e.st)}–${fT(e.en)}</td><td>${areaCell(g)}</td><td><span class="tag t-${e.t}">${TN[e.t]}</span></td><td>${U[a.u]}</td><td>${e.x}${e.off?` <a class="tag t-o" href="${e.url}">Official notice</a>`:''}</td></tr>`}).join('')||'<tr><td colspan="5" class="mute">No interruptions match.</td></tr>';
+  const o=groups.size;
+  $('#rcount').textContent=`${rows.length} upcoming · ${o?`${o} from Meralco's official notices, the rest sample data`:'sample data'}`;
+}
+function setArea(id){cur=id;st.set('kw.cur',cur);renderArea()}
+$('#area').addEventListener('change',e=>{const v=e.target.value.trim().toLowerCase();const a=A.find(a=>a.name.toLowerCase()===v)||A.find(a=>a.name.toLowerCase().includes(v));if(a)setArea(a.id);else e.target.value=''});
+$('#saved').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='addSave'){saved.push(cur);st.set('kw.saved',saved);renderArea()}else setArea(b.dataset.id)});
+$('#aAreas').addEventListener('click',e=>{const id=e.target.dataset.rm;if(!id)return;saved=saved.filter(x=>x!==id);st.set('kw.saved',saved);renderSaved();renderRows()});
+['#fReg','#fType'].forEach(s=>$(s).addEventListener('change',renderRows));$('#fQ').addEventListener('input',renderRows);
+
+// reports
+const ago=t=>{const m=Math.round((Date.now()-t)/6e4);return m<1?'just now':m<60?m+' min ago':Math.round(m/60)+' h ago'};
+const SR=[['mabolo','out','Near the barangay hall',14],['mabolo','out','Whole street dark',22],['kapitolyo','on','Back on along East Capitol',35],['tabunok','out','Near the public market',58]].map(([a,s,n,m])=>({a,s,n,t:Date.now()-m*6e4,sample:1}));
+let mineR=st.get('kw.reports',[]);
+function renderFeed(){
+  const all=[...mineR,...SR].sort((p,q)=>q.t-p.t).slice(0,8);
+  $('#feed').innerHTML=all.map(r=>`<li><span class="dot ${r.s==='on'?'on':''}"></span><div><b>${r.s==='on'?'Power back':'No power'}</b> · ${esc(byId[r.a]?.name||'')}${r.n?`<br><span class="mute small">${esc(r.n)}</span>`:''}</div><span class="mute small">${ago(r.t)}</span></li>`).join('');
+}
+$('#rf').addEventListener('submit',e=>{e.preventDefault();const r={a:$('#rArea').value,s:document.querySelector('input[name=rs]:checked').value,n:$('#rStreet').value.trim().slice(0,80),t:Date.now()};mineR=[r,...mineR].slice(0,20);st.set('kw.reports',mineR);renderFeed();$('#rStreet').value='';const m=$('#rMsg');m.textContent='Thanks. Your report is shown in the list. In this prototype it stays in your browser.';m.classList.add('on')});
+$('#rArea').value=cur;
+
+$('#af').addEventListener('submit',e=>{e.preventDefault();const m=$('#aMsg');const to=$('#aTo').value.trim();m.textContent=!saved.length?'Save at least one area first.':!to?'Add a mobile number or email.':`Saved for ${saved.length} area${saved.length>1?'s':''}. This is a prototype, so no alerts will actually be sent.`;m.classList.add('on')});
+
+// backup calculator
+const DEV=[['Electric fan',50,1],['Wi-Fi router',15,1],['LED lights ×3',30,1],['Phone charging',10,1],['Laptop',60,0],['TV',80,0],['Refrigerator',150,0],['CPAP machine',40,0]];
+$('#dev').innerHTML=DEV.map(([n,w,c],i)=>`<label><input type="checkbox" data-w="${w}" ${c?'checked':''} id="dv${i}"> ${n}<small>${w}W</small></label>`).join('');
+function calc(){
+  const h=+$('#hrs').value;$('#hrsV').textContent=h+(h>1?' hours':' hour');
+  const w=[...document.querySelectorAll('#dev input:checked')].reduce((s,i)=>s+ +i.dataset.w,0);
+  const wh=Math.round(w*h/0.85/10)*10;
+  $('#wh').textContent=wh.toLocaleString('en-PH')+' Wh';
+  $('#fit').textContent=wh===0?'Pick at least one device':wh<=300?'Small power bank station (300 Wh)':wh<=700?'Portable power station (700 Wh)':wh<=1200?'Portable power station (1,200 Wh)':wh<=2200?'Large power station (2,000 Wh+)':'Home battery with rooftop solar';
+}
+$('#dev').addEventListener('change',calc);$('#hrs').addEventListener('input',calc);
+$('#qf').addEventListener('submit',e=>{e.preventDefault();const m=$('#qMsg');m.textContent=$('#qName').value.trim()&&$('#qPhone').value.trim()?`Request ready for ${$('#wh').textContent} in ${byId[cur].c}. This is a prototype, so nothing was sent to installers.`:'Add your name and mobile number.';m.classList.add('on')});
+
+// pricing (NaviBoss-style: free core, pay for alerts/export/business)
+const peso=n=>'₱'+n.toLocaleString('en-PH');
+const PL=[
+ {id:'free',n:'Free',m:0,f:['Schedules and 7-day timeline for every barangay','Community outage reports','Messenger or email alert for 1 area'],b:'Start free'},
+ {id:'home',n:'Home',m:49,hot:1,f:['Alerts for up to 5 areas','SMS alerts, works without data','Add schedules to your phone calendar','No ads'],b:'Choose Home'},
+ {id:'biz',n:'Business',m:1490,f:['Up to 20 branches or sites','SMS to your whole team','90-day outage history export (CSV)','Generator and staffing planner'],b:'Choose Business'}
+];
+function renderPlans(){
+  const y=document.querySelector('input[name=bill]:checked').value==='y';
+  $('#plans').innerHTML=PL.map(p=>`<div class="plan${p.hot?' hot':''}"><h3>${p.n}${p.hot?' <span class="ptag">Most popular</span>':''}</h3><p class="big">${p.m?peso(y?p.m*10:p.m):'₱0'}<small>${p.m?(y?' / year':' / month'):''}</small></p><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><button type="button" class="${p.hot?'':'ghost'}" data-buy="${p.id}">${p.b}</button></div>`).join('');
+}
+function openPay(id){
+  if(id==='free'){location.hash='alerts';return}
+  const y=document.querySelector('input[name=bill]:checked').value==='y';
+  const p=PL.find(p=>p.id===id);
+  $('#payT').textContent=id==='life'?'Founding member lifetime':`${p.n} plan`;
+  $('#payP').textContent=id==='life'?'₱1,999 once':`${peso(y?p.m*10:p.m)} ${y?'per year':'per month'}, cancel anytime`;
+  $('#payMsg').classList.remove('on');$('#pay').hidden=false;$('#pay .gcash').focus();
+}
+document.querySelectorAll('input[name=bill]').forEach(r=>r.addEventListener('change',renderPlans));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-buy],.pro');if(!b)return;openPay(b.dataset.buy||b.dataset.plan)});
+$('#pay').addEventListener('click',e=>{const m=e.target.dataset.m;if(m){const x=$('#payMsg');x.textContent=`This is a prototype. No ${m} payment was made.`;x.classList.add('on')}if(e.target===e.currentTarget||e.target.id==='payX')$('#pay').hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#pay').hidden=true});
+
+// partners
+function refCalc(){const n=+$('#refN').value;$('#refV').textContent=n;$('#refHome').textContent=peso(Math.round(n*49*.3));$('#refBiz').textContent=peso(Math.round(n*49*.3+2*1490*.3))}
+$('#refN').addEventListener('input',refCalc);
+$('#pf').addEventListener('submit',e=>{e.preventDefault();const m=$('#pMsg');m.textContent=$('#pName').value.trim()&&$('#pG').value.trim()?'Your link would be kuryente.watch/?p= plus your code. This is a prototype, so no account was created.':'Add your name and GCash number.';m.classList.add('on')});
+
+// official Meralco schedules, written by scraper/export_site.py next to this page
+const OFF={at:'',n:0};
+const safe=s=>String(s??'').replace(/&/g,'and').replace(/[<>"`]/g,'').replace(/'/g,'’').slice(0,300);
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+function addOfficial(d){
+  const okUrl=u=>/^https:\/\/www\.meralco\.com\.ph\//.test(u)?u:'https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance';
+  let first=null;
+  for(const s of d.schedules||[]){
+    const ids=[];
+    const add=(b,c)=>{const id='mer-'+slug(c+'-'+b);if(!byId[id]){const a={id,b:safe(b),c:safe(c),u:'MER',reg:'Luzon'};a.name=`${a.b}, ${a.c}`;A.push(a);byId[id]=a}ids.push(id)};
+    for(const b of s.barangays||[])if(b.name&&b.town)add(b.name,b.town);
+    for(const t of s.towns||[])add('Whole town',t);
+    for(const w of s.windows||[]){
+      const st=mw(new Date(w.start)),en=mw(new Date(w.end));if(isNaN(st)||isNaN(en))continue;
+      const sd=new Date(st.getFullYear(),st.getMonth(),st.getDate());
+      const dd=Math.round((sd-day0)/864e5),sh=st.getHours()+st.getMinutes()/60,h=(en-st)/36e5;
+      for(const a of new Set(ids))ev.push({a,t:'m',d:dd,s:sh,h,x:safe(s.reason),st,en,off:1,url:okUrl(s.source_url)});
+    }
+    first=first||ids[0];OFF.n++;
+  }
+  A.sort((p,q)=>p.name.localeCompare(q.name));
+  ev.sort((p,q)=>p.st-q.st);
+  const f=mw(new Date(d.checked_at||d.fetched_at));OFF.at=isNaN(f)?'recently':f.toLocaleString('en-PH',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  if(OFF.n){const l=$('#live');l.textContent=`Live: ${OFF.n} official Meralco schedule${OFF.n>1?'s':''}, last checked ${OFF.at}`;l.hidden=false}
+  saved=st.get('kw.saved',saved).filter(id=>byId[id]);if(!saved.length)saved=['lahug'];
+  const c=st.get('kw.cur',null);
+  if(c&&byId[c])cur=c;else if(c===null&&first)cur=first;
+  fillAreas();renderArea();
+}
+
+renderPlans();refCalc();renderFeed();renderArea();
+fetch('meralco.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d)addOfficial(d)}).catch(()=>{});
+setInterval(()=>{now=mw(new Date());renderArea()},60000);
+}
+</script>
+</body>
+</html>
