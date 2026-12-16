@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       all:
-        description: "Also read the hourly sources now (VECO, Davao Light, Cotabato Light)"
+        description: "Also re-read recent VECO, Davao Light and Cotabato Light posts now"
         type: boolean
         default: false
   push:
@@ -61,7 +61,8 @@ jobs:
         continue-on-error: true
         run: python scraper/meralco.py
 
-      # Aboitiz sites need several page reads, so only once an hour (and on push / manual run)
+      # Aboitiz sites: every run checks their post feed (one request) and reads only new
+      # posts; once an hour it also re-reads recent posts to catch edits
       - name: Is this the hourly run?
         id: hourly
         run: |
@@ -70,21 +71,18 @@ jobs:
 
       - name: Collect Visayan Electric
         id: veco
-        if: steps.hourly.outputs.run == '1'
         continue-on-error: true
-        run: cd scraper && python aboitiz.py veco
+        run: cd scraper && python aboitiz.py veco ${{ steps.hourly.outputs.run == '1' && '--full' || '' }}
 
       - name: Collect Davao Light
         id: dlp
-        if: steps.hourly.outputs.run == '1'
         continue-on-error: true
-        run: cd scraper && python aboitiz.py dlp
+        run: cd scraper && python aboitiz.py dlp ${{ steps.hourly.outputs.run == '1' && '--full' || '' }}
 
       - name: Collect Cotabato Light
         id: clpc
-        if: steps.hourly.outputs.run == '1'
         continue-on-error: true
-        run: cd scraper && python aboitiz.py clpc
+        run: cd scraper && python aboitiz.py clpc ${{ steps.hourly.outputs.run == '1' && '--full' || '' }}
 
       - name: Grid alerts from news feeds
         id: grid

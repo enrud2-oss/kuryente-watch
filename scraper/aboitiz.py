@@ -214,29 +214,48 @@ def record(u, url, i, city, date, wins, names, areas, purpose, map_url):
     return rec
 
 
-def collect(key):
-    site = SITES[key]
+def feed_links(site):
+    """Newest post links from the Wix blog feed (one small request)."""
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(fetch(site["base"] + "/blog-feed.xml").encode("utf-8"))
+    return [clean(it.findtext("link")) for it in root.iter("item") if it.findtext("link")]
+
+
+def listing_links(site):
     listing = fetch(site["base"] + "/customer-services/service-advisory")
-    links = list(dict.fromkeys(re.findall(r'href="(' + re.escape(site["base"]) + r'/post/[^"]+)"', listing)))
+    return list(dict.fromkeys(re.findall(r'href="(' + re.escape(site["base"]) + r'/post/[^"]+)"', listing)))
+
+
+def collect(key, full=False, known=()):
+    """full=False: read only interruption posts we haven't seen yet (every 15 min).
+    full=True: re-read the newest ones too, to catch edits (once an hour)."""
+    site = SITES[key]
+    try:
+        links = feed_links(site)
+    except Exception as e:  # feed down or changed: the advisory page lists the same posts
+        print(f"feed failed ({e}); using the advisory page", file=sys.stderr)
+        links = listing_links(site)
     if not links:
-        raise PageNotRecognised("advisory page has no posts at all (redesign or block?)")
+        raise PageNotRecognised("no posts at all in the feed or advisory page (redesign or block?)")
     # no interruption post right now is normal (Cotabato Light often has none)
     links = [l for l in links if site["post"].search(l)][: site["max_posts"]]
+    todo = links if full else [l for l in links if l not in known]
     items = []
-    for url in links:
+    for url in todo:
         time.sleep(2)
         html = fetch(url)
         try:
             items += parse_veco(html, url) if key == "veco" else parse_prose(html, url, site["u"])
         except PageNotRecognised as e:
             print(f"skip {url}: {e}", file=sys.stderr)
-    return items
+    return items, len(links), len(todo)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("site", choices=SITES)
     ap.add_argument("--file"); ap.add_argument("--url", default="https://example/post/x")
+    ap.add_argument("--full", action="store_true", help="re-read recent posts even if already seen")
     a = ap.parse_args()
     site = SITES[a.site]
     try:
@@ -247,14 +266,19 @@ def main():
                 print(r["date"], [w["start"][11:16] + "-" + w["end"][11:16] for w in r["windows"]], r["cities"],
                       [b["name"] for b in r["places"]["barangays"]], "|", r["areas"][0]["text"][0][:90])
             return
-        items = collect(a.site)
+        out = HERE / "data" / f"{a.site}.json"
+        known = set()
+        if out.exists():
+            import json
+            known = {r.get("source_url") for r in json.loads(out.read_text("utf-8"))["schedules"].values()}
+        items, n_posts, n_read = collect(a.site, a.full, known)
     except PageNotRecognised as e:
         print(f"error: {e}; history left unchanged", file=sys.stderr); sys.exit(2)
     except Exception as e:
         print(f"error: could not fetch {site['name']}: {e}", file=sys.stderr); sys.exit(1)
     # posts drop off the advisory page over time: never mark missing ones removed
     new, changed, removed = merge(items, HERE / "data" / f"{a.site}.json", complete=False)
-    print(f"{site['name']}: {len(items)} interruptions parsed; {new} new, {changed} changed")
+    print(f"{site['name']}: {n_posts} interruption posts in feed, {n_read} read{' (full refresh)' if a.full else ''}; {len(items)} interruptions parsed; {new} new, {changed} changed")
 
 
 if __name__ == "__main__":
