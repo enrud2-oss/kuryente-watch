@@ -2,3 +2,4 @@ scraper/raw/
 __pycache__/
 *.pyc
 kuryente-watch/meralco.json
+launch/

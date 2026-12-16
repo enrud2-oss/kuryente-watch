@@ -8,7 +8,18 @@
 <meta property="og:title" content="Kuryente Watch: May brownout ba sa inyo?">
 <meta property="og:description" content="Meralco planned brownouts by barangay, checked every 15 minutes.">
 <meta property="og:url" content="https://enrud2-oss.github.io/kuryente-watch/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Kuryente Watch">
+<meta property="og:locale" content="en_PH">
+<meta property="og:image" content="https://enrud2-oss.github.io/kuryente-watch/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kuryente Watch: May brownout ba sa inyo? A week timeline of planned brownouts for your barangay.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kuryente Watch: May brownout ba sa inyo?">
+<meta name="twitter:description" content="Meralco planned brownouts by barangay, checked every 15 minutes. Free.">
+<meta name="twitter:image" content="https://enrud2-oss.github.io/kuryente-watch/card.png">
+<meta name="twitter:image:alt" content="Kuryente Watch: a week timeline of planned brownouts for your barangay.">
+<link rel="canonical" href="https://enrud2-oss.github.io/kuryente-watch/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#1638e8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Ccircle cx='13' cy='13' r='12' fill='%23ff4d3d'/%3E%3Cpath d='M14.5 4 7.5 14.5h5L11 22l7.5-11h-5z' fill='%23fff'/%3E%3C/svg%3E">
@@ -50,7 +61,6 @@ nav .links{display:flex;gap:18px}
 .ulist li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
 .ulist li b,.ulist li span{white-space:nowrap}
 .key{gap:8px 16px;font-size:13px}
-@media(max-width:600px){.exp .pro{font-size:14px;min-height:40px}}
 .sugg{margin-top:12px;font-size:14px;background:#ffffff1c;border-radius:12px;padding:12px 14px}.sugg:empty{display:none}.sugg a{font-weight:600}.sugg .chips{margin-top:8px}
 .linkbtn{min-height:0;padding:0;background:none;color:inherit;text-decoration:underline;font-weight:700}
 .chk{display:flex;gap:8px;align-items:center;margin:0;font-weight:500;white-space:nowrap}.chk input{width:auto;min-height:0}
@@ -142,30 +152,6 @@ input[type=range]{padding:0;border:0;accent-color:var(--out)}
 .res .big{color:var(--plan)}
 .exp{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .exp button{font-weight:500}
-.ptag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;background:var(--outd);color:#fff;font-size:12px;font-weight:700}
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media(max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}}
-.plan{background:var(--bg);color:var(--ink);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;border:3px solid transparent}
-.plan.hot{border-color:var(--out)}
-.plan .big{font-size:40px}
-.plan .big small{font-size:16px;font-weight:500;color:var(--mute)}
-.plan ul{margin:0;padding-left:20px;flex:1}
-.plan li{margin-bottom:6px}
-.plan button{width:100%}
-.plan button.ghost{color:var(--ink)}
-.life{display:flex;gap:20px;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-top:16px;padding:20px 24px;border-radius:18px;background:var(--yel);color:#10131c}
-.life .mute{color:#4a4520}
-.life div{flex:1 1 280px}
-#pricing .seg label{border-color:#ffffff55}
-#pricing .seg label:has(input:checked){background:#fff;color:#10131c;border-color:#fff}
-.dlg{position:fixed;inset:0;background:#0a0d1ccc;display:grid;place-items:center;padding:16px;z-index:9}
-.dlg[hidden]{display:none}
-.box{background:var(--bg);color:var(--ink);border-radius:18px;padding:24px;width:min(420px,100%)}
-.paym{display:grid;gap:10px}
-.gcash{background:#0a5cff}
-.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
-.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;counter-increment:s}
-.steps li::before{content:counter(s);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--outd);color:#fff;display:grid;place-items:center;font-weight:700;font-family:Archivo}
 footer{background:var(--band);color:#fff}
 footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
 footer h3{margin-bottom:8px}
@@ -189,6 +175,7 @@ footer ul{margin:0;padding-left:18px}
   .ticks .lg{display:none}.ticks .sm{display:inline}
   .filters{width:100%}.filters>*{flex:1 1 140px;min-width:0!important}.filters input[type=search]{flex-basis:100%}.filters .chk{flex:1 1 100%}
   .ulist li{font-size:14px;gap:4px 8px}
+  .ulist .tag{font-size:0;width:12px;height:12px;padding:0;justify-self:end}
   .exp button{flex:1 1 100%}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -198,7 +185,7 @@ footer ul{margin:0;padding-left:18px}
 <body>
 <nav aria-label="Main">
   <span class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#ff4d3d"/><path d="M14.5 4 7.5 14.5h5L11 22l7.5-11h-5z" fill="#fff"/></svg>Kuryente Watch</span>
-  <div class="links"><a href="#schedule">Schedule</a><a href="#alerts">Alerts</a><a href="#backup">Backup power</a><a href="#pricing">Pricing</a><a href="#partners">Partners</a></div>
+  <div class="links"><a href="#schedule">Schedule</a><a href="#alerts">Alerts</a><a href="#backup">Backup power</a><a href="#report">Report</a></div>
 </nav>
 
 <header class="band blue hero">
@@ -242,8 +229,7 @@ footer ul{margin:0;padding-left:18px}
       </div>
       <div class="exp">
         <button type="button" id="share">Share with neighbours</button>
-        <button type="button" class="ghost pro" data-plan="home">Add this week to my calendar <span class="ptag">Home</span></button>
-        <button type="button" class="ghost pro" data-plan="biz">Export 90-day history (CSV) <span class="ptag">Business</span></button>
+        <button type="button" class="ghost" id="shareX">Post on X</button>
       </div>
       <p class="sample" id="pnote">Prototype with sample schedules and alert levels. These are not real advisories.</p>
     </section>
@@ -321,79 +307,7 @@ footer ul{margin:0;padding-left:18px}
         <div><p class="mute small">You need about</p><p class="big" id="wh"></p></div>
         <div><p class="mute small">Good fit</p><p style="font-weight:700;font-size:20px" id="fit"></p></div>
       </div>
-      <form id="qf">
-        <h3>Get 3 quotes from installers near you</h3>
-        <div class="row">
-          <div><label for="qName">Name</label><input id="qName" autocomplete="name"></div>
-          <div><label for="qPhone">Mobile</label><input id="qPhone" inputmode="tel" placeholder="0917 555 0123"></div>
-        </div>
-        <div><button type="submit">Request quotes</button></div>
-        <p class="msg" id="qMsg" role="status"></p>
-      </form>
     </div>
-  </div>
-</section>
-
-<section class="band blue" id="pricing">
-  <div class="wrap">
-    <div class="head">
-      <div><h2>Checking is free. Always.</h2><p class="mute">Planned paid extras: alerts on more areas, SMS, calendar sync and tools for businesses. Paid plans aren't open yet and nothing is charged.</p></div>
-      <div class="seg" role="radiogroup" aria-label="Billing">
-        <label><input type="radio" name="bill" value="m" checked> Monthly</label>
-        <label><input type="radio" name="bill" value="y"> Yearly, 2 months free</label>
-      </div>
-    </div>
-    <div class="plans" id="plans"></div>
-    <div class="life">
-      <div><h3>Founding member lifetime</h3><p class="mute">Home plan forever, one payment. Planned founding price, offered when paid plans open.</p></div>
-      <p class="big">₱1,999</p>
-      <button type="button" data-buy="life">Get lifetime</button>
-    </div>
-  </div>
-</section>
-
-<div class="dlg" id="pay" hidden>
-  <div class="box" role="dialog" aria-modal="true" aria-labelledby="payT">
-    <h3 id="payT"></h3>
-    <p class="mute" id="payP" style="margin:4px 0 16px"></p>
-    <div class="paym">
-      <button type="button" class="gcash" data-m="GCash">Pay with GCash</button>
-      <button type="button" class="ghost" data-m="Maya">Maya</button>
-      <button type="button" class="ghost" data-m="card">Credit or debit card</button>
-    </div>
-    <p class="msg" id="payMsg" role="status"></p>
-    <button type="button" class="ghost" id="payX" style="margin-top:14px">Close</button>
-  </div>
-</div>
-
-<section class="band" id="partners">
-  <div class="wrap two">
-    <div>
-      <h2>Earn 30% when your community signs up <span class="soon">Coming soon</span></h2>
-      <p class="mute" style="margin-bottom:20px">For electricians, solar installers, condo and subdivision admins, and anyone running a barangay Facebook page. The plan: you share your link, and once paid plans open you get a share of what your referrals pay, sent by GCash.</p>
-      <ol class="steps">
-        <li><b>Get your link</b><span class="mute">Sign up below. It takes a minute.</span></li>
-        <li><b>Share it</b><span class="mute">Post it when the next brownout schedule comes out.</span></li>
-        <li><b>Get paid monthly</b><span class="mute">30% of every payment, for 12 months, sent to your GCash.</span></li>
-      </ol>
-      <div class="calc" style="margin-top:22px">
-        <label for="refN">People who subscribe through you: <span id="refV"></span></label>
-        <input type="range" id="refN" min="5" max="300" step="5" value="40">
-        <div class="res" style="margin-bottom:0">
-          <div><p class="mute small">Home subscribers</p><p class="big" id="refHome"></p></div>
-          <div><p class="mute small">Plus 2 businesses</p><p class="big" id="refBiz"></p></div>
-        </div>
-        <p class="sample">Estimated per month at full price. Not a promise of earnings.</p>
-      </div>
-    </div>
-    <form id="pf">
-      <h3>Partner waitlist</h3>
-      <div><label for="pName">Name or page name</label><input id="pName"></div>
-      <div><label for="pType">I am a</label><select id="pType"><option>Electrician or solar installer</option><option>Condo or subdivision admin</option><option>Community page admin</option><option>Other</option></select></div>
-      <div><label for="pG">Mobile or email</label><input id="pG" placeholder="0917 555 0123"></div>
-      <div><button type="submit">Join the partner waitlist</button></div>
-      <p class="msg" id="pMsg" role="status"></p>
-    </form>
   </div>
 </section>
 
@@ -592,43 +506,6 @@ function calc(){
   $('#fit').textContent=wh===0?'Pick at least one device':wh<=300?'Small power bank station (300 Wh)':wh<=700?'Portable power station (700 Wh)':wh<=1200?'Portable power station (1,200 Wh)':wh<=2200?'Large power station (2,000 Wh+)':'Home battery with rooftop solar';
 }
 $('#dev').addEventListener('change',calc);$('#hrs').addEventListener('input',calc);
-$('#qf').addEventListener('submit',e=>{e.preventDefault();const m=$('#qMsg');m.textContent=$('#qName').value.trim()&&$('#qPhone').value.trim()?`Installer quotes aren't live yet, so nothing was sent. You'd need about ${$('#wh').textContent}.`:'Add your name and mobile number.';m.classList.add('on')});
-
-// pricing (free core, pay for alerts/export/business) — not open yet
-const peso=n=>'₱'+n.toLocaleString('en-PH');
-const PL=[
- {id:'free',n:'Free',m:0,f:['Schedules and 7-day timeline for every barangay','Community outage reports','Messenger or email alert for 1 area'],b:'Start free'},
- {id:'home',n:'Home',m:49,hot:1,f:['Alerts for up to 5 areas','SMS alerts, works without data','Add schedules to your phone calendar','No ads'],b:'Choose Home'},
- {id:'biz',n:'Business',m:1490,f:['Up to 20 branches or sites','SMS to your whole team','90-day outage history export (CSV)','Generator and staffing planner'],b:'Choose Business'}
-];
-function renderPlans(){
-  const y=document.querySelector('input[name=bill]:checked').value==='y';
-  $('#plans').innerHTML=PL.map(p=>`<div class="plan${p.hot?' hot':''}"><h3>${p.n}${p.hot?' <span class="ptag">Most popular</span>':''}</h3><p class="big">${p.m?peso(y?p.m*10:p.m):'₱0'}<small>${p.m?(y?' / year':' / month'):''}</small></p><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><button type="button" class="${p.hot?'':'ghost'}" data-buy="${p.id}">${p.b}</button></div>`).join('');
-}
-let back=null;
-function closePay(){if($('#pay').hidden)return;$('#pay').hidden=true;back?.focus?.()}
-function openPay(id){
-  if(id==='free'){location.hash='schedule';return}
-  const y=document.querySelector('input[name=bill]:checked').value==='y';
-  const p=PL.find(p=>p.id===id);if(!p&&id!=='life')return;
-  back=document.activeElement;
-  $('#payT').textContent=id==='life'?'Founding member lifetime':`${p.n} plan`;
-  $('#payP').textContent=(id==='life'?'₱1,999 once':`${peso(y?p.m*10:p.m)} ${y?'per year':'per month'}, cancel anytime`)+'. Paid plans aren\'t open yet.';
-  $('#payMsg').classList.remove('on');$('#pay').hidden=false;$('#pay .gcash').focus();
-}
-document.querySelectorAll('input[name=bill]').forEach(r=>r.addEventListener('change',renderPlans));
-document.addEventListener('click',e=>{const b=e.target.closest('[data-buy],.pro');if(!b)return;openPay(b.dataset.buy||b.dataset.plan)});
-$('#pay').addEventListener('click',e=>{const m=e.target.dataset.m;if(m){const x=$('#payMsg');x.textContent=`Paid plans aren't open yet. No ${m} payment was made.`;x.classList.add('on')}if(e.target===e.currentTarget||e.target.id==='payX')closePay()});
-document.addEventListener('keydown',e=>{
-  if(e.key==='Escape')closePay();
-  if(e.key==='Tab'&&!$('#pay').hidden){const f=[...$('#pay').querySelectorAll('button')],i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f.at(-1).focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}
-});
-
-// partners
-function refCalc(){const n=+$('#refN').value;$('#refV').textContent=n;$('#refHome').textContent=peso(Math.round(n*49*.3));$('#refBiz').textContent=peso(Math.round(n*49*.3+2*1490*.3))}
-$('#refN').addEventListener('input',refCalc);
-$('#pf').addEventListener('submit',e=>{e.preventDefault();const m=$('#pMsg');m.textContent=$('#pName').value.trim()&&$('#pG').value.trim()?'The partner programme isn\'t open yet, so nothing was saved. Check back here when paid plans launch.':'Add your name and a mobile number or email.';m.classList.add('on')});
-
 // official Meralco schedules, written by scraper/export_site.py next to this page
 function okUrl(x){try{const u=new URL(x);if(u.protocol==='https:'&&u.hostname==='www.meralco.com.ph')return u.href}catch(e){}return MURL}
 function addOfficial(d){
@@ -683,12 +560,20 @@ $('#share').addEventListener('click',async()=>{
   catch(e){location.href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)}
 });
 
+$('#shareX').addEventListener('click',()=>{
+  const a=byId[cur],nx=ev.find(e=>e.a===cur&&e.en>now);
+  const url=a.sample?location.origin+location.pathname:location.origin+location.pathname+'?a='+encodeURIComponent(cur);
+  const text=a.sample?'May brownout ba sa inyo? Check Meralco planned brownouts by barangay:'
+    :nx?`Brownout sa ${a.name} (Meralco maintenance): ${fD(nx.st)}, ${nx.unclear?'time not stated':fR(nx.st,nx.en)}. Check your barangay:`
+    :`Walang naka-schedule na Meralco brownout sa ${a.name} ngayon. Check your barangay:`;
+  window.open('https://x.com/intent/post?text='+encodeURIComponent(text+' #brownout #Meralco')+'&url='+encodeURIComponent(url),'_blank','noopener');
+});
 // every minute: move the clock forward without touching what the user is typing or has set
 function tick(){
   now=mw(new Date());
   if(midnight(now)-day0){buildSample();renderArea()}else{renderNext();renderTimeline();renderRows()}
 }
-renderPlans();refCalc();renderFeed();$('#area').placeholder=byId[cur].name;$('#hrs').value=3;calc();renderArea();load();
+renderFeed();$('#area').placeholder=byId[cur].name;$('#hrs').value=3;calc();renderArea();load();
 setInterval(tick,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
 }
