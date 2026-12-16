@@ -40,31 +40,73 @@ jobs:
       - run: pip install -r scraper/requirements.txt
 
       - name: Offline parser checks
-        run: python scraper/test_meralco.py
+        run: |
+          python scraper/test_meralco.py
+          python scraper/test_sources.py
 
-      # if Meralco is down or blocks us, keep going: the site still deploys with the
-      # last known schedules and shows a "may be out of date" banner
-      - name: Collect Meralco planned maintenance
-        id: collect
+      # the live site's own data file remembers when each utility was last read
+      - name: Fetch the currently published data
+        run: curl -sf -o kuryente-watch/outages.json "https://enrud2-oss.github.io/kuryente-watch/outages.json" || true
+
+      # every collector may fail on its own (site down, redesign): keep going, the
+      # site still deploys with the last known schedules and says which are stale
+      - name: Collect Meralco (every run)
+        id: meralco
         continue-on-error: true
         run: python scraper/meralco.py
 
+      # Aboitiz sites need several page reads, so only once an hour (and on push / manual run)
+      - name: Is this the hourly run?
+        id: hourly
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$(date -u +%M)" -lt 15 ]; then echo "run=1" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Collect Visayan Electric
+        id: veco
+        if: steps.hourly.outputs.run == '1'
+        continue-on-error: true
+        run: cd scraper && python aboitiz.py veco
+
+      - name: Collect Davao Light
+        id: dlp
+        if: steps.hourly.outputs.run == '1'
+        continue-on-error: true
+        run: cd scraper && python aboitiz.py dlp
+
+      - name: Collect Cotabato Light
+        id: clpc
+        if: steps.hourly.outputs.run == '1'
+        continue-on-error: true
+        run: cd scraper && python aboitiz.py clpc
+
+      - name: Grid alerts from news feeds
+        id: grid
+        continue-on-error: true
+        run: cd scraper && python grid_news.py
+
       - name: Build site data
         run: |
-          if [ "${{ steps.collect.outcome }}" = "success" ]; then
-            python scraper/export_site.py
-          else
-            python scraper/export_site.py --collect-failed
-          fi
+          failed=""; skipped=""
+          for k in meralco veco dlp clpc; do
+            case "$k" in
+              meralco) o="${{ steps.meralco.outcome }}";;
+              veco) o="${{ steps.veco.outcome }}";;
+              dlp) o="${{ steps.dlp.outcome }}";;
+              clpc) o="${{ steps.clpc.outcome }}";;
+            esac
+            [ "$o" = "failure" ] && failed="$failed,$k"
+            [ "$o" = "skipped" ] && skipped="$skipped,$k"
+          done
+          echo "failed=$failed skipped=$skipped"
+          python scraper/export_site.py --failed "$failed" --skipped "$skipped"
 
       - name: Save schedule history if it changed
-        if: steps.collect.outcome == 'success'
         run: |
           [ -z "$(git status --porcelain scraper/data)" ] && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add scraper/data
-          git commit -m "Update Meralco schedules"
+          git commit -m "Update brownout schedules"
           for i in 1 2 3; do
             if git pull --rebase --quiet origin main && git push; then exit 0; fi
             git rebase --abort 2>/dev/null || true
@@ -80,9 +122,9 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
 
-      # mark the run red (GitHub emails the owner) when Meralco could not be read
-      - name: Report collection failure
-        if: steps.collect.outcome != 'success'
+      # mark the run red (GitHub emails the owner) when a source could not be read
+      - name: Report collection failures
+        if: steps.meralco.outcome == 'failure' || steps.veco.outcome == 'failure' || steps.dlp.outcome == 'failure' || steps.clpc.outcome == 'failure' || steps.grid.outcome == 'failure'
         run: |
-          echo "::error::Meralco page could not be collected this run; site shows last known data"
+          echo "::error::A source could not be collected this run (meralco=${{ steps.meralco.outcome }} veco=${{ steps.veco.outcome }} dlp=${{ steps.dlp.outcome }} clpc=${{ steps.clpc.outcome }} grid=${{ steps.grid.outcome }}); the site shows last known data"
           exit 1

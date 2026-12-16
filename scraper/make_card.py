@@ -22,8 +22,8 @@ d.text((128, 58), "Kuryente Watch", font=bold(34), fill=WHITE)
 # headline
 d.text((64, 150), "May brownout", font=black(84), fill=WHITE)
 d.text((64, 246), "ba sa inyo?", font=black(84), fill=WHITE)
-d.text((64, 360), "Meralco planned brownouts by barangay,", font=reg(32), fill=PALE)
-d.text((64, 402), "checked every 15 minutes. Free.", font=reg(32), fill=PALE)
+d.text((64, 360), "Planned brownouts by barangay from Meralco,", font=reg(30), fill=PALE)
+d.text((64, 400), "VECO, Davao Light and Cotabato Light. Free.", font=reg(30), fill=PALE)
 
 # mini week timeline card
 x0, y0, x1, y1 = 760, 140, 1136, 470

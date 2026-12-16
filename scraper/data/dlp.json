@@ -1,0 +1,1997 @@
+{
+  "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
+  "updated_at": "2026-12-16T20:23:53+08:00",
+  "schedules": {
+    "dlp-30-minute-switching-power-interruption-on-december-17-in-iga-0": {
+      "id": "dlp-30-minute-switching-power-interruption-on-december-17-in-iga-0",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "title": "This is necessary to facilitate substation work at Caliclic Substation.",
+      "cities": [
+        "Island Garden City of Samal"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-17T09:00:00+08:00",
+          "end": "2026-12-17T10:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To avoid a longer power interruption, loads from the affected lines will be transferred to a nearby substation for 30 minutes at any time between 9:00 a.m. and 10:00 a.m. Specifically affected are customers from Phil-Power Ventures (formerly MGC) going to Miranda, Babak, including Barangay Santo Nino, San Antonio, San Agustin, Toril, and portions of Moncado, Babak and nearby areas. Also affected are those from Caliclic Circumferential Road, Bridgeport Marina Entrance going to Brgy. Villarica, Moncado, Miranda in Babak up to Tambo, Camudmud, Cogon, Balet; from Kinawitnon Rotunda going to Mambago B, Mambago A, San Miguel via Kinawitnon Road up to Phil-Power Ventures (formerly MGC) and to Catagman, Amaranta Beach, portions in Limao and going to Tagbitan-ag and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Santo Nino",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "San Antonio",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "San Agustin",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "Toril",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "Moncado",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "Babak",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "Villarica",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "Miranda",
+            "town": "Island Garden City of Samal"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "This is necessary to facilitate substation work at Caliclic Substation.",
+      "source_url": "https://www.davaolight.com/post/30-minute-switching-power-interruption-on-december-17-in-igacos",
+      "map_url": "",
+      "hash": "f3fde24a4290",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-0": {
+      "id": "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-0",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-13T01:00:00+08:00",
+          "end": "2026-12-13T03:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To avoid a longer power interruption, loads from the affected lines will be transferred to a nearby substation for 30 minutes at any time between 1:00 a.m. and 3:00 a.m. on Sunday, December 13. Specifically affected are customers in Downtown Davao City, from Bolton Bridge to Boulevard area, City Hall up to China Bank Rizal Street, including Bolton Extension; portions of R. Also affected are customers from Jaroda Road going to Quimpo Boulevard, from corner Tulip Street up to LTO Boulevard Office, including portions of Eco West Drive and nearby areas; from Davao Light Substation along Km 5 Guadalupe Village Matina Pangi Road to MacArthur Highway Matina up to Alexian Brothers and up to Shrine Hills ABS CBN Transmitter and nearby areas. Customers in the entire Dumoy area to Daliao Toril, including Vales Beach; going to Libby Road Toril Memorial via Bago Aplaya Road, and nearby areas; Puan going to Bambu Estate, Catalunan Pequeno and nearby areas; entire Toril to Carabao statue, including Lubogan, Tagakpan, Manambulan and nearby areas will also be affected by this service disruption. Also affected are those from the Carabao Statue, Saavedra Street Toril up to Binugao, including Sirawan, Catigan areas; Matina Pangi going to Diversion Road Bean Xpress and neighboring areas; and crossing Maa and Diversion Roads, Magtuod and Waan, portion of Langub, including Monteritz."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-13-and-14-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "c08c5ff8d4aa",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-1": {
+      "id": "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-1",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-13T01:00:00+08:00",
+          "end": "2026-12-13T09:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, an 8-hour power outage will be implemented from 1:00 a.m. to 9:00 a.m. on Sunday, December 13, affecting customers in MacArthur Highway Dumoy from Mac Jol Lani King Kainan up to Nutri Asia, including Dusnai Dumoy, DCWD Well #12 , Hawaii Five O, D'Garden Inn and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-13-and-14-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "ef03df50c366",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-2": {
+      "id": "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-2",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-13T07:30:00+08:00",
+          "end": "2026-12-13T08:30:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization or return of loads to their normal setup will be conducted for 30 minutes at any time between 7:30 a.m. and 8:30 a.m. on the same day. Customers from Matina Pangi going to Diversion Road Bean Xpress and neighboring areas; crossing Maa and Diversion Roads, Magtuod and Waan Areas, Portion of Langub, including Monteritz, will experience this power interruption."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-13-and-14-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "03576bc033d4",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-3": {
+      "id": "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-3",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-13T09:00:00+08:00",
+          "end": "2026-12-13T10:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Another 30-minute normalization activity will be implemented at any time between 9:00 a.m. and 10:00 a.m. on the same day, affecting MacArthur Highway Dumoy from Mac Jol Lani King Kainan up to Davao Light Toril Substation, including Kuroikebu Foods and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-13-and-14-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "53c91ce4eed6",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-4": {
+      "id": "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-4",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "title": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-14T01:00:00+08:00",
+          "end": "2026-12-14T03:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Lastly, a 30-minute normalization will be implemented at any time between 1:00 a.m. and 3:00 a.m. on Monday, December 14, affecting customers from the Carabao Statue, Saavedra Street Toril up to the entire Binugao, including Sirawan, Catigan areas. Also affected are those in the entire Toril area going to the Carabao statue, including Lubogan, Tagakpan, Manambulan and nearby areas; entire Dumoy to Daliao Toril, including Vales Beach; going to Libby Road Toril Memorial via Bago Aplaya Road, and nearby areas; entire Puan to Bambu Estate, Catalunan Pequeno and nearby areas; and from ET KTV Quimpo Boulevard up to LTO Boulevard Office and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-13-and-14-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "bd7e758d731f",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-5": {
+      "id": "dlp-switching-power-interruptions-on-december-13-and-14-in-the-c-5",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "cities": [
+        "Panabo City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-13T09:00:00+08:00",
+          "end": "2026-12-13T19:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "This will be for 10 hours from 9:00 a.m. to 7:00 p.m. on Sunday, December 13. Customers in the entire Manay Panabo, including New Malaga, Tibulao, Tibungol, Pandaitan, Mabuhay, Paradise Embak, Paquibato areas up to Mapula will be affected by this service disruption."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to implement bumped pole replacement in Dumoy and substation work at Matina Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-13-and-14-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "91329919fc0e",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-0": {
+      "id": "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-0",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-12",
+      "dates": [
+        "2026-12-12"
+      ],
+      "title": "These are necessary to implement line and pole works in Gatungan.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-12T20:00:00+08:00",
+          "end": "2026-12-12T21:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To avoid a longer power interruption, loads from the affected lines will be transferred to a nearby substation for 30 minutes at any time between 8:00 p.m. and 9:00 p.m. on Saturday, December 12. Specifically affected are customers from Steniel Bunawan to J. Laurel Panabo up to Gredu Poblacion area; portions of Gredu going to Tadeco Road up to Nanyo Central Elementary School and nearby areas; portions of Brgy. San Francisco (Poblacion), and portions of Carmen areas, from Flying V Carmen going to Tuganay and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "San Francisco (Poblacion)",
+            "town": "Davao City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "These are necessary to implement line and pole works in Gatungan.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-12-and-13-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "aea06587739f",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-1": {
+      "id": "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-1",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-12",
+      "dates": [
+        "2026-12-12"
+      ],
+      "title": "These are necessary to implement line and pole works in Gatungan.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-12T20:30:00+08:00",
+          "end": "2026-12-12T21:30:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Another 30-minute transfer of loads will be implemented at any time between 8:30 p.m. and 9:30 p.m. on the same day. Specifically affected are customers from RUSI Bunawan to Bunawan Public Market Road and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to implement line and pole works in Gatungan.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-12-and-13-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "ea1f9e85b031",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-2": {
+      "id": "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-2",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "These are necessary to implement line and pole works in Gatungan.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [],
+      "time_unclear": true,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, a 10-hour power outage will be implemented from 8:30 p.m. on Saturday, December 12 to 6:30 a.m. on Sunday, December 13, affecting customers in the entire Mahayag and Gatungan areas, from Flying V Gas Station and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to implement line and pole works in Gatungan.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-12-and-13-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "8b3961692313",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-3": {
+      "id": "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-3",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "These are necessary to implement line and pole works in Gatungan.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-13T06:00:00+08:00",
+          "end": "2026-12-13T07:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization or return of loads to their normal setup will be conducted for 30 minutes at any time between 6:00 a.m. and 7:00 a.m. on Sunday, December 13. Customers from RUSI Bunawan going to Bunawan Public Market Road and nearby areas, will be affected by this service disruption."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to implement line and pole works in Gatungan.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-12-and-13-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "256e5c2dcbac",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-4": {
+      "id": "dlp-switching-power-interruptions-on-december-12-and-13-in-davao-4",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "These are necessary to implement line and pole works in Gatungan.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-13T09:00:00+08:00",
+          "end": "2026-12-13T10:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Lastly, another 30-minute normalization will be implemented at any time between 9:00 a.m. and 10:00 a.m. on the same day, affecting customers from Tadeco Road to new Malitbog and Tadeco Substation, including Manay Road, Alejal Road, Biopulp Carmen, La Libertad Road and TADECO Central; from Sto. Tomas proper, including Kinamayan, Katipunan, Luna, Dujali, portion of Kapalong and Marsman."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to implement line and pole works in Gatungan.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-12-and-13-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "528165fd6e39",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-8-in-igacos-0": {
+      "id": "dlp-switching-power-interruptions-on-december-8-in-igacos-0",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "title": "These are necessary to facilitate rotten pole replacement along Toril Babak, 69 kV pole installation for the new Babak Substation, and line work along Caliclic.",
+      "cities": [
+        "Island Garden City of Samal"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-08T08:00:00+08:00",
+          "end": "2026-12-08T09:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To avoid a longer power interruption, loads from the affected lines will be transferred to a nearby substation for 30 minutes at any time between 8:00 a.m. and 9:00 a.m."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to facilitate rotten pole replacement along Toril Babak, 69 kV pole installation for the new Babak Substation, and line work along Caliclic.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-8-in-igacos",
+      "map_url": "",
+      "hash": "93f8c8e0769c",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-8-in-igacos-1": {
+      "id": "dlp-switching-power-interruptions-on-december-8-in-igacos-1",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "title": "These are necessary to facilitate rotten pole replacement along Toril Babak, 69 kV pole installation for the new Babak Substation, and line work along Caliclic.",
+      "cities": [
+        "Island Garden City of Samal"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-08T16:00:00+08:00",
+          "end": "2026-12-08T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization or return of loads to their normal setup will be conducted for 30 minutes at any time between 4:00 p.m. and 5:00 p.m. Specifically affected are customers from Kinawitnon Rotunda going to Mambago B, Mambago A, San Miguel via Kinawitnon Road up to Phil-Power Ventures (formerly MGC) and going to Catagman, Amaranta Beach, portions in Limao and to Tagbitan-ag and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to facilitate rotten pole replacement along Toril Babak, 69 kV pole installation for the new Babak Substation, and line work along Caliclic.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-8-in-igacos",
+      "map_url": "",
+      "hash": "c5adda9f98e8",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-8-in-igacos-2": {
+      "id": "dlp-switching-power-interruptions-on-december-8-in-igacos-2",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "title": "These are necessary to facilitate rotten pole replacement along Toril Babak, 69 kV pole installation for the new Babak Substation, and line work along Caliclic.",
+      "cities": [
+        "Island Garden City of Samal"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-08T08:00:00+08:00",
+          "end": "2026-12-08T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, an 8-hour power outage will be implemented from 8:00 a.m. to 4:00 p.m., affecting customers from Phil-Power Ventures (formerly MGC) going to Miranda, Babak, including Barangay Santo Nino, San Antonio, San Agustin, Toril, and portions of Moncado, Babak, and nearby areas Also affected are customers from Caliclic Circumferential Road, Bridgeport Marina Entrance to Brgy."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Santo Nino",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "San Antonio",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "San Agustin",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "Toril",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "Moncado",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "Babak",
+            "town": "Island Garden City of Samal"
+          },
+          {
+            "name": "Bridgeport Marina Entrance to Brgy",
+            "town": "Island Garden City of Samal"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "These are necessary to facilitate rotten pole replacement along Toril Babak, 69 kV pole installation for the new Babak Substation, and line work along Caliclic.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-8-in-igacos",
+      "map_url": "",
+      "hash": "b440e120333a",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-0": {
+      "id": "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-0",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-05T03:00:00+08:00",
+          "end": "2026-12-05T04:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To avoid a longer power interruption, loads from the affected lines will be transferred to a nearby substation for 30 minutes at any time between 3:00 a.m. and 4:00 a.m. on Saturday, December 5."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-5-and-6-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "c8f6e3a31f40",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-1": {
+      "id": "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-1",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-05T08:00:00+08:00",
+          "end": "2026-12-05T09:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization or return of loads to their normal setup will be conducted for 30 minutes at any time between 8:00 a.m. and 9:00 a.m. on the same day. Specifically affected are customers from Gaisano Mall going to Nissan J. Also affected are customers from Obrero to J. Laurel to El Bajada Hotel, going to Abreeza car park entrance, including Redemptorist Church, Inspiria and to DMSF Drive up to portions in Circumferential Road to Garcia Heights; entire Obrero up to N. Torres Street Central Convenience Store; portions in Cabaguio Avenue up to Porras Elementary School and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-5-and-6-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "d4eb81a3c2aa",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-2": {
+      "id": "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-2",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-05T22:00:00+08:00",
+          "end": "2026-12-05T23:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "The transfer of loads will be for 30 minutes at any time between 10:00 p.m. and 11:00 p.m. on Saturday, December 5."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-5-and-6-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "fab6f01aad2a",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-3": {
+      "id": "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-3",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "cities": [
+        "Panabo City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-06T06:00:00+08:00",
+          "end": "2026-12-06T07:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization will be conducted for 30 minutes at any time between 6:00 a.m. and 7:00 a.m. on Sunday, December 6. Specifically affected are customers in the Panabo Wharf area from Petron Gas Station going to AIE, Stanfilco Wharf, Panabo Coast Guard, and to Ornels Sea Foods and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-5-and-6-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "c287e8396762",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-4": {
+      "id": "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-4",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [],
+      "time_unclear": true,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, an 8-hour power outage will be implemented from 10:00 p.m. on Saturday, December 5, to 6:00 a.m. on Sunday, December 6, affecting customers in the Anflocor Industrial Estate, NovoCoco, and Antonio O."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-5-and-6-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "0272a70c0e27",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-5": {
+      "id": "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-5",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-06T06:00:00+08:00",
+          "end": "2026-12-06T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "This will be for 8 hours, from 6:00 a.m. to 2:00 p.m., affecting customers from Purok 5 Gumalang to Tamugan, Suawan, and the entire Buda, Marilog areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-5-and-6-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "1b1f9ebcfa6c",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-6": {
+      "id": "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-6",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-06T05:00:00+08:00",
+          "end": "2026-12-06T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Loads from the affected lines will be transferred to a nearby substation for 30 minutes at any time between 5:00 a.m. and 6:00 a.m."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-5-and-6-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "96a4d03216e1",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-7": {
+      "id": "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-7",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-06T13:00:00+08:00",
+          "end": "2026-12-06T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization will be conducted for 30 minutes at any time between 1:00 p.m. and 2:00 p.m. Specifically affected are customers from portions of J. Laurel Avenue from GMall to portions of Quirino Avenue up to Penong's Mabini and portions of Sta."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-5-and-6-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "c46dc8564265",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-8": {
+      "id": "dlp-switching-power-interruptions-on-december-5-and-6-in-the-cit-8",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-06T05:00:00+08:00",
+          "end": "2026-12-06T13:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, an 8-hour power outage will be implemented from 5:00 a.m. to 1:00 p.m. on the same day, affecting customers in Palma Gil Street, from Cocogen Insurance up to Central District Hotel; Recto, Avida Towers up to portions of Roxas Avenue to ADDU and Peaklane and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at ERA Substation in Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-december-5-and-6-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "f0d9739ec522",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-0": {
+      "id": "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-0",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-29",
+      "dates": [
+        "2026-11-29"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-29T04:00:00+08:00",
+          "end": "2026-11-29T05:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To avoid a longer power interruption, loads from the affected lines will be transferred to a nearby substation for 30 minutes at any time between 4:00 a.m. and 5:00 a.m. on Sunday, November 29."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-29-and-30-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "8f8d7a1a73f6",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-1": {
+      "id": "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-1",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-29",
+      "dates": [
+        "2026-11-29"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-29T12:00:00+08:00",
+          "end": "2026-11-29T13:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization or return of loads to their normal setup will be conducted for 30 minutes at any time between 12:00 p.m. and 1:00 p.m. on the same day. Specifically affected are customers in the entire Matina Aplaya area up to Sea Oil Eco West Drive and nearby areas; from Jaroda Road to Quimpo Boulevard and to ET KTV Quimpo Boulevard up to LTO Boulevard Office, including portions of Eco West Drive and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-29-and-30-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "532d64fd3998",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-2": {
+      "id": "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-2",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-29",
+      "dates": [
+        "2026-11-29"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-29T04:00:00+08:00",
+          "end": "2026-11-29T12:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, an 8-hour power outage will be implemented from 4:00 a.m. to 12:00 p.m. on Sunday, November 29. Customers from Sea Oil Eco West Drive to Ecoland Coastal Road, Times Beach, up to the corner of Tulip Drive and Walnut Street, including One Oasis and nearby areas, will be affected by this service disruption."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-29-and-30-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "9cb99b8ff87e",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-3": {
+      "id": "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-3",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-29",
+      "dates": [
+        "2026-11-29"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-29T08:00:00+08:00",
+          "end": "2026-11-29T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "This will be 8 hours, from 8:00 a.m. to 4:00 p.m. on Sunday, November 29, affecting customers from Ponte Verde going to Communal Road up to Camella Homes Communal."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-29-and-30-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "744f5c5aa455",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-4": {
+      "id": "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-4",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-30",
+      "dates": [
+        "2026-11-30"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "cities": [
+        "Panabo City"
+      ],
+      "windows": [],
+      "time_unclear": true,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "This will be 10 hours, from 10:00 p.m. on Sunday, November 29, to 8:00 a.m. on Monday, November 30, affecting the entire Manay, Panabo, including New Malaga, Tibulao, Tibungol, Pandaitan, Mabuhay, Paradise Embak, Paquibato areas up to Mapula."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-29-and-30-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "cdb782b1d4bb",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-5": {
+      "id": "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-5",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-30",
+      "dates": [
+        "2026-11-30"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-30T07:00:00+08:00",
+          "end": "2026-11-30T08:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To avoid a longer power interruption, loads from the affected lines will be transferred to a nearby substation for 30 minutes at any time between 7:00 a.m. and 8:00 a.m. on Monday, November 30."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-29-and-30-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "ae36ce2ccba4",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-6": {
+      "id": "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-6",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-30",
+      "dates": [
+        "2026-11-30"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-30T17:00:00+08:00",
+          "end": "2026-11-30T18:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization or return of loads to their normal setup will be conducted for 30 minutes at any time between 5:00 p.m. and 6:00 p.m. on the same day. Specifically affected are customers from Davao Light Bunawan Substation going to Steniel Bunawan, including Cabantian-Bunawan Road up to Bosque."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-29-and-30-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "c57229786edc",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-7": {
+      "id": "dlp-switching-power-interruptions-on-november-29-and-30-in-the-c-7",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-30",
+      "dates": [
+        "2026-11-30"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "cities": [
+        "Panabo City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-30T07:00:00+08:00",
+          "end": "2026-11-30T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, a 10-hour power outage will be implemented from 7:00 a.m. to 5:00 p.m. on the same day, affecting customers from Purok 2A near the Bunawan cemetery, extending toward Bosque, Bunawan, road going to San Isidro, Bunawan, up to San Nicolas, and Kiotoy, Panabo City, as well as the road leading to Jhaycor Industries in Tagpore, Panabo City."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate line stringing along Eco West Drive to Times Beach Ecoland, Davao City.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-29-and-30-in-the-cities-of-davao-and-panabo",
+      "map_url": "",
+      "hash": "046f2246a37e",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-28-and-december-1--0": {
+      "id": "dlp-switching-power-interruptions-on-november-28-and-december-1--0",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-28",
+      "dates": [
+        "2026-11-28"
+      ],
+      "title": "These are necessary to facilitate substation work at ERA Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-28T01:00:00+08:00",
+          "end": "2026-11-28T04:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To avoid a longer power interruption, loads from the affected lines will be transferred to a nearby substation for 30 minutes at any time between 1:00 a.m. and 4:00 a.m. on Saturday, November 28."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to facilitate substation work at ERA Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-28-and-december-1-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "7f6e97564da4",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-28-and-december-1--1": {
+      "id": "dlp-switching-power-interruptions-on-november-28-and-december-1--1",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-12-01",
+      "dates": [
+        "2026-12-01"
+      ],
+      "title": "These are necessary to facilitate substation work at ERA Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-01T01:00:00+08:00",
+          "end": "2026-12-01T04:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization or return of loads to their normal setup will be conducted for 30 minutes at any time between 1:00 a.m. and 4:00 a.m. on Tuesday, December 1. Specifically affected are customers in the entire Lanang area, from Davao Park District to Damosa, and to Azuela Cove, and going to J. Also affected are those from Steniel Bunawan to J. Laurel, Panabo to Gredu Poblacion area; portions of Gredu to Tadeco Road up to Nanyo Central Elementary School, and nearby areas; portions of Brgy. San Francisco (Poblacion), and portions of Carmen areas, from Flying V Carmen to Tuganay, and nearby areas; entire Buhangin area, from Samulco, including Cabantian to Indangan areas, Buhangin Diversion Road up to DPWH Panacan; entire Panacan up to Tibungco, and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "San Francisco (Poblacion)",
+            "town": "Davao City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "These are necessary to facilitate substation work at ERA Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-28-and-december-1-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "af7fae4c6e6a",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-28-and-december-1--2": {
+      "id": "dlp-switching-power-interruptions-on-november-28-and-december-1--2",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-28",
+      "dates": [
+        "2026-11-28"
+      ],
+      "title": "These are necessary to facilitate substation work at ERA Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-28T01:00:00+08:00",
+          "end": "2026-11-28T04:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, customers from the entire Pampanga area going south of Daang Maharlika Highway up to Insular Village and Lizada Village; and the entire Pampanga area going north of Daang Maharlika Highway up to DPWH Panacan, including Sasa, will experience the 30-minute normalization at any time between 1:00 a.m. and 4:00 a.m. on Saturday, November 28."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to facilitate substation work at ERA Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-28-and-december-1-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "fb583c3d740f",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-28-and-december-1--3": {
+      "id": "dlp-switching-power-interruptions-on-november-28-and-december-1--3",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-28",
+      "dates": [
+        "2026-11-28"
+      ],
+      "title": "These are necessary to facilitate substation work at ERA Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-28T01:00:00+08:00",
+          "end": "2026-11-28T21:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, an 8-hour power outage will be implemented from 1:00 a.m. to 9:00 p.m. on Saturday, November 28. Customers from MK Central Building going to Acacia Hotel, including Carmelite Road, Hillside Subdivision, Pioneer Drive, Banawe Street, Tebow Cure Hospital, and nearby areas will experience this service disruption."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to facilitate substation work at ERA Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-28-and-december-1-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "1c5318da123e",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-28-and-december-1--4": {
+      "id": "dlp-switching-power-interruptions-on-november-28-and-december-1--4",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-28",
+      "dates": [
+        "2026-11-28"
+      ],
+      "title": "These are necessary to facilitate substation work at ERA Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-28T09:00:00+08:00",
+          "end": "2026-11-28T10:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Lastly, another normalization activity will be conducted for 30 minutes at any time between 9:00 a.m. and 10:00 a.m. on Saturday, November 28. Specifically affected are customers from portions of J."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "These are necessary to facilitate substation work at ERA Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-28-and-december-1-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "19647a31928a",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-0": {
+      "id": "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-0",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-20",
+      "dates": [
+        "2026-11-20"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-20T01:00:00+08:00",
+          "end": "2026-11-20T02:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To avoid a longer power interruption, loads from the affected lines will be transferred to a nearby substation for 45 minutes at any time between 1:00 a.m. and 2:00 a.m."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-22-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "10fd238647ca",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-1": {
+      "id": "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-1",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-20",
+      "dates": [
+        "2026-11-20"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-20T09:00:00+08:00",
+          "end": "2026-11-20T10:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, the normalization or return of loads to their normal setup will be conducted for 45 minutes at any time between 9:00 a.m. and 10:00 a.m. Specifically affected are customers from Steniel Bunawan to J. Laurel, Panabo to Gredu Poblacion area; portions of Gredu to Tadeco Road up to Nanyo Central Elementary School and nearby areas; portions of Brgy. San Francisco (Poblacion), and portions of Carmen areas from Flying V Carmen to Tuganay and nearby areas."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "San Francisco (Poblacion)",
+            "town": "Davao City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-22-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "06797b4365e8",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-2": {
+      "id": "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-2",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-20",
+      "dates": [
+        "2026-11-20"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-20T01:00:00+08:00",
+          "end": "2026-11-20T02:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, customers in Bunawan to Steniel Plant and nearby areas, Panabo Poblacion areas, from Roxas Street to Quezon Street and nearby areas will also be affected by the 45-minute load transfer at any time between 1:00 a.m. and 2:00 a.m."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-22-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "d785a9088242",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-3": {
+      "id": "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-3",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-20",
+      "dates": [
+        "2026-11-20"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-20T05:00:00+08:00",
+          "end": "2026-11-20T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Load transfer will be conducted for 30 minutes at any time between 5:00 a.m. and 6:00 a.m."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-22-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "6fb85cd12da7",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-4": {
+      "id": "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-4",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-20",
+      "dates": [
+        "2026-11-20"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-20T13:00:00+08:00",
+          "end": "2026-11-20T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, normalization will be conducted for 30 minutes anytime between 1:00 p.m. and 2:00 p.m. Specifically affected are customers from portions of J. Laurel Avenue from GMall to portions of Quirino Avenue up to Penong's Mabini and portions of Sta."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-22-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "0674ea1a9598",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-5": {
+      "id": "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-5",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-20",
+      "dates": [
+        "2026-11-20"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-20T05:00:00+08:00",
+          "end": "2026-11-20T13:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, an 8-hour power outage will be implemented from 5:00 a.m. to 1:00 p.m. Customers along Palma Gil Street from Cocogen Insurance up to Central District Hotel; Recto, Avida Towers up to a portion of Roxas Avenue to ADDU and Peaklane and nearby areas, will be affected by this service disruption."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-22-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "940fc7dc4964",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-6": {
+      "id": "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-6",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-20",
+      "dates": [
+        "2026-11-20"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-20T07:00:00+08:00",
+          "end": "2026-11-20T08:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Load transfer will be conducted for 30 minutes at any time between 7:00 a.m. and 8:00 a.m. Specifically affected are those from Davao-Cotabato Road corner Acacia to Bolton Bridge, including First Avenue, Mangga Street, and Champaca Street; along Quimpo Boulevard, from ET KTV Quimpo Boulevard up to LTO Boulevard Office, including portions of Eco West Drive and nearby areas. Also affected are customers from Quirino Avenue to Bankerohan areas, including Fr. Selga Street, San Pedro Extension, Camus Extension, and portions of A."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-22-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "5a8d4264bf0e",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-7": {
+      "id": "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-7",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-20",
+      "dates": [
+        "2026-11-20"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-20T07:00:00+08:00",
+          "end": "2026-11-20T15:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "To facilitate the necessary work, an 8-hour power outage will be implemented from 7:00 a.m. to 3:00 p.m. Customers along Jaroda Road and nearby areas; Quimpo Boulevard from corner Tulip Street up to ET KTV and nearby areas; and from Davao Light Ecoland Substation Tulip Street up to corner 1st Avenue, Juna Subdivision, will be affected by this scheduled power outage."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-22-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "5c509a646c81",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-8": {
+      "id": "dlp-switching-power-interruptions-on-november-22-in-davao-city-a-8",
+      "utility": "Davao Light",
+      "type": "maintenance",
+      "date": "2026-11-20",
+      "dates": [
+        "2026-11-20"
+      ],
+      "title": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "cities": [
+        "Davao City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-20T15:00:00+08:00",
+          "end": "2026-11-20T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Meanwhile, normalization will be conducted for 30 minutes at any time between 3:00 p.m. and 4:00 p.m., affecting customers from Davao-Cotabato Road corner Acacia to Bolton Bridge, including First Avenue, Mangga Street, and Champaca Street; along Quimpo Boulevard; from ET KTV Quimpo Boulevard up to LTO Boulevard Office, including portions of Eco West Drive and nearby areas; and downtown areas from Bolton Bridge to the entire Boulevard."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "The first set of switching power interruptions is necessary to facilitate substation work at Gredu Substation.",
+      "source_url": "https://www.davaolight.com/post/switching-power-interruptions-on-november-22-in-davao-city-and-davao-del-norte",
+      "map_url": "",
+      "hash": "7d135a7742f7",
+      "first_seen": "2026-12-16T20:23:53+08:00",
+      "status": "listed",
+      "changes": []
+    }
+  }
+}

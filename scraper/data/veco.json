@@ -1,0 +1,2454 @@
+{
+  "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
+  "updated_at": "2026-12-16T20:23:36+08:00",
+  "schedules": {
+    "veco-service-interruption-december-13-18-2026-0": {
+      "id": "veco-service-interruption-december-13-18-2026-0",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Binaliw, Pit-os & Pulangbato by facilitating primary line upgrading.",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-13T07:00:00+08:00",
+          "end": "2026-12-13T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Binaliw, Pit-os & Pulangbato, Cebu City, along portions of A. Minoza Street, Miramonte-Riverdale Road, Tapuko Road and Binaliw Road."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Binaliw",
+            "town": "Cebu City"
+          },
+          {
+            "name": "Pit-os",
+            "town": "Cebu City"
+          },
+          {
+            "name": "Pulangbato",
+            "town": "Cebu City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Binaliw, Pit-os & Pulangbato by facilitating primary line upgrading.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/2kfzsums",
+      "hash": "bdf63178da00",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-1": {
+      "id": "veco-service-interruption-december-13-18-2026-1",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Lahug by facilitating extension of primary lines (line stringing) and installation of distribution transformer and installation of p",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-16T09:00:00+08:00",
+          "end": "2026-12-16T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Lahug, Cebu City, along portion of the road near B4 Elisa Valley leading to The Furniture Shop Cebu."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Lahug",
+            "town": "Cebu City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Lahug by facilitating extension of primary lines (line stringing) and installation of distribution transformer and installation of primary pole.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/3dncv4t3",
+      "hash": "b8c38c1064a0",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-2": {
+      "id": "veco-service-interruption-december-13-18-2026-2",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Punta Princesa by facilitating installation of distribution transformer and installation of primary pole.",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-16T09:00:00+08:00",
+          "end": "2026-12-16T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Punta Princesa, Cebu City, along portion of F. Llamas Street."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Punta Princesa",
+            "town": "Cebu City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Punta Princesa by facilitating installation of distribution transformer and installation of primary pole.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/32u5ryp5",
+      "hash": "a954a36944c7",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-3": {
+      "id": "veco-service-interruption-december-13-18-2026-3",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "title": "To improve the reliability of the distribution system serving Cebu Business Park by facilitating switchgear PMS.",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-16T21:00:00+08:00",
+          "end": "2026-12-17T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Cebu Business Park, Cebu City, along Siquijor Road, Insular, ACC Mall, FGU, Johndorf Tower, SEDA, Master Tower, Apple One, Ayala Parking Building."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Cebu Business Park by facilitating switchgear PMS.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/4h8rxzsf",
+      "hash": "b6cddd67942a",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-4": {
+      "id": "veco-service-interruption-december-13-18-2026-4",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Apas & Lahug by facilitating installation of primary pole and relocation of primary pole as per customer request.",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-17T09:00:00+08:00",
+          "end": "2026-12-17T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Apas & Lahug, Cebu City, along portions of Stephenson St. & Wilson St."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Apas",
+            "town": "Cebu City"
+          },
+          {
+            "name": "Lahug",
+            "town": "Cebu City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Apas & Lahug by facilitating installation of primary pole and relocation of primary pole as per customer request.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/4atvx7sc",
+      "hash": "ddf3256a8d23",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-5": {
+      "id": "veco-service-interruption-december-13-18-2026-5",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Pagsabungan by facilitating installation of distribution transformer and installation of primary pole.",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-15T09:00:00+08:00",
+          "end": "2026-12-15T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Pagsabungan, Mandaue City, along portions of P. Sanchez Road and roads leading to Betonval Readyconcreate Incorporated."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Pagsabungan",
+            "town": "Mandaue City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Pagsabungan by facilitating installation of distribution transformer and installation of primary pole.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/5dpwyuea",
+      "hash": "3c73df60cf2d",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-6": {
+      "id": "veco-service-interruption-december-13-18-2026-6",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Cambaro by facilitating rerouting of secondary lines.",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-16T09:00:00+08:00",
+          "end": "2026-12-16T15:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Cambaro, Mandaue City, along portions of F. Mendoza Street and roads leading to Purok Ampalaya."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Cambaro",
+            "town": "Mandaue City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Cambaro by facilitating rerouting of secondary lines.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/3w3mw4d2",
+      "hash": "a265b52d182c",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-7": {
+      "id": "veco-service-interruption-december-13-18-2026-7",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "title": "To increase the capacity of the distribution system serving Brgy. Basak, Paknaan & Labogon by facilitating installation of distribution transformer.",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-16T22:00:00+08:00",
+          "end": "2026-12-17T05:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Basak, Paknaan & Labogon, Mandaue City, along portion of Cebu National Road."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Basak",
+            "town": "Mandaue City"
+          },
+          {
+            "name": "Paknaan",
+            "town": "Mandaue City"
+          },
+          {
+            "name": "Labogon",
+            "town": "Mandaue City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To increase the capacity of the distribution system serving Brgy. Basak, Paknaan & Labogon by facilitating installation of distribution transformer.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/4nf8e3k2",
+      "hash": "866a510da5aa",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-8": {
+      "id": "veco-service-interruption-december-13-18-2026-8",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Lawaan I, Linao, Mohon & San Isidro by facilitating tapping of primary lines and upgrading of distribution transformer and relocatio",
+      "cities": [
+        "Talisay City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-15T09:00:00+08:00",
+          "end": "2026-12-15T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Lawaan I, Linao, Mohon & San Isidro, Talisay City, along portions of C. Bacaltos, Fidel Bas Rd., San Isidro Rd., Cebu South Coastal Road & San Isidor Road."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Lawaan I",
+            "town": "Talisay City"
+          },
+          {
+            "name": "Linao",
+            "town": "Talisay City"
+          },
+          {
+            "name": "Mohon",
+            "town": "Talisay City"
+          },
+          {
+            "name": "San Isidro",
+            "town": "Talisay City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Lawaan I, Linao, Mohon & San Isidro by facilitating tapping of primary lines and upgrading of distribution transformer and relocation of secondary pole as per customer request.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/b54mayn5",
+      "hash": "5f8c9c90beaf",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-9": {
+      "id": "veco-service-interruption-december-13-18-2026-9",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. San Roque by facilitating secondary line upgrading and upgrading of distribution transformer.",
+      "cities": [
+        "Talisay City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-16T09:00:00+08:00",
+          "end": "2026-12-16T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. San Roque, Talisay City, along portion of Judge Leoncio P. Abarquez St."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "San Roque",
+            "town": "Talisay City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. San Roque by facilitating secondary line upgrading and upgrading of distribution transformer.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/2ffm2yze",
+      "hash": "1686ee7e47a8",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-10": {
+      "id": "veco-service-interruption-december-13-18-2026-10",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Biasong by facilitating secondary line upgrading and upgrading of distribution transformer.",
+      "cities": [
+        "Talisay City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-17T09:00:00+08:00",
+          "end": "2026-12-17T15:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Biasong, Talisay City, along portions of Central Biasong Road."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Biasong",
+            "town": "Talisay City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Biasong by facilitating secondary line upgrading and upgrading of distribution transformer.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/4ama5384",
+      "hash": "b71cf4c2820e",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-11": {
+      "id": "veco-service-interruption-december-13-18-2026-11",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Tinaan by facilitating 69kV pole installation and dressing.",
+      "cities": [
+        "Naga City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-17T22:00:00+08:00",
+          "end": "2026-12-18T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Tinaan, City of Naga, along portions of Cebu South Road, Lower South Tina-an St. & Relocation Street."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Tinaan",
+            "town": "Naga City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Tinaan by facilitating 69kV pole installation and dressing.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/yx9ypjbe",
+      "hash": "6b91106be05c",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-12": {
+      "id": "veco-service-interruption-december-13-18-2026-12",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Lanipga & Panas by facilitating extension of primary lines (line stringing) and installation of primary lines.",
+      "cities": [
+        "Consolacion"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-18T08:00:00+08:00",
+          "end": "2026-12-18T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Lanipga & Panas, Consolacion, along portions of the road leading to Panas Elementary School, Panas Falls & Dagongdong Basketball Court."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Lanipga",
+            "town": "Consolacion"
+          },
+          {
+            "name": "Panas",
+            "town": "Consolacion"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Lanipga & Panas by facilitating extension of primary lines (line stringing) and installation of primary lines.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/mpduej5s",
+      "hash": "d9a2f6cadfd4",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-13": {
+      "id": "veco-service-interruption-december-13-18-2026-13",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. San Vicente by facilitating line reliability works of secondary lines.",
+      "cities": [
+        "Liloan"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-14T09:00:00+08:00",
+          "end": "2026-12-14T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. San Vicente, Liloan, along portions of Aguinaldo St."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "San Vicente",
+            "town": "Liloan"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. San Vicente by facilitating line reliability works of secondary lines.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/mvxdx925",
+      "hash": "eea79f997b97",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-14": {
+      "id": "veco-service-interruption-december-13-18-2026-14",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "title": "To increase the capacity of the distribution system serving Brgy. San Vicente by facilitating upgrading of distribution transformer.",
+      "cities": [
+        "Liloan"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-17T09:00:00+08:00",
+          "end": "2026-12-17T15:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. San Vicente, Liloan, along portions of Purok Limogmog, Curva"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "San Vicente",
+            "town": "Liloan"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To increase the capacity of the distribution system serving Brgy. San Vicente by facilitating upgrading of distribution transformer.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/57ttdumu",
+      "hash": "5fee752975a9",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-15": {
+      "id": "veco-service-interruption-december-13-18-2026-15",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Pakigne & Tungkil by facilitating installation of distribution transformer and primary line upgrading.",
+      "cities": [
+        "Minglanilla"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-13T06:00:00+08:00",
+          "end": "2026-12-13T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Pakigne & Tungkil, Minglanilla, along portions of Linao-Lipata-Tungkil Road, Sitio Libo Road, Brgy. Tungkil Road."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Pakigne",
+            "town": "Minglanilla"
+          },
+          {
+            "name": "Tungkil",
+            "town": "Minglanilla"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Pakigne & Tungkil by facilitating installation of distribution transformer and primary line upgrading.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/ye5u2bsv",
+      "hash": "5202be495141",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-16": {
+      "id": "veco-service-interruption-december-13-18-2026-16",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Cabatbatan, Ilaya, Poblacion North, San Isidro & Tananas by facilitating 69kV pole installation and dressing.",
+      "cities": [
+        "San Fernando"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-14T22:00:00+08:00",
+          "end": "2026-12-15T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Cabatbatan, Ilaya, Poblacion North, San Isidro & Tananas, San Fernando, along portions of Cebu South Road, Ilaya-San Isidro Road and roads leading to San Isidro Elementary School."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Cabatbatan",
+            "town": "San Fernando"
+          },
+          {
+            "name": "Ilaya",
+            "town": "San Fernando"
+          },
+          {
+            "name": "Poblacion North",
+            "town": "San Fernando"
+          },
+          {
+            "name": "San Isidro",
+            "town": "San Fernando"
+          },
+          {
+            "name": "Tananas",
+            "town": "San Fernando"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Cabatbatan, Ilaya, Poblacion North, San Isidro & Tananas by facilitating 69kV pole installation and dressing.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/2wuxmd7v",
+      "hash": "17db91b90b0f",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-13-18-2026-17": {
+      "id": "veco-service-interruption-december-13-18-2026-17",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Balud by facilitating relocation of guy and reconstruction of secondary lines.",
+      "cities": [
+        "San Fernando"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-16T09:00:00+08:00",
+          "end": "2026-12-16T13:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Balud, San Fernando, along portions of Brgy. Balud Road."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Balud",
+            "town": "San Fernando"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Balud by facilitating relocation of guy and reconstruction of secondary lines.",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-13-18-2026",
+      "map_url": "https://tinyurl.com/2s9kc6d8",
+      "hash": "33ec8c08b2f3",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-0": {
+      "id": "veco-service-interruption-december-6-12-2026-0",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Luz by facilitating installation of power cables for underground power lines",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-07T07:00:00+08:00",
+          "end": "2026-12-07T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Luz, Cebu City, along portion of Cardinal Rosales Ave only."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Luz",
+            "town": "Cebu City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Luz by facilitating installation of power cables for underground power lines",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/2ydnuyqt",
+      "hash": "fa713941d18d",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-1": {
+      "id": "veco-service-interruption-december-6-12-2026-1",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Luz by facilitating installation of power cables for underground power lines",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-09T07:00:00+08:00",
+          "end": "2026-12-09T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Luz, Cebu City, along portions of Siquijor Rd only."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Luz",
+            "town": "Cebu City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Luz by facilitating installation of power cables for underground power lines",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/2h84c9m7",
+      "hash": "f96234da31bc",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-2": {
+      "id": "veco-service-interruption-december-6-12-2026-2",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Guadalupe & Kalunasan by facilitating rerouting of primary lines",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-09T09:00:00+08:00",
+          "end": "2026-12-09T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgys. Guadalupe & Kalunasan, Cebu City, along portions of Don A. Quijada Street, J. Labra Street, Tuscania Road & V. Rama Avenue"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Guadalupe",
+            "town": "Cebu City"
+          },
+          {
+            "name": "Kalunasan",
+            "town": "Cebu City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Guadalupe & Kalunasan by facilitating rerouting of primary lines",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/27l2azt4",
+      "hash": "0a054ee16ae8",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-3": {
+      "id": "veco-service-interruption-december-6-12-2026-3",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Binaliw by facilitating installation of distribution transformer and installation of primary pole",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-09T09:00:00+08:00",
+          "end": "2026-12-09T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Binaliw, Cebu City, along portion of Binaliw Road"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Binaliw",
+            "town": "Cebu City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Binaliw by facilitating installation of distribution transformer and installation of primary pole",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/2dbmwuxf",
+      "hash": "e3701f016f51",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-4": {
+      "id": "veco-service-interruption-december-6-12-2026-4",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "title": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Babag, Bonbon, Buot & Pung-ol Sibugay by facilitating relocation of primary pole as per custome",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-10T07:00:00+08:00",
+          "end": "2026-12-10T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgys. Babag, Bonbon, Buot & Pung-ol Sibugay, Cebu City, along portions of Bonbon-Sudlon 2 Barangay Road & Cebu Transcentral Highway"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Babag",
+            "town": "Cebu City"
+          },
+          {
+            "name": "Bonbon",
+            "town": "Cebu City"
+          },
+          {
+            "name": "Buot",
+            "town": "Cebu City"
+          },
+          {
+            "name": "Pung-ol Sibugay",
+            "town": "Cebu City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Babag, Bonbon, Buot & Pung-ol Sibugay by facilitating relocation of primary pole as per customer request",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/22fk4y6b",
+      "hash": "c4c9b3978e2c",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-5": {
+      "id": "veco-service-interruption-december-6-12-2026-5",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "title": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Cambaro, Ibabao-Estancia, Maguikay, Paknaan, Tabok & Tipolo by facilitating relocation of prima",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-06T06:00:00+08:00",
+          "end": "2026-12-06T18:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgys. Cambaro, Ibabao-Estancia, Maguikay, Paknaan, Tabok & Tipolo, Mandaue City, along portions of Central Nautical Highway, M.C. Briones Street, M.D. Echavez Street, N.S. Cabahug Street, P. Ouano Road & S.B. Cabahug Street"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Cambaro",
+            "town": "Mandaue City"
+          },
+          {
+            "name": "Ibabao-Estancia",
+            "town": "Mandaue City"
+          },
+          {
+            "name": "Maguikay",
+            "town": "Mandaue City"
+          },
+          {
+            "name": "Paknaan",
+            "town": "Mandaue City"
+          },
+          {
+            "name": "Tabok",
+            "town": "Mandaue City"
+          },
+          {
+            "name": "Tipolo",
+            "town": "Mandaue City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Cambaro, Ibabao-Estancia, Maguikay, Paknaan, Tabok & Tipolo by facilitating relocation of primary pole as per customer request",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/2s3mdurb",
+      "hash": "3d85c0debd10",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-6": {
+      "id": "veco-service-interruption-december-6-12-2026-6",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Centro & Tipolo by facilitating removal of line device hardware (DS/FCO/Insulator/LBS) and installation of automatic reclosing devic",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-09T22:00:00+08:00",
+          "end": "2026-12-10T05:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgys. Centro & Tipolo, Mandaue City, along portions of Ouano Avenue, F.E. Zuellig Avenue, A. Soriano Avenue, Jose L. Briones & J.M. Ceniza, including portion of Sitio Bohol-Bohol"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Centro",
+            "town": "Mandaue City"
+          },
+          {
+            "name": "Tipolo",
+            "town": "Mandaue City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Centro & Tipolo by facilitating removal of line device hardware (DS/FCO/Insulator/LBS) and installation of automatic reclosing device (recloser)",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/33hx3my6",
+      "hash": "df39329583c2",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-7": {
+      "id": "veco-service-interruption-december-6-12-2026-7",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Canduman & Cubacub by facilitating tapping of primary lines",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-11T09:00:00+08:00",
+          "end": "2026-12-11T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgys. Canduman & Cubacub, Mandaue City, along portion of H. Abellana Street"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Canduman",
+            "town": "Mandaue City"
+          },
+          {
+            "name": "Cubacub",
+            "town": "Mandaue City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Canduman & Cubacub by facilitating tapping of primary lines",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/24mcq86d",
+      "hash": "c69923854ddf",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-8": {
+      "id": "veco-service-interruption-december-6-12-2026-8",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Dumlog by facilitating reconstruction of primary lines",
+      "cities": [
+        "Talisay City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-08T08:00:00+08:00",
+          "end": "2026-12-08T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Dumlog, Talisay City, along portions of San Isidro Road & Tres Aliños Street"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Dumlog",
+            "town": "Talisay City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Dumlog by facilitating reconstruction of primary lines",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/5ejmexsb",
+      "hash": "a0f510dcbc2c",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-9": {
+      "id": "veco-service-interruption-december-6-12-2026-9",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Inayagan by facilitating 69kV pole installation and dressing",
+      "cities": [
+        "Naga City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-07T22:00:00+08:00",
+          "end": "2026-12-08T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Inayagan, City of Naga, along portion of Cebu South Road"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Inayagan",
+            "town": "Naga City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Inayagan by facilitating 69kV pole installation and dressing",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/ycxssm62",
+      "hash": "727e684063e5",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-10": {
+      "id": "veco-service-interruption-december-6-12-2026-10",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "title": "To increase the capacity of the distribution system serving Brgy. Pitalo & Langtad by facilitating installation of distribution transformer",
+      "cities": [
+        "Naga City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-09T09:00:00+08:00",
+          "end": "2026-12-09T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgys. Pitalo & Langtad, San Fernando & City of Naga, along portion of Cebu South Road"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Pitalo",
+            "town": "Naga City"
+          },
+          {
+            "name": "Langtad",
+            "town": "Naga City"
+          },
+          {
+            "name": "San Fernando",
+            "town": "Naga City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To increase the capacity of the distribution system serving Brgy. Pitalo & Langtad by facilitating installation of distribution transformer",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/26fg3x3g",
+      "hash": "2856e0a8ed76",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-11": {
+      "id": "veco-service-interruption-december-6-12-2026-11",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Tuyan by facilitating 69kV pole installation and dressing",
+      "cities": [
+        "Naga City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-10T22:00:00+08:00",
+          "end": "2026-12-11T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Tuyan, City of Naga, along portion of Cebu South Road"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Tuyan",
+            "town": "Naga City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Tuyan by facilitating 69kV pole installation and dressing",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/239pfdga",
+      "hash": "218a9a982152",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-12": {
+      "id": "veco-service-interruption-december-6-12-2026-12",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "title": "To increase the capacity of the distribution system serving Brgy. Jugan, Tayud & Yati by facilitating upgrading of distribution transformer",
+      "cities": [
+        "Consolacion"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-08T09:00:00+08:00",
+          "end": "2026-12-08T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgys. Jugan, Tayud & Yati, Consolacion & Liloan, along portions of Bagong Daan Road"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Jugan",
+            "town": "Consolacion"
+          },
+          {
+            "name": "Tayud",
+            "town": "Consolacion"
+          },
+          {
+            "name": "Yati",
+            "town": "Consolacion"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To increase the capacity of the distribution system serving Brgy. Jugan, Tayud & Yati by facilitating upgrading of distribution transformer",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/ypaf83zb",
+      "hash": "9339ffb15186",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-13": {
+      "id": "veco-service-interruption-december-6-12-2026-13",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Jubay by facilitating 69kV pole installation and dressing",
+      "cities": [
+        "Liloan"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-10T07:00:00+08:00",
+          "end": "2026-12-10T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Jubay, Liloan, along portion of Fatima Rd., including portions of Sitios Kaimpyang, Tubigan & San Antonio"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Jubay",
+            "town": "Liloan"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Jubay by facilitating 69kV pole installation and dressing",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/282hzg6o",
+      "hash": "935cd64133fe",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-14": {
+      "id": "veco-service-interruption-december-6-12-2026-14",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "title": "To increase the capacity of the distribution system serving Brgy. Camp 7 by facilitating installation of distribution transformer",
+      "cities": [
+        "Minglanilla"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-09T09:00:00+08:00",
+          "end": "2026-12-09T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgy. Camp 7, Minglanilla, along portion of Brgy. Camp 8 Rd."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Camp 7",
+            "town": "Minglanilla"
+          },
+          {
+            "name": "Camp 8 Rd",
+            "town": "Minglanilla"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To increase the capacity of the distribution system serving Brgy. Camp 7 by facilitating installation of distribution transformer",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/2832fbh3",
+      "hash": "b86df1a10a7b",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-december-6-12-2026-15": {
+      "id": "veco-service-interruption-december-6-12-2026-15",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Ilaya, Pitalo, Poblacion North, San Isidro & Tananas by facilitating line reliability works of secondary lines",
+      "cities": [
+        "San Fernando"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-08T09:00:00+08:00",
+          "end": "2026-12-08T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Brgys. Ilaya, Pitalo, Poblacion North, San Isidro & Tananas, San Fernando, along portions of Climaco St., Ilaya-San Isidro Rd., Manapsal St., Paradero St., Tananas Rd., Tapere St., Yangyang St. & Cebu South Rd."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Ilaya",
+            "town": "San Fernando"
+          },
+          {
+            "name": "Pitalo",
+            "town": "San Fernando"
+          },
+          {
+            "name": "Poblacion North",
+            "town": "San Fernando"
+          },
+          {
+            "name": "San Isidro",
+            "town": "San Fernando"
+          },
+          {
+            "name": "Tananas",
+            "town": "San Fernando"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Ilaya, Pitalo, Poblacion North, San Isidro & Tananas by facilitating line reliability works of secondary lines",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "map_url": "https://tinyurl.com/3buvjrc3",
+      "hash": "21d9f04375ae",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-0": {
+      "id": "veco-service-interruption-november-29-december-5-2026-0",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-11-29",
+      "dates": [
+        "2026-11-29"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Binaliw by facilitating primary line upgrading",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-29T07:00:00+08:00",
+          "end": "2026-11-29T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Binaliw, Cebu City, along portion of Binaliw Road."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Binaliw by facilitating primary line upgrading",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/42nzv5ax",
+      "hash": "7a6ea5d594d0",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-1": {
+      "id": "veco-service-interruption-november-29-december-5-2026-1",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-11-30",
+      "dates": [
+        "2026-11-30"
+      ],
+      "title": "To increase the capacity of the distribution system serving Brgy. Inayawan by facilitating extension of primary lines (line stringing)",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-30T07:00:00+08:00",
+          "end": "2026-11-30T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Inayawan, Cebu City, along portion of Cebu South Coastal Rd."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To increase the capacity of the distribution system serving Brgy. Inayawan by facilitating extension of primary lines (line stringing)",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/32zsr36n",
+      "hash": "d4b974523ed5",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-2": {
+      "id": "veco-service-interruption-november-29-december-5-2026-2",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-01",
+      "dates": [
+        "2026-12-01"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Tisa by facilitating rerouting of primary lines",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-01T09:00:00+08:00",
+          "end": "2026-12-01T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion Tisa, of Cebu City, along portion of Cebu S Hills Rd."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Tisa by facilitating rerouting of primary lines",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/3xbm225d",
+      "hash": "13fb8acdff61",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-3": {
+      "id": "veco-service-interruption-november-29-december-5-2026-3",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Labangon by facilitating rerouting of primary lines",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-02T09:00:00+08:00",
+          "end": "2026-12-02T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Labangon, Cebu City, along portions of A. Lopez St. & Balaga Drive."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Labangon by facilitating rerouting of primary lines",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/yc6dzyhy",
+      "hash": "5353f6e9c6e1",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-4": {
+      "id": "veco-service-interruption-november-29-december-5-2026-4",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "title": "To increase the capacity of the distribution system serving Brgy. Guadalupe by facilitating extension of primary lines (line stringing)",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-02T08:00:00+08:00",
+          "end": "2026-12-02T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Guadalupe Cebu City, along portion of Jade Extension"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To increase the capacity of the distribution system serving Brgy. Guadalupe by facilitating extension of primary lines (line stringing)",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/8zj34yy3",
+      "hash": "fad37d4aede2",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-5": {
+      "id": "veco-service-interruption-november-29-december-5-2026-5",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-03",
+      "dates": [
+        "2026-12-03"
+      ],
+      "title": "To increase the capacity of the distribution system serving Brgy. Camputhaw by facilitating installation of distribution transformer",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-03T05:30:00+08:00",
+          "end": "2026-12-03T13:30:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Camputhaw, Cebu City, along portions of Queen's road and Middle Road."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To increase the capacity of the distribution system serving Brgy. Camputhaw by facilitating installation of distribution transformer",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/3pchyd2z",
+      "hash": "e3ac41c4b417",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-6": {
+      "id": "veco-service-interruption-november-29-december-5-2026-6",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "title": "To prevent unnecessary interruptions due to anticipated system fault/damage Brgy. Basak San Nicolas, Duljo Fatima, Mambaling, San Nicolas Proper, Sawang Calero & San Roque by facilitating Hotspot Corr",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-04T08:00:00+08:00",
+          "end": "2026-12-04T11:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Basak San Nicolas, Duljo Fatima, Mambaling, San Nicolas Proper, Sawang Calero & San Roque, Cebu City along portions of B. Aranas St., P. Sanchez St., Tomas Abella St., C. Padilla St."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To prevent unnecessary interruptions due to anticipated system fault/damage Brgy. Basak San Nicolas, Duljo Fatima, Mambaling, San Nicolas Proper, Sawang Calero & San Roque by facilitating Hotspot Correction",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/4h8vc9hr",
+      "hash": "357b340b1abb",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-7": {
+      "id": "veco-service-interruption-november-29-december-5-2026-7",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Ermita & Pahina Central by facilitating relocation of guy",
+      "cities": [
+        "Cebu City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-05T06:00:00+08:00",
+          "end": "2026-12-05T12:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Ermita & Pahina Central, Cebu City, along portions of Noli Me Tangere Street, Kawit Street, El Felibusterismo Street, Magallanes Street, Panganiban Street, J. Climaco Street, Dimas-alang Street, and Candido Padilla Street."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Ermita & Pahina Central by facilitating relocation of guy",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/3szw2j6w",
+      "hash": "015cfc5d3efc",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-8": {
+      "id": "veco-service-interruption-november-29-december-5-2026-8",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-11-29",
+      "dates": [
+        "2026-11-29"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Cabancalan, Casuntingan & Banilad by facilitating 69kV pole installation and dressing and installation of primary pole",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-29T08:00:00+08:00",
+          "end": "2026-11-29T17:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Cabancalan, Casuntingan & Banilad, Mandaue City, along portions of M.L. Quezon Avenue, F.P. Tudtud Compound Road, E. Aguirre Street, Greenhills Road & roads leading to Casuntingan Barangay Hall."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Hall",
+            "town": "Mandaue City"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Cabancalan, Casuntingan & Banilad by facilitating 69kV pole installation and dressing and installation of primary pole",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/4x7uexfr",
+      "hash": "d2f27a081468",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-9": {
+      "id": "veco-service-interruption-november-29-december-5-2026-9",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-11-30",
+      "dates": [
+        "2026-11-30"
+      ],
+      "title": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Umapad by facilitating relocation of primary pole as per customer request",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-11-30T06:00:00+08:00",
+          "end": "2026-11-30T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Umapad, Mandaue City, along portions of Plaridel St., & D.M. Cortes St."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Umapad by facilitating relocation of primary pole as per customer request",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/3j66wkbs",
+      "hash": "c9fa09c19f93",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-10": {
+      "id": "veco-service-interruption-november-29-december-5-2026-10",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-01",
+      "dates": [
+        "2026-12-01"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Pagsabungan by facilitating reconstruction of primary lines",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-01T09:00:00+08:00",
+          "end": "2026-12-01T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Pagsabungan, Mandaue City, along portion of H. Abellana St."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Pagsabungan by facilitating reconstruction of primary lines",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/4jfe2r7p",
+      "hash": "3bbe9b667b98",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-11": {
+      "id": "veco-service-interruption-november-29-december-5-2026-11",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Subangdaku by facilitating reconstruction of primary pole and removal of primary pole",
+      "cities": [
+        "Mandaue City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-04T22:00:00+08:00",
+          "end": "2026-12-05T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Subangdaku, Mandaue City, along portions of Hernan Cortes Street, F. Cabahug Street and roads leading to San Vicente Village."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Subangdaku by facilitating reconstruction of primary pole and removal of primary pole",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/56eak9dw",
+      "hash": "30aaa3de9050",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-12": {
+      "id": "veco-service-interruption-november-29-december-5-2026-12",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "title": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Cansojong by facilitating relocation of primary pole as per customer request",
+      "cities": [
+        "Talisay City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-02T09:00:00+08:00",
+          "end": "2026-12-02T15:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Cansojong, Talisay City, along portion of Rafael Rabaya Rd."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Cansojong by facilitating relocation of primary pole as per customer request",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/2xwfdfpz",
+      "hash": "1b0ad91c6f39",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-13": {
+      "id": "veco-service-interruption-november-29-december-5-2026-13",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Lataban, San Roque, San Vicente, Sta. Cruz, Tabla & Yati by facilitating installation of primary pole and installation of distributi",
+      "cities": [
+        "Liloan"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-02T09:00:00+08:00",
+          "end": "2026-12-02T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Lataban, San Roque, San Vicente, Sta. Cruz, Tabla & Yati, Liloan, along portions of San Vicente Brgy Road & Diversion Road"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Lataban, San Roque, San Vicente, Sta. Cruz, Tabla & Yati by facilitating installation of primary pole and installation of distribution",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/mr2c6pd5",
+      "hash": "f749f2d63cb8",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-14": {
+      "id": "veco-service-interruption-november-29-december-5-2026-14",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "title": "To improve the reliability of the distribution system serving Brgy. Jubay by facilitating 69kV pole installation and dressing",
+      "cities": [
+        "Liloan"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-02T07:00:00+08:00",
+          "end": "2026-12-02T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portion of Jubay, Portion of Liloan, along portion of Central Nautical Highway, including portion of Sitio Fatima"
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system serving Brgy. Jubay by facilitating 69kV pole installation and dressing",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/5d893x48",
+      "hash": "af2dc823fbb5",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-15": {
+      "id": "veco-service-interruption-november-29-december-5-2026-15",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "title": "To improve the reliability of the distribution system by facilitating 69kV pole installation and dressing",
+      "cities": [
+        "Naga City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-04T22:00:00+08:00",
+          "end": "2026-12-05T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Portions of Inayagan and Tuyan, City of Naga, along portions of Cebu South Road, Judge A. Larumbre Street, and Mazari Drive."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system by facilitating 69kV pole installation and dressing",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/2u5zv4fp",
+      "hash": "c8e97dcb27e1",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "veco-service-interruption-november-29-december-5-2026-16": {
+      "id": "veco-service-interruption-november-29-december-5-2026-16",
+      "utility": "Visayan Electric",
+      "type": "maintenance",
+      "date": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "title": "To improve the reliability of the distribution system by facilitating 69kV pole installation and dressing",
+      "cities": [
+        "Minglanilla City"
+      ],
+      "windows": [
+        {
+          "label": "",
+          "start": "2026-12-04T22:00:00+08:00",
+          "end": "2026-12-05T06:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "",
+          "circuit": "",
+          "windows": [],
+          "text": [
+            "Areas Affected: Portions of Tunghaan and Tungkop, Minglanilla , along portions of Cebu South Road and Primitiva Road."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "To improve the reliability of the distribution system by facilitating 69kV pole installation and dressing",
+      "source_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
+      "map_url": "https://tinyurl.com/2u5zv4fp",
+      "hash": "fb2e934f9cef",
+      "first_seen": "2026-12-16T20:23:36+08:00",
+      "status": "listed",
+      "changes": []
+    }
+  }
+}

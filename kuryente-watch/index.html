@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kuryente Watch</title>
-<meta name="description" content="May brownout ba sa inyo? Meralco planned brownouts by barangay, checked every 15 minutes, on a 7-day timeline.">
+<meta name="description" content="May brownout ba sa inyo? Planned brownouts by barangay from Meralco, Visayan Electric, Davao Light and Cotabato Light, on a 7-day timeline.">
 <meta property="og:title" content="Kuryente Watch: May brownout ba sa inyo?">
-<meta property="og:description" content="Meralco planned brownouts by barangay, checked every 15 minutes.">
+<meta property="og:description" content="Planned brownouts by barangay from Meralco, VECO, Davao Light and Cotabato Light. Free.">
 <meta property="og:url" content="https://enrud2-oss.github.io/kuryente-watch/">
 <meta property="og:site_name" content="Kuryente Watch">
 <meta property="og:locale" content="en_PH">
@@ -16,7 +16,7 @@
 <meta property="og:image:alt" content="Kuryente Watch: May brownout ba sa inyo? A week timeline of planned brownouts for your barangay.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kuryente Watch: May brownout ba sa inyo?">
-<meta name="twitter:description" content="Meralco planned brownouts by barangay, checked every 15 minutes. Free.">
+<meta name="twitter:description" content="Planned brownouts by barangay from Meralco, VECO, Davao Light and Cotabato Light. Free.">
 <meta name="twitter:image" content="https://enrud2-oss.github.io/kuryente-watch/card.png">
 <meta name="twitter:image:alt" content="Kuryente Watch: a week timeline of planned brownouts for your barangay.">
 <link rel="canonical" href="https://enrud2-oss.github.io/kuryente-watch/">
@@ -66,6 +66,7 @@ nav .links{display:flex;gap:18px}
 .chk{display:flex;gap:8px;align-items:center;margin:0;font-weight:500;white-space:nowrap}.chk input{width:auto;min-height:0}
 .bar .unclear{opacity:.35}
 .soon{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:99px;background:var(--yel);color:#10131c;font:700 13px Inter,sans-serif;vertical-align:middle}
+.srcs{margin-top:6px}.srcs a{font-weight:600}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:10}
 nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:14px max(5vw,16px);background:var(--band);color:#fff;border-bottom:1px solid #ffffff2a}
 nav .brand{font-size:22px;font-weight:800;margin-right:auto;display:flex;gap:10px;align-items:center}
@@ -185,7 +186,7 @@ footer ul{margin:0;padding-left:18px}
 <body>
 <nav aria-label="Main">
   <span class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#ff4d3d"/><path d="M14.5 4 7.5 14.5h5L11 22l7.5-11h-5z" fill="#fff"/></svg>Kuryente Watch</span>
-  <div class="links"><a href="#schedule">Schedule</a><a href="#alerts">Alerts</a><a href="#backup">Backup power</a><a href="#report">Report</a></div>
+  <div class="links"><a href="#schedule">Schedule</a><a href="#alerts">Alerts</a><a href="#backup">Backup power</a></div>
 </nav>
 
 <header class="band blue hero">
@@ -193,12 +194,12 @@ footer ul{margin:0;padding-left:18px}
     <div class="grid">
       <div class="intro">
         <h1>May brownout ba sa inyo?</h1>
-        <p class="mute lead">Meralco's planned brownouts by barangay, before they happen. Type your barangay to check, and share it with your neighbours.</p>
-        <p class="live" id="live">Loading Meralco schedules…</p>
+        <p class="mute lead">Planned brownouts by barangay from Meralco, Visayan Electric, Davao Light and Cotabato Light, before they happen. Type your barangay or street to check.</p>
+        <p class="live" id="live">Loading schedules…</p>
         <div class="pick">
           <div style="flex:1">
-            <label for="area" class="mute" style="color:#c9d3ff">Your barangay</label>
-            <input id="area" list="areas" autocomplete="off" placeholder="Type a barangay or city">
+            <label for="area" class="mute" style="color:#c9d3ff">Your barangay or street</label>
+            <input id="area" list="areas" autocomplete="off" placeholder="e.g. Lahug, Cebu City">
             <datalist id="areas"></datalist>
           </div>
         </div>
@@ -206,8 +207,9 @@ footer ul{margin:0;padding-left:18px}
         <div class="chips" id="saved" aria-label="Saved areas"></div>
       </div>
       <div class="gstat">
-        <p class="small mute" style="margin-bottom:8px">Grid alert level · <b>sample, not live yet</b></p>
+        <p class="small mute" style="margin-bottom:8px">Grid alerts in the news · <span id="gridAt">last 24 hours</span></p>
         <div class="grid3" id="grid"></div>
+        <p class="small mute" style="margin-top:8px" id="gridNote">From GMA News and Philstar headlines. NGCP's official status may differ.</p>
       </div>
     </div>
 
@@ -218,20 +220,15 @@ footer ul{margin:0;padding-left:18px}
           <p class="big" id="nextT"></p>
           <p class="mute" id="nextD" style="margin-top:6px"></p>
         </div>
-        <div class="count"><p class="mute small" id="cdL">Starts in</p><p class="big" id="cd"></p></div>
+        <div class="count"><p class="mute small" id="cdL"></p><p class="big" id="cd"></p></div>
       </div>
       <div class="tl" id="tl"></div>
       <div class="ulist" id="ulist"></div>
-      <div class="key">
-        <span style="--c:var(--out)">Rotational</span>
-        <span style="--c:var(--plan)">Maintenance</span>
-        <span style="--c:repeating-linear-gradient(135deg,var(--ink) 0 4px,transparent 4px 7px)">Reported by residents</span>
-      </div>
       <div class="exp">
         <button type="button" id="share">Share with neighbours</button>
         <button type="button" class="ghost" id="shareX">Post on X</button>
       </div>
-      <p class="sample" id="pnote">Prototype with sample schedules and alert levels. These are not real advisories.</p>
+      <p class="sample" id="pnote"></p>
     </section>
   </div>
 </header>
@@ -239,41 +236,16 @@ footer ul{margin:0;padding-left:18px}
 <section class="band" id="schedule">
   <div class="wrap">
     <div class="head">
-      <div><h2>All interruptions this week</h2><p class="mute">From Meralco's official maintenance notices. Your saved areas are highlighted.</p></div>
+      <div><h2>All planned brownouts</h2><p class="mute">From each utility's official notices. Your saved areas are highlighted.</p></div>
       <div class="filters">
         <select id="fReg" aria-label="Region"><option value="">All regions</option><option>Luzon</option><option>Visayas</option><option>Mindanao</option></select>
-        <select id="fType" aria-label="Type"><option value="">All types</option><option value="r">Rotational</option><option value="m">Maintenance</option><option value="u">Reported</option></select>
-        <input id="fQ" type="search" placeholder="Search area or street" aria-label="Search">
-        <label class="chk"><input type="checkbox" id="fS"> Show sample data</label>
+        <select id="fU" aria-label="Utility"><option value="">All utilities</option><option value="MER">Meralco</option><option value="VECO">Visayan Electric</option><option value="DLP">Davao Light</option><option value="CLPC">Cotabato Light</option></select>
+        <input id="fQ" type="search" placeholder="Search barangay or street" aria-label="Search">
       </div>
     </div>
-    <div class="tbl"><table class="stack"><thead><tr><th>When</th><th>Affected area</th><th>Type</th><th>Utility</th><th>Details</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="tbl"><table class="stack"><thead><tr><th>When</th><th>Affected area</th><th>Utility</th><th>Details</th></tr></thead><tbody id="rows"></tbody></table></div>
     <p class="sample" id="rcount"></p>
-  </div>
-</section>
-
-<section class="band sec" id="report">
-  <div class="wrap two">
-    <div>
-      <h2>Power out right now?</h2>
-      <p class="mute" style="margin-bottom:18px">Tell your neighbours. Reports help others know if it's just their house or the whole street.</p>
-      <form id="rf">
-        <div class="row">
-          <div><label for="rArea">Barangay</label><select id="rArea"></select></div>
-          <div><label for="rStreet">Street or landmark</label><input id="rStreet" placeholder="e.g. near the chapel"></div>
-        </div>
-        <div><span class="mute small" style="display:block;margin-bottom:6px">Status</span>
-          <div class="seg"><label><input type="radio" name="rs" value="out" checked> No power</label><label><input type="radio" name="rs" value="on"> Power is back</label></div>
-        </div>
-        <div><button type="submit">Send report</button></div>
-        <p class="msg" id="rMsg" role="status"></p>
-      </form>
-    </div>
-    <div>
-      <h3 style="margin-bottom:6px">Latest reports</h3>
-      <ul class="feed" id="feed"></ul>
-      <p class="sample">Your reports are kept in this browser only. Other entries are sample data.</p>
-    </div>
+    <div class="srcs" id="srcs"></div>
   </div>
 </section>
 
@@ -286,7 +258,7 @@ footer ul{margin:0;padding-left:18px}
     <form id="af">
       <div><span class="mute small" style="display:block;margin-bottom:6px">Areas</span><div class="chips" id="aAreas" style="margin-top:0"></div></div>
       <div class="row">
-        <div><label for="aCh">Send to</label><select id="aCh"><option>Messenger (free, 1 area)</option><option>Email (free, 1 area)</option><option>SMS (Home plan)</option></select></div>
+        <div><label for="aCh">Send to</label><select id="aCh"><option>Messenger</option><option>Email</option><option>SMS</option></select></div>
         <div><label for="aLead">Reminder</label><select id="aLead"><option>1 hour before</option><option>3 hours before</option><option>The night before</option></select></div>
       </div>
       <div><label for="aTo">Mobile number or email</label><input id="aTo" placeholder="0917 555 0123"></div>
@@ -313,9 +285,9 @@ footer ul{margin:0;padding-left:18px}
 
 <footer class="band">
   <div class="wrap cols">
-    <div><h3>Kuryente Watch</h3><p>Brownout schedules by barangay, before they happen. An independent project, not affiliated with Meralco or any utility.</p></div>
-    <div><h3>Where the data comes from</h3><ul><li>Live: Meralco scheduled maintenance page, checked every 15 minutes</li><li>Sample for now: other utilities, grid alerts and resident reports</li></ul></div>
-    <div><h3>Please note</h3><p>Schedules can change at short notice. Always check your utility's official announcement.</p></div>
+    <div><h3>Kuryente Watch</h3><p>Brownout schedules by barangay, before they happen. An independent project, not affiliated with any utility or NGCP.</p></div>
+    <div><h3>Where the data comes from</h3><ul><li>Meralco, Visayan Electric, Davao Light and Cotabato Light: their official interruption notices, checked automatically</li><li>Grid alerts: GMA News and Philstar headlines</li></ul></div>
+    <div><h3>Please note</h3><p>Schedules can change at short notice, and often only part of a barangay is affected. Always check your utility's official notice.</p></div>
   </div>
 </footer>
 
@@ -325,53 +297,31 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const st={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const arr=(k,d)=>{const v=st.get(k,d);return Array.isArray(v)?v:d};
-const obj=(k)=>{const v=st.get(k,{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}};
+const obj=k=>{const v=st.get(k,{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}};
 const safe=(s,n=300)=>String(s??'').replace(/&/g,'and').replace(/[<>"`]/g,'').replace(/'/g,'’').slice(0,n);
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const MURL='https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance';
 
-const U={VECO:'Visayan Electric',MECO:'Mactan Electric',MER:'Meralco',DLP:'Davao Light'};
-// sample areas outside Meralco (no live source yet); Meralco areas come only from official notices
-const A=[
-['lahug','Lahug','Cebu City','VECO','Visayas'],['apas','Apas','Cebu City','VECO','Visayas'],['banilad','Banilad','Cebu City','VECO','Visayas'],
-['guadalupe','Guadalupe','Cebu City','VECO','Visayas'],['mabolo','Mabolo','Cebu City','VECO','Visayas'],['talamban','Talamban','Cebu City','VECO','Visayas'],
-['subangdaku','Subangdaku','Mandaue City','VECO','Visayas'],['bakilid','Bakilid','Mandaue City','VECO','Visayas'],['tabunok','Tabunok','Talisay City','VECO','Visayas'],
-['pusok','Pusok','Lapu-Lapu City','MECO','Visayas'],['gunob','Gun-ob','Lapu-Lapu City','MECO','Visayas'],
-['buhangin','Buhangin','Davao City','DLP','Mindanao'],['talomo','Talomo','Davao City','DLP','Mindanao']
-].map(([id,b,c,u,reg])=>({id,b,c,u,reg,name:b+', '+c,sample:1}));
-const byId=Object.fromEntries(A.map(a=>[a.id,a]));
-function addArea(id,b,c){const a={id,b:safe(b,80),c:safe(c,80),u:'MER',reg:'Luzon'};a.name=`${a.b}, ${a.c}`;A.push(a);byId[id]=a;return a}
-// Meralco barangays the user saved, so they stay saved after their schedule is over
+// utilities we read; filled in further from outages.json
+const UT={
+  MER:{name:'Meralco',reg:'Luzon',host:'www.meralco.com.ph',page:'https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance'},
+  VECO:{name:'Visayan Electric',reg:'Visayas',host:'www.visayanelectric.com',page:'https://www.visayanelectric.com/customer-services/service-advisory'},
+  DLP:{name:'Davao Light',reg:'Mindanao',host:'www.davaolight.com',page:'https://www.davaolight.com/customer-services/service-advisory'},
+  CLPC:{name:'Cotabato Light',reg:'Mindanao',host:'www.cotabatolight.com',page:'https://www.cotabatolight.com/customer-services/service-advisory'}
+};
+const PFX={mer:'MER',veco:'VECO',dlp:'DLP',clpc:'CLPC'};
+const A=[],byId={};
+function addArea(id,b,c,u){const a={id,b:safe(b,80),c:safe(c,80),u,reg:UT[u].reg};a.name=`${a.b}, ${a.c}`;A.push(a);byId[id]=a;return a}
+const isWhole=a=>/^Whole town|^Parts of/.test(a.b);
+// barangays the user saved, so they stay saved after their schedule is over
 const KNOWN=obj('kw.known');
-for(const[id,a]of Object.entries(KNOWN))if(/^mer-[a-z0-9-]+$/.test(id)&&a&&a.b&&a.c&&!byId[id])addArea(id,a.b,a.c);
-const sortA=()=>A.sort((p,q)=>p.name.localeCompare(q.name));sortA();
-
-// [area, type, day offset, start hour, hours, details]
-const E=[
-['lahug','r',0,18,1,'Group B rotation, grid red alert'],['lahug','m',2,8,6,'Line upgrading along Gorordo Ave'],['lahug','r',3,13,1,'Group B rotation'],['lahug','r',5,19,1,'Group B rotation'],
-['apas','r',0,19,1,'Group C rotation'],['apas','r',2,14,1,'Group C rotation'],['apas','r',4,18,1,'Group C rotation'],
-['banilad','m',1,9,4,'Pole replacement, A.S. Fortuna St'],['banilad','r',3,15,1,'Group A rotation'],
-['guadalupe','r',1,13,1,'Group A rotation'],['guadalupe','r',4,20,1,'Group A rotation'],
-['mabolo','u',0,10.5,1.5,'Several residents report no power'],['mabolo','r',2,19,1,'Group C rotation'],
-['talamban','m',6,7,8,'Substation maintenance'],['talamban','r',1,18,1,'Group B rotation'],
-['subangdaku','r',1,14,1,'Group D rotation'],['subangdaku','m',5,8,5,'Tree trimming near lines'],['bakilid','r',3,19,1,'Group D rotation'],
-['tabunok','r',2,13,2,'Group E rotation'],['tabunok','r',5,14,2,'Group E rotation'],
-['pusok','m',4,9,3,'Transformer replacement'],['gunob','r',1,19,1,'Load reduction order'],
-['buhangin','m',1,8,5,'Line maintenance'],['buhangin','r',4,15,1,'Yellow alert load management'],['talomo','m',3,8,4,'Substation tie-in works']
-];
-const TN={r:'Rotational',m:'Maintenance',u:'Reported'};
-const GRID=[['Luzon','Normal','n'],['Visayas','Red alert','r'],['Mindanao','Yellow alert','y']];
+for(const[id,a]of Object.entries(KNOWN)){const u=PFX[id.split('-')[0]];if(u&&/^[a-z]+-[a-z0-9-]+$/.test(id)&&a&&a.b&&a.c&&!byId[id])addArea(id,a.b,a.c,u)}
+const sortA=()=>A.sort((p,q)=>p.name.localeCompare(q.name));
 
 // everything is shown in Philippine time, whatever the viewer's clock or country
 const PH=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Manila',hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric'});
 const mw=d=>{const p=Object.fromEntries(PH.formatToParts(d).map(x=>[x.type,x.value]));return new Date(+p.year,p.month-1,+p.day,+p.hour%24,+p.minute,+p.second)};
 const midnight=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
-let now=mw(new Date()),day0,ev=[];
-function buildSample(){
-  day0=midnight(now);
-  ev=ev.filter(e=>e.off).concat(E.map(([a,t,d,s,h,x])=>{const st=new Date(day0);st.setDate(st.getDate()+d);st.setMinutes(s*60);return{a,t,x,st,en:new Date(st.getTime()+h*36e5),off:0}})).sort((p,q)=>p.st-q.st);
-}
-buildSample();
+let now=mw(new Date()),day0=midnight(now),ev=[];
 const fD=d=>d.toLocaleDateString('en-PH',{weekday:'short',day:'numeric',month:'short'});
 const fW=d=>d.toLocaleDateString('en-PH',{weekday:'short'});
 const fT=d=>d.toLocaleTimeString('en-PH',{hour:'numeric',minute:'2-digit'});
@@ -379,101 +329,96 @@ const fT=d=>d.toLocaleTimeString('en-PH',{hour:'numeric',minute:'2-digit'});
 const fR=(a,b)=>{const x=fT(a),y=fT(b),m=/\s?[AP]M$/i,mx=x.match(m),my=y.match(m);return mx&&my&&mx[0].trim()===my[0].trim()?x.replace(m,'')+'–'+y:x+'–'+y};
 const fDT=d=>d.toLocaleString('en-PH',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
 const pct=x=>(x/24*100).toFixed(2)+'%';
+const ago=d=>{const m=Math.round((now-d)/6e4);return m<2?'just now':m<60?m+' min ago':m<48*60?Math.round(m/60)+' h ago':fDT(d)};
 
 let saved=arr('kw.saved',[]).filter(id=>typeof id==='string'&&byId[id]);
 const linkA=new URLSearchParams(location.search).get('a');  // shared links: ?a=<area id>
-let cur=linkA&&byId[linkA]?linkA:st.get('kw.cur',saved[0]);if(!byId[cur])cur=saved[0]||'lahug';
-const OFF={at:'',n:0,loaded:0};
+let cur=null;
+{const c=linkA||st.get('kw.cur',null)||saved[0];if(c&&byId[c])cur=c}
+const LD={loaded:0,src:{}};
 
-function fillAreas(){
-  $('#areas').innerHTML=A.map(a=>`<option value="${esc(a.name)}">`).join('');
-  $('#rArea').innerHTML=A.filter(a=>!/^Whole town|^Parts of/.test(a.b)).map(a=>`<option value="${esc(a.id)}">${esc(a.name)}</option>`).join('');
-  $('#rArea').value=cur;
-}
-fillAreas();
-$('#grid').innerHTML=GRID.map(([g,l,c])=>`<div class="gridst"><b>${g}</b><span class="pill p-${c}">${l}</span></div>`).join('');
-
-function saveList(){st.set('kw.saved',saved);for(const id of Object.keys(KNOWN))if(!saved.includes(id))delete KNOWN[id];for(const id of saved)if(id.startsWith('mer-'))KNOWN[id]={b:byId[id].b,c:byId[id].c};st.set('kw.known',KNOWN)}
+function fillAreas(){$('#areas').innerHTML=A.map(a=>`<option value="${esc(a.name)}">`).join('')}
+function saveList(){st.set('kw.saved',saved);for(const id of Object.keys(KNOWN))if(!saved.includes(id))delete KNOWN[id];for(const id of saved)KNOWN[id]={b:byId[id].b,c:byId[id].c};st.set('kw.known',KNOWN)}
 function renderSaved(){
   $('#saved').innerHTML=saved.map(id=>`<button type="button" class="chip" data-id="${esc(id)}" aria-pressed="${id===cur}">${esc(byId[id].name)}</button>`).join('')+
-    (saved.includes(cur)?'':`<button type="button" class="chip" id="addSave">+ Save ${esc(byId[cur].b)}</button>`);
+    (cur&&!saved.includes(cur)?`<button type="button" class="chip" id="addSave">+ Save ${esc(byId[cur].b)}</button>`:'');
   $('#aAreas').innerHTML=saved.map(id=>`<span class="chip" style="background:var(--card);border-color:var(--line)">${esc(byId[id].name)} <button type="button" data-rm="${esc(id)}" aria-label="Remove ${esc(byId[id].name)}" style="min-height:0;padding:0 4px;background:none;color:inherit">×</button></span>`).join('')||'<span class="mute small">Save an area above first.</span>';
 }
-const mineEv=()=>ev.filter(e=>e.a===cur);
+const mineEv=()=>cur?ev.filter(e=>e.a===cur):[];
 function whenText(e){return e.unclear?'Time not stated':`${fR(e.st,e.en)}${midnight(e.en)-midnight(e.st)&&e.en-midnight(e.en)?' (next day)':''}`}
 function renderNext(){
-  const a=byId[cur],mine=mineEv(),nx=mine.find(e=>e.en>now);
-  $('#areaName').innerHTML=`${esc(a.name)} · ${U[a.u]}${a.sample?' <span class="tag t-s">Sample area</span>':''}`;
-  $('#pnote').textContent=a.sample?'Sample area. Only Meralco (Metro Manila and nearby provinces) is live so far; the schedules shown here are made-up examples, not real advisories.'
-    :`From Meralco's official notices${OFF.at?', last checked '+OFF.at:''}. Meralco lists affected streets, so often only part of a barangay loses power. Check the notice for your street; times can change.`;
+  const tl=$('#tl .now');if(tl)tl.style.left=pct(now.getHours()+now.getMinutes()/60);
+  if(!cur){
+    $('#areaName').textContent=LD.loaded?'Pick your area':'';
+    $('#nextT').textContent=LD.loaded?'Type your barangay above':'Loading schedules…';
+    const n=ev.filter(e=>e.en>now).length;
+    $('#nextD').textContent=LD.loaded?`${new Set(ev.filter(e=>e.en>now).map(e=>e.sid+e.st)).size} planned brownouts posted across ${Object.keys(UT).length} utilities. Search a barangay, town or street to see yours.`:'';
+    $('#cd').textContent='';$('#cdL').textContent='';$('#pnote').textContent='';return;
+  }
+  const a=byId[cur],U=UT[a.u],mine=mineEv(),nx=mine.find(e=>e.en>now);
+  $('#areaName').textContent=`${a.name} · ${U.name}`;
+  $('#pnote').textContent=`From ${U.name}'s official notices${U.at?', last checked '+U.at:''}. Utilities list affected streets, so often only part of a barangay loses power. Check the notice for your street; times can change.`;
   if(nx){
     const live=nx.st<=now&&!nx.unclear;
-    $('#nextT').innerHTML=live?`<em>Power is off now</em>`:nx.unclear?`${esc(fD(nx.st))}`:`${esc(fD(nx.st))}, ${esc(fT(nx.st))}`;
-    $('#nextD').textContent=[TN[nx.t],whenText(nx),nx.x].filter(Boolean).join(' · ');
-    const ms=(live?nx.en:nx.st)-now,h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);
-    const dd=Math.round((midnight(nx.st)-midnight(now))/864e5);
+    $('#nextT').innerHTML=live?`<em>Power may be off now</em>`:nx.unclear?esc(fD(nx.st)):`${esc(fD(nx.st))}, ${esc(fT(nx.st))}`;
+    $('#nextD').textContent=['Planned maintenance',whenText(nx),nx.x].filter(Boolean).join(' · ');
+    const ms=(live?nx.en:nx.st)-now,h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4),dd=Math.round((midnight(nx.st)-midnight(now))/864e5);
     $('#cd').textContent=nx.unclear?(dd<=0?'Today':dd===1?'Tomorrow':`In ${dd} days`):h>=24?`${Math.floor(h/24)}d ${h%24}h`:`${h}h ${m}m`;
-    $('#cdL').textContent=nx.unclear?'Time not stated':live?'Back in about':'Starts in';
+    $('#cdL').textContent=nx.unclear?'Time not stated':live?'Scheduled to end in':'Starts in';
   }else{
-    $('#nextT').textContent='No interruptions posted';
-    $('#nextD').textContent=a.sample?'Nothing in the sample data for this area.':OFF.loaded?`Meralco has no maintenance posted for ${a.b} right now. We check every 15 minutes.`:'Loading Meralco schedules…';
+    $('#nextT').textContent='No brownout posted';
+    $('#nextD').textContent=`${U.name} has no planned interruption posted for ${a.b} right now.`;
     $('#cd').textContent='—';$('#cdL').textContent='';
   }
-  const tl=$('#tl .now');if(tl)tl.style.left=pct(now.getHours()+now.getMinutes()/60);
 }
 function renderTimeline(){
   const mine=mineEv();
+  if(!cur){$('#tl').innerHTML='';$('#ulist').innerHTML='';return}
   const tick=t=>{const h=t%24,l=h===0?'12 AM':h===12?'12 PM':h<12?h+' AM':h-12+' PM';return`<span style="left:${pct(t)}"><em class="lg">${l}</em><em class="sm">${l.replace(' AM','a').replace(' PM','p')}</em></span>`};
   let html=`<span></span><div class="ticks">${[0,6,12,18,24].map(tick).join('')}</div>`;
   for(let d=0;d<7;d++){
     const ds=new Date(day0);ds.setDate(ds.getDate()+d);const de=new Date(ds);de.setDate(de.getDate()+1);
     // clip every event to this day, so one that runs past midnight shows on both days
     const segs=mine.filter(e=>e.st<de&&e.en>ds).map(e=>{const s=e.st<ds?ds:e.st,f=e.en>de?de:e.en;return{e,s:(s-ds)/36e5,h:(f-s)/36e5,first:e.st>=ds}});
-    const blocks=segs.map(({e,s,h,first})=>`<i class="${e.t}${e.unclear?' unclear':''}" style="left:${pct(s)};width:${pct(h)}"></i>${h>=3&&first&&!e.unclear?`<b style="left:${pct(s)}">${fT(e.st)}</b>`:''}`).join('');
+    const blocks=segs.map(({e,s,h,first})=>`<i class="m${e.unclear?' unclear':''}" style="left:${pct(s)};width:${pct(h)}"></i>${h>=3&&first&&!e.unclear?`<b style="left:${pct(s)}">${fT(e.st)}</b>`:''}`).join('');
     const nowM=d===0?`<i class="now" style="left:${pct(now.getHours()+now.getMinutes()/60)}"></i>`:'';
-    html+=`<span class="day${d===0?' today':''}">${d===0?'Today':fW(ds)+' '+ds.getDate()}</span><div class="bar" role="img" aria-label="${fD(ds)}: ${esc(segs.map(({e})=>TN[e.t]+' '+whenText(e)).join(', ')||'no interruptions')}">${blocks}${nowM}</div>`;
+    html+=`<span class="day${d===0?' today':''}">${d===0?'Today':fW(ds)+' '+ds.getDate()}</span><div class="bar" role="img" aria-label="${fD(ds)}: ${esc(segs.map(({e})=>whenText(e)).join(', ')||'no interruptions')}">${blocks}${nowM}</div>`;
   }
   $('#tl').innerHTML=html;
-  // tap-free list of what's coming, since tiny bars are hard to read on a phone
   const up=mine.filter(e=>e.en>now).slice(0,5);
-  $('#ulist').innerHTML=up.length?`<h3>Coming up here</h3><ul>${up.map(e=>`<li><b>${fD(e.st)}</b><span>${esc(whenText(e))}</span><span class="tag t-${e.t}">${TN[e.t]}</span></li>`).join('')}</ul>`:'';
+  $('#ulist').innerHTML=up.length?`<h3>Coming up here</h3><ul>${up.map(e=>`<li><b>${fD(e.st)}</b><span>${esc(whenText(e))}</span><a class="tag t-o" href="${esc(e.url)}" target="_blank" rel="noopener">Notice</a></li>`).join('')}</ul>`:'';
 }
 function renderArea(){renderNext();renderTimeline();renderSaved();renderRows()}
 function renderRows(){
-  const r=$('#fReg').value,t=$('#fType').value,q=$('#fQ').value.trim().toLowerCase(),showS=$('#fS').checked;
-  const base=ev.filter(e=>e.en>now&&(!r||byId[e.a].reg===r)&&(!t||e.t===t)&&(!q||(byId[e.a].name+' '+e.x+' '+(e.street||'')).toLowerCase().includes(q)));
-  const list=base.filter(e=>e.off||showS);
-  // one official notice covers many barangays: show it once per time window
-  const groups=new Map(),rows=[];
-  for(const e of list){
-    if(!e.off){rows.push({e,areas:[byId[e.a]]});continue}
-    const k=e.url+'|'+e.st.getTime();
-    if(!groups.has(k)){const g={e,areas:[]};groups.set(k,g);rows.push(g)}
-    groups.get(k).areas.push(byId[e.a]);
-  }
+  const r=$('#fReg').value,u=$('#fU').value,q=$('#fQ').value.trim().toLowerCase();
+  const list=ev.filter(e=>e.en>now&&(!r||byId[e.a].reg===r)&&(!u||byId[e.a].u===u)&&(!q||(byId[e.a].name+' '+e.x+' '+e.street).toLowerCase().includes(q)));
+  // one notice covers many barangays: show it once per time window
+  const groups=new Map();
+  for(const e of list){const k=e.sid+'|'+e.st.getTime();if(!groups.has(k))groups.set(k,{e,areas:[]});groups.get(k).areas.push(byId[e.a])}
+  const rows=[...groups.values()];
   const areaCell=g=>{
-    if(!g.e.off)return esc(g.areas[0].name);
-    const b=g.areas.filter(a=>!/^Whole town|^Parts of/.test(a.b)),wt=g.areas.length-b.length,towns=[...new Set(g.areas.map(a=>a.c))];
-    const lbl=[b.length?`${b.length} barangay${b.length>1?'s':''}`:'',wt?(b.length?'whole towns':'Whole towns / city parts'):''].filter(Boolean).join(' and ');
+    const b=g.areas.filter(a=>!isWhole(a)),towns=[...new Set(g.areas.map(a=>a.c))],whole=g.areas.filter(isWhole);
+    if(b.length&&b.length<=4)return`<b>${esc(b.map(a=>a.b).join(', '))}</b>${whole.length?' and whole towns':''}<br><span class="mute small">${esc(towns.join(', '))}</span>`;
+    const parts=whole.filter(a=>/^Parts of/.test(a.b)).map(a=>a.c),wt=whole.filter(a=>/^Whole town/.test(a.b)).map(a=>a.c);
+    const lbl=[b.length?`${b.length} barangays`:'',wt.length?(b.length?'whole towns':`All of ${wt.join(', ')}`):'',!b.length&&!wt.length&&parts.length?`Parts of ${parts.join(', ')}`:''].filter(Boolean).join(' and ');
     return`<b>${lbl}</b><br><span class="mute small">${esc(towns.join(', '))}</span>`};
-  $('#rows').innerHTML=rows.map(g=>{const e=g.e,a=byId[e.a];return`<tr class="${g.areas.some(x=>saved.includes(x.id))?'mine':''}"><td><b>${fD(e.st)}</b><br>${e.unclear?'Time not stated':`${fR(e.st,e.en)}`}</td><td>${areaCell(g)}</td><td><span class="tag t-${e.t}">${TN[e.t]}</span></td><td>${U[a.u]}</td><td>${esc(e.x)}${e.off?` <a class="tag t-o" href="${esc(e.url)}" target="_blank" rel="noopener">Official notice</a>`:' <span class="tag t-s">Sample</span>'}</td></tr>`}).join('')
-    ||`<tr><td colspan="5" class="mute">${OFF.loaded?'No upcoming Meralco maintenance matches.':'Loading Meralco schedules…'}</td></tr>`;
-  const hidden=base.filter(e=>!e.off).length;
-  $('#rcount').textContent=`${groups.size} upcoming from Meralco's official notices`+(showS?`, plus ${rows.length-groups.size} sample rows`:hidden?` · ${hidden} sample rows hidden`:'');
+  $('#rows').innerHTML=rows.map(g=>{const e=g.e,a=byId[e.a];return`<tr class="${g.areas.some(x=>saved.includes(x.id))?'mine':''}"><td><b>${fD(e.st)}</b><br>${e.unclear?'Time not stated':fR(e.st,e.en)}</td><td>${areaCell(g)}</td><td>${esc(UT[a.u].name)}</td><td>${esc(e.x)} <a class="tag t-o" href="${esc(e.url)}" target="_blank" rel="noopener">Official notice</a>${e.map?` <a class="tag t-o" href="${esc(e.map)}" target="_blank" rel="noopener">Map</a>`:''}</td></tr>`}).join('')
+    ||`<tr><td colspan="4" class="mute">${LD.loaded?'No upcoming planned brownouts match.':'Loading schedules…'}</td></tr>`;
+  $('#rcount').textContent=LD.loaded?`${rows.length} upcoming planned brownout${rows.length===1?'':'s'}${q||r||u?' match':''}`:'';
 }
-function setArea(id){cur=id;st.set('kw.cur',cur);$('#area').value='';$('#area').placeholder=byId[id].name;$('#sugg').innerHTML='';$('#rArea').value=cur;
+function setArea(id){cur=id;st.set('kw.cur',cur);$('#area').value='';$('#area').placeholder=byId[id].name;$('#sugg').innerHTML='';
   renderArea();const h=Math.max(2,...mineEv().map(e=>e.unclear?0:Math.ceil((e.en-e.st)/36e5)));$('#hrs').value=Math.min(h,12);calc()}
 function findArea(raw){
   const v=raw.trim().toLowerCase(),box=$('#sugg');box.innerHTML='';if(!v)return;
   const exact=A.find(a=>a.name.toLowerCase()===v);if(exact)return setArea(exact.id);
   const hits=A.filter(a=>a.name.toLowerCase().includes(v));
-  const streets=[...new Map(ev.filter(e=>e.off&&e.street.toLowerCase().includes(v)).map(e=>[e.url+e.st.getTime(),e])).values()];
+  const streets=[...new Map(ev.filter(e=>e.en>now&&e.street.toLowerCase().includes(v)).map(e=>[e.sid+e.st.getTime(),e])).values()];
   if(hits.length===1)return setArea(hits[0].id);
   const q=`“${esc(raw.trim().slice(0,60))}”`;
   let h='';
-  if(hits.length)h+=`<p>${hits.length} area${hits.length>1?'s':''} match ${q}. Pick yours:</p><div class="chips">${hits.slice(0,12).map(a=>`<button type="button" class="chip" data-go="${esc(a.id)}">${esc(a.name)}</button>`).join('')}</div>`;
-  if(streets.length)h+=`<p style="margin-top:8px">${q} is listed among the affected streets in Meralco's notice for ${streets.map(e=>`<b>${esc(fD(e.st))}, ${esc(e.unclear?'time not stated':fR(e.st,e.en))}</b>`).join('; ')}. <a href="${esc(streets[0].url)}" target="_blank" rel="noopener">Read the notice</a></p>`;
-  if(!h)h=`<p><b>Walang naka-schedule na brownout</b> for ${q} in Meralco's current notices${OFF.at?` (checked ${esc(OFF.at)})`:''}. Meralco only lists areas with planned work, and other utilities aren't live here yet. <a href="${MURL}" target="_blank" rel="noopener">Meralco's page</a></p>`;
+  if(hits.length)h+=`<p>${hits.length} areas match ${q}. Pick yours:</p><div class="chips">${hits.slice(0,12).map(a=>`<button type="button" class="chip" data-go="${esc(a.id)}">${esc(a.name)}</button>`).join('')}</div>`;
+  if(streets.length)h+=`<p style="margin-top:8px">${q} is in the affected areas of ${streets.slice(0,4).map(e=>`<b>${esc(UT[byId[e.a].u].name)}, ${esc(fD(e.st))} ${esc(e.unclear?'(time not stated)':fR(e.st,e.en))}</b> <a href="${esc(e.url)}" target="_blank" rel="noopener">notice</a>`).join('; ')}</p>`;
+  if(!h)h=`<p><b>Walang naka-schedule na brownout</b> for ${q} in the notices we check (Meralco, Visayan Electric, Davao Light, Cotabato Light). Utilities list only areas with planned work, and other electric cooperatives aren't covered yet.</p>`;
   box.innerHTML=h;
 }
 $('#area').addEventListener('change',e=>findArea(e.target.value));
@@ -481,17 +426,7 @@ $('#area').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault()
 $('#sugg').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)setArea(b.dataset.go)});
 $('#saved').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='addSave'){saved.push(cur);saveList();renderSaved();renderRows()}else setArea(b.dataset.id)});
 $('#aAreas').addEventListener('click',e=>{const id=e.target.dataset.rm;if(!id)return;saved=saved.filter(x=>x!==id);saveList();renderSaved();renderRows()});
-['#fReg','#fType','#fS'].forEach(s=>$(s).addEventListener('change',renderRows));$('#fQ').addEventListener('input',renderRows);
-
-// reports
-const ago=t=>{const m=Math.round((Date.now()-t)/6e4);return m<1?'just now':m<60?m+' min ago':Math.round(m/60)+' h ago'};
-const SR=[['mabolo','out','Near the barangay hall',14],['mabolo','out','Whole street dark',22],['banilad','on','Back on along Gov. Cuenco Ave',35],['tabunok','out','Near the public market',58]].map(([a,s,n,m])=>({a,s,n,t:Date.now()-m*6e4,sample:1}));
-let mineR=arr('kw.reports',[]).filter(r=>r&&typeof r==='object'&&typeof r.t==='number');
-function renderFeed(){
-  const all=[...mineR,...SR].sort((p,q)=>q.t-p.t).slice(0,8);
-  $('#feed').innerHTML=all.map(r=>`<li><span class="dot ${r.s==='on'?'on':''}"></span><div><b>${r.s==='on'?'Power back':'No power'}</b> · ${esc(byId[r.a]?.name||'')}${r.sample?' <span class="tag t-s">Sample</span>':''}${r.n?`<br><span class="mute small">${esc(r.n)}</span>`:''}</div><span class="mute small">${ago(r.t)}</span></li>`).join('');
-}
-$('#rf').addEventListener('submit',e=>{e.preventDefault();const r={a:$('#rArea').value,s:document.querySelector('input[name=rs]:checked').value,n:$('#rStreet').value.trim().slice(0,80),t:Date.now()};mineR=[r,...mineR].slice(0,20);st.set('kw.reports',mineR);renderFeed();$('#rStreet').value='';const m=$('#rMsg');m.textContent='Thanks. Your report is shown in the list. For now it stays in your browser only.';m.classList.add('on')});
+['#fReg','#fU'].forEach(s=>$(s).addEventListener('change',renderRows));$('#fQ').addEventListener('input',renderRows);
 
 $('#af').addEventListener('submit',e=>{e.preventDefault();const m=$('#aMsg');const to=$('#aTo').value.trim();m.textContent=!saved.length?'Save at least one area first.':!to?'Add a mobile number or email.':`Alerts aren't live yet, so nothing was saved or sent. Bookmark this page and check your ${saved.length} saved area${saved.length>1?'s':''} here.`;m.classList.add('on')});
 
@@ -506,14 +441,18 @@ function calc(){
   $('#fit').textContent=wh===0?'Pick at least one device':wh<=300?'Small power bank station (300 Wh)':wh<=700?'Portable power station (700 Wh)':wh<=1200?'Portable power station (1,200 Wh)':wh<=2200?'Large power station (2,000 Wh+)':'Home battery with rooftop solar';
 }
 $('#dev').addEventListener('change',calc);$('#hrs').addEventListener('input',calc);
-// official Meralco schedules, written by scraper/export_site.py next to this page
-function okUrl(x){try{const u=new URL(x);if(u.protocol==='https:'&&u.hostname==='www.meralco.com.ph')return u.href}catch(e){}return MURL}
-function addOfficial(d){
+
+// official schedules, written by scraper/export_site.py next to this page
+const okUrl=(x,u)=>{try{const p=new URL(x);if(p.protocol==='https:'&&p.hostname===UT[u].host)return p.href}catch(e){}return UT[u].page};
+const okMap=x=>{try{const p=new URL(x);if(p.protocol==='https:'&&/^(tinyurl\.com|maps\.app\.goo\.gl|goo\.gl|www\.google\.com)$/.test(p.hostname))return p.href}catch(e){}return ''};
+function loadData(d){
+  ev=[];
+  for(const[u,s]of Object.entries(d.sources||{})){if(!UT[u])continue;const f=s.checked_at?mw(new Date(s.checked_at)):new Date(NaN);Object.assign(UT[u],{at:isNaN(f)?'':fDT(f),checked:f,failed:!!s.failed})}
   let first=null;
   for(const s of Array.isArray(d.schedules)?d.schedules:[]){
-    if(!s||typeof s!=='object')continue;
-    const ids=[];
-    const add=(b,c)=>{const id='mer-'+slug(c+'-'+b);if(!byId[id])addArea(id,b,c);ids.push(id)};
+    if(!s||typeof s!=='object'||!UT[s.utility])continue;
+    const u=s.utility,pf=u.toLowerCase(),ids=[];
+    const add=(b,c)=>{const id=pf+'-'+slug(c+'-'+b);if(!byId[id])addArea(id,b,c,u);ids.push(id)};
     for(const b of Array.isArray(s.barangays)?s.barangays:[])if(b&&b.name&&b.town)add(b.name,b.town);
     for(const t of Array.isArray(s.towns)?s.towns:[])if(t)add('Whole town',t);
     // notices that only name streets: fall back to the city so the schedule is still findable
@@ -522,59 +461,65 @@ function addOfficial(d){
     for(const w of Array.isArray(s.windows)?s.windows:[]){const a=mw(new Date(w.start)),b=mw(new Date(w.end));if(!isNaN(a)&&!isNaN(b)&&b>a)wins.push([a,b,0])}
     if(!wins.length&&/^\d{4}-\d\d-\d\d$/.test(s.date||'')){const[y,m,dd]=s.date.split('-').map(Number);wins.push([new Date(y,m-1,dd),new Date(y,m-1,dd+1),1])}
     if(!wins.length||!ids.length)continue;
-    const base={t:'m',off:1,url:okUrl(s.source_url),street:safe((Array.isArray(s.street_text)?s.street_text:[]).join(' '),4000),
-      x:safe(s.reason)+(s.time_unclear&&!wins[0][2]?' (time not clearly stated, check the notice)':'')};
+    const base={sid:String(s.id),off:1,url:okUrl(s.source_url,u),map:okMap(s.map_url||''),street:safe((Array.isArray(s.street_text)?s.street_text:[]).join(' '),6000),
+      x:(r=>r.length>120?r.slice(0,117).replace(/\s+\S*$/,'')+'…':r)(safe(s.reason).replace(/^To improve the reliability of the distribution system serving\s+/i,'Work for ').replace(/^This is necessary to\s+/i,'To '))+(s.time_unclear&&!wins[0][2]?' (time not clearly stated, check the notice)':'')};
     for(const[a,b,unclear]of wins)for(const id of new Set(ids))ev.push({...base,a:id,st:a,en:b,unclear});
-    first=first||ids[0];OFF.n++;
   }
-  sortA();ev.sort((p,q)=>p.st-q.st);
-  const f=d.checked_at?mw(new Date(d.checked_at)):new Date(NaN);
-  OFF.at=isNaN(f)?'':fDT(f);OFF.loaded=1;
-  const stale=isNaN(f)||(now-f)>2*36e5;  // collector runs every 15 min; 2 h means it has been failing
-  const l=$('#live');l.classList.toggle('stale',stale);
-  l.textContent=d.check_failed_at?`Couldn't reach Meralco on the last check. Showing the last known schedules, so check meralco.com.ph too.`
-    :stale?`Meralco data last checked ${OFF.at||'a while ago'}. It may be out of date, so check meralco.com.ph too.`
-    :OFF.n?`Live: ${OFF.n} official Meralco schedule${OFF.n>1?'s':''}, last checked ${OFF.at}`:`Live: no Meralco maintenance posted right now, last checked ${OFF.at}`;
+  sortA();ev.sort((p,q)=>p.st-q.st);LD.loaded=1;
+  const upcoming=ev.filter(e=>e.en>now);
+  first=upcoming[0]?.a||null;
+  const bad=Object.values(UT).filter(x=>x.failed||isNaN(x.checked)||(now-x.checked)>3*36e5);
+  const n=new Set(upcoming.map(e=>e.sid+e.st)).size;
+  const l=$('#live');l.classList.toggle('stale',bad.length>0);
+  l.textContent=bad.length?`Couldn't check ${bad.map(x=>x.name).join(', ')} recently, so their schedules may be out of date.`
+    :`Live: ${n} planned brownout${n===1?'':'s'} from ${Object.keys(UT).length} utilities, checked ${UT.MER.at}`;
+  $('#srcs').innerHTML='<p class="small mute">Last checked: '+Object.values(UT).map(x=>`<a href="${esc(x.page)}" target="_blank" rel="noopener">${esc(x.name)}</a> ${esc(x.at||'not yet')}${x.failed?' (failed)':''}`).join(' · ')+'</p>';
   saved=arr('kw.saved',saved).filter(id=>typeof id==='string'&&byId[id]);
   const c=linkA||st.get('kw.cur',null);
-  if(c&&byId[c])cur=c;else if(first&&(c===null||byId[cur]?.sample))cur=first;
-  fillAreas();$('#area').placeholder=byId[cur].name;renderArea();
+  cur=c&&byId[c]?c:(saved[0]||null);
+  fillAreas();if(cur)$('#area').placeholder=byId[cur].name;renderArea();
+}
+function loadGrid(g){
+  const at=g&&g.checked_at?mw(new Date(g.checked_at)):null;
+  $('#grid').innerHTML=['Luzon','Visayas','Mindanao'].map(r=>{const x=g&&g.regions&&g.regions[r];
+    if(!x)return`<div class="gridst"><b>${r}</b><span class="pill p-n">${g?'No alert reported':'Unknown'}</span></div>`;
+    const lv=x.level==='red'?'r':'y',when=mw(new Date(x.at));
+    return`<div class="gridst"><b>${r}</b><span class="pill p-${lv}">${x.level==='red'?'Red':'Yellow'} alert</span><a class="small" style="display:block;margin-top:6px;color:#fff" href="${esc(/^https:\/\//.test(x.url)?x.url:'#')}" target="_blank" rel="noopener">${esc(x.source)}, ${esc(ago(when))}</a></div>`}).join('');
+  $('#gridAt').textContent=at&&!isNaN(at)?'checked '+fDT(at):'not available';
 }
 function load(){
-  const l=$('#live');l.classList.remove('stale');l.textContent='Loading Meralco schedules…';
-  fetch('meralco.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(addOfficial).catch(()=>{
-    l.classList.add('stale');l.innerHTML='Couldn\'t load Meralco schedules. <button type="button" class="linkbtn" id="retry">Try again</button>';
+  const l=$('#live');l.classList.remove('stale');l.textContent='Loading schedules…';
+  fetch('outages.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(loadData).catch(()=>{
+    l.classList.add('stale');l.innerHTML='Couldn\'t load schedules. <button type="button" class="linkbtn" id="retry">Try again</button>';
     $('#retry').addEventListener('click',load);
   });
+  fetch('grid.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(loadGrid).catch(()=>loadGrid(null));
 }
 
 // share: native share sheet on phones, else copy text for Messenger / FB groups
 function toast(t){const n=document.createElement('div');n.className='toast';n.setAttribute('role','status');n.textContent=t;document.body.append(n);setTimeout(()=>n.remove(),3500)}
+function shareText(){
+  if(!cur)return['May brownout ba sa inyo? Check planned brownouts by barangay:',location.origin+location.pathname];
+  const a=byId[cur],U=UT[a.u],nx=ev.find(e=>e.a===cur&&e.en>now),url=location.origin+location.pathname+'?a='+encodeURIComponent(cur);
+  return[nx?`${U.name} maintenance, posibleng brownout sa ${a.name} (parts may be affected): ${fD(nx.st)}, ${nx.unclear?'time not stated':fR(nx.st,nx.en)}.`
+    :`Walang naka-schedule na ${U.name} brownout sa ${a.name} ngayon.`,url];
+}
 $('#share').addEventListener('click',async()=>{
-  const a=byId[cur];
-  if(a.sample){toast('This is a sample area. Pick a Meralco barangay to share a real schedule.');return}
-  const nx=ev.find(e=>e.a===cur&&e.en>now),url=location.origin+location.pathname+'?a='+encodeURIComponent(cur);
-  const text=nx?`Meralco maintenance, posibleng brownout sa ${a.name} (parts may be affected): ${fD(nx.st)}, ${nx.unclear?'time not stated':fR(nx.st,nx.en)}.`:`Walang naka-schedule na Meralco maintenance sa ${a.name} as of ${OFF.at||'today'}.`;
+  const[text,url]=shareText();
   try{if(navigator.share){await navigator.share({title:'Kuryente Watch',text,url});return}}catch(e){if(e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(text+' '+url);toast('Copied. Paste it in Messenger or your barangay group chat.')}
   catch(e){location.href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)}
 });
-
 $('#shareX').addEventListener('click',()=>{
-  const a=byId[cur],nx=ev.find(e=>e.a===cur&&e.en>now);
-  const url=a.sample?location.origin+location.pathname:location.origin+location.pathname+'?a='+encodeURIComponent(cur);
-  const text=a.sample?'May brownout ba sa inyo? Check Meralco planned brownouts by barangay:'
-    :nx?`Meralco maintenance, posibleng brownout sa ${a.name}: ${fD(nx.st)}, ${nx.unclear?'time not stated':fR(nx.st,nx.en)}. Check your street:`
-    :`Walang naka-schedule na Meralco brownout sa ${a.name} ngayon. Check your barangay:`;
-  window.open('https://x.com/intent/post?text='+encodeURIComponent(text+' #brownout #Meralco')+'&url='+encodeURIComponent(url),'_blank','noopener');
+  const[text,url]=shareText();
+  window.open('https://x.com/intent/post?text='+encodeURIComponent(text+' #brownout')+'&url='+encodeURIComponent(url),'_blank','noopener');
 });
+
 // every minute: move the clock forward without touching what the user is typing or has set
-function tick(){
-  now=mw(new Date());
-  if(midnight(now)-day0){buildSample();renderArea()}else{renderNext();renderTimeline();renderRows()}
-}
-renderFeed();$('#area').placeholder=byId[cur].name;$('#hrs').value=3;calc();renderArea();load();
+function tick(){now=mw(new Date());day0=midnight(now);renderNext();renderTimeline();renderRows()}
+$('#hrs').value=3;calc();renderArea();load();
 setInterval(tick,60000);
+setInterval(load,15*60000);  // pick up new notices on a page left open
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
 }
 </script>

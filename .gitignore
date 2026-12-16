@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 kuryente-watch/meralco.json
 launch/
+kuryente-watch/outages.json
+kuryente-watch/grid.json
