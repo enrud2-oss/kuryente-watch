@@ -24,7 +24,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      # always start from the newest main, not the commit that queued this run,
+      # so history pushed by the previous run is not lost
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -37,21 +41,36 @@ jobs:
       - name: Offline parser checks
         run: python scraper/test_meralco.py
 
+      # if Meralco is down or blocks us, keep going: the site still deploys with the
+      # last known schedules and shows a "may be out of date" banner
       - name: Collect Meralco planned maintenance
+        id: collect
+        continue-on-error: true
         run: python scraper/meralco.py
 
       - name: Build site data
-        run: python scraper/export_site.py
+        run: |
+          if [ "${{ steps.collect.outcome }}" = "success" ]; then
+            python scraper/export_site.py
+          else
+            python scraper/export_site.py --collect-failed
+          fi
 
       - name: Save schedule history if it changed
+        if: steps.collect.outcome == 'success'
         run: |
-          if [ -n "$(git status --porcelain scraper/data)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add scraper/data
-            git commit -m "Update Meralco schedules"
-            git push
-          fi
+          [ -z "$(git status --porcelain scraper/data)" ] && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scraper/data
+          git commit -m "Update Meralco schedules"
+          for i in 1 2 3; do
+            if git pull --rebase --quiet origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "::error::could not push schedule history after 3 tries"
+          exit 1
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
@@ -59,3 +78,10 @@ jobs:
           path: kuryente-watch
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      # mark the run red (GitHub emails the owner) when Meralco could not be read
+      - name: Report collection failure
+        if: steps.collect.outcome != 'success'
+        run: |
+          echo "::error::Meralco page could not be collected this run; site shows last known data"
+          exit 1

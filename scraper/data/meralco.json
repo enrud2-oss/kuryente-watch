@@ -1,19 +1,22 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "fetched_at": "2026-12-16T19:07:27+08:00",
+  "updated_at": "2026-12-16T19:37:06+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
       "utility": "Meralco",
       "type": "maintenance",
       "date": "2026-12-20",
+      "dates": [
+        "2026-12-20"
+      ],
       "region": "Laguna and Quezon Province",
       "title": "December 20, 2026 - Laguna (San Pablo City Rizal And Nagcarlan) And Quezon Province (Candelaria)",
-      "city_slugs": [
-        "san-pablo",
-        "rizal",
-        "nagcarlan",
-        "candelaria"
+      "cities": [
+        "San Pablo",
+        "Rizal",
+        "Nagcarlan",
+        "Candelaria"
       ],
       "windows": [
         {
@@ -27,10 +30,23 @@
           "end": "2026-12-20T08:00:00+08:00"
         }
       ],
+      "time_unclear": false,
       "areas": [
         {
           "when": "BETWEEN 12:01AM AND 12:59AM AND THEN BETWEEN 7:01AM AND 8:00AM",
           "circuit": "THE WHOLE OF CIRCUIT SAN PABLO II 42WJ; AND PORTION OF CIRCUIT SAN PABLO II 426WJ",
+          "windows": [
+            {
+              "label": "12:01–12:59 AM",
+              "start": "2026-12-20T00:01:00+08:00",
+              "end": "2026-12-20T00:59:00+08:00"
+            },
+            {
+              "label": "7:01–8:00 AM",
+              "start": "2026-12-20T07:01:00+08:00",
+              "end": "2026-12-20T08:00:00+08:00"
+            }
+          ],
           "text": [
             "Portion of J. Rizal Ave. from Meralco – San Pablo II substation along Cosico Ave. to and including T. Azucena, Inocencio Barleta, Marciano Brion, Paseo De Escudero, Lauro Dizon, Artemio Fule, P. Zulueta, General Malvar, Andres Bonifacio, M. Basa, A. Flores, Lopez Jaena, Jacinto Zamora, Pedro Alcantara and A. Mabini Sts. in San Pablo City Proper, San Pablo City, Laguna.",
             "Along A. Mabini St. from J. Rizal Ave. to and including Dolores Road in Bgys. Sta. Catalina, San Buenaventura, San Lorenzo, San Pedro, Dolores and San Lucas I & II in San Pablo City, Laguna.",
@@ -145,17 +161,15 @@
         ],
         "towns": [
           "Nagcarlan",
-          "Rizal",
-          "San Pablo City"
+          "Rizal"
         ]
       },
       "reason": "Replacement of pole along Calauan – San Pablo Highway in Bgy. Imok, Calauan, Laguna.",
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-20-1",
-      "hash": "5120adeec945",
-      "changes": [],
-      "first_seen": "2026-12-16T18:58:25+08:00",
-      "last_seen": "2026-12-16T19:07:27+08:00",
-      "status": "listed"
+      "hash": "6480382bc1d6",
+      "first_seen": "2026-12-16T19:37:06+08:00",
+      "status": "listed",
+      "changes": []
     }
   }
 }
