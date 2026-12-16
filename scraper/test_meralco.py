@@ -49,6 +49,8 @@ checks = [
      ["Antipolo City", "Teresa"]),
     (extract_places("Portion of EDSA in Quezon City.")["towns"], []),          # not a whole-town outage
     (extract_places("the whole towns of Nagcarlan and Rizal, Laguna.")["towns"], ["Nagcarlan", "Rizal"]),
+    (names("Bgys. Masin Sur, Masalukot I - IV and Mayabobo in Candelaria, Quezon Province."),
+     ["Masin Sur", "Masalukot I", "Masalukot II", "Masalukot III", "Masalukot IV", "Mayabobo"]),
     (names("Pilipinas Shell Petroleum Import Facility in Bgy. Tabangao Ambulong Proper."), []),
 ]
 

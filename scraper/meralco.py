@@ -98,6 +98,7 @@ def parse_window(text, day):
 
 # ---- places -------------------------------------------------------------
 
+RN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
 ROMAN = re.compile(r"^(?:I{1,3}|IV|V|VI{0,3}|IX|X)$")
 BGY = r"\b(?:Bgys?|Brgys?)\.|\bBarangays?\b"
 # town names may start with abbreviations: Gen. Trias, Sto. Tomas, Sta. Rosa, Pres. ...
@@ -115,6 +116,10 @@ def _split_names(s):
         if not x:
             continue
         x = re.sub(r"^(?:and|including|portions? of)\s+", "", x, flags=re.I).replace("‚", ",")
+        rng = re.match(r"^(.*?)\s+([IVX]+)\s*[-–]\s*([IVX]+)$", x)
+        if rng and rng.group(2) in RN and rng.group(3) in RN:  # "Masalukot I - IV" -> I, II, III, IV
+            out += [f"{rng.group(1)} {RN[i]}" for i in range(RN.index(rng.group(2)), RN.index(rng.group(3)) + 1)]
+            continue
         if ROMAN.match(x) and out:  # "San Lucas I & II" -> "San Lucas I", "San Lucas II"
             x = re.sub(r"\s+[IVX]+$", "", out[-1]) + " " + x
         out.append(x)
@@ -213,7 +218,7 @@ def parse_live(html):
             "source_url": URL + "#" + (card.get("id") or ""),
         }
         rec["hash"] = hashlib.sha1(json.dumps(
-            {k: rec[k] for k in ("dates", "windows", "areas", "reason")}, sort_keys=True
+            {k: rec[k] for k in ("dates", "windows", "areas", "reason", "places")}, sort_keys=True
         ).encode()).hexdigest()[:12]
         items.append(rec)
     if not items:

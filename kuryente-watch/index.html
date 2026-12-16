@@ -247,7 +247,7 @@ footer ul{margin:0;padding-left:18px}
         <label class="chk"><input type="checkbox" id="fS"> Show sample data</label>
       </div>
     </div>
-    <div class="tbl"><table class="stack"><thead><tr><th>When</th><th>Area</th><th>Type</th><th>Utility</th><th>Details</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="tbl"><table class="stack"><thead><tr><th>When</th><th>Affected area</th><th>Type</th><th>Utility</th><th>Details</th></tr></thead><tbody id="rows"></tbody></table></div>
     <p class="sample" id="rcount"></p>
   </div>
 </section>
@@ -405,7 +405,7 @@ function renderNext(){
   const a=byId[cur],mine=mineEv(),nx=mine.find(e=>e.en>now);
   $('#areaName').innerHTML=`${esc(a.name)} · ${U[a.u]}${a.sample?' <span class="tag t-s">Sample area</span>':''}`;
   $('#pnote').textContent=a.sample?'Sample area. Only Meralco (Metro Manila and nearby provinces) is live so far; the schedules shown here are made-up examples, not real advisories.'
-    :`From Meralco's official notices${OFF.at?', last checked '+OFF.at:''}. Times can change, so check Meralco's notice before planning around it.`;
+    :`From Meralco's official notices${OFF.at?', last checked '+OFF.at:''}. Meralco lists affected streets, so often only part of a barangay loses power. Check the notice for your street; times can change.`;
   if(nx){
     const live=nx.st<=now&&!nx.unclear;
     $('#nextT').innerHTML=live?`<em>Power is off now</em>`:nx.unclear?`${esc(fD(nx.st))}`:`${esc(fD(nx.st))}, ${esc(fT(nx.st))}`;
@@ -467,12 +467,12 @@ function findArea(raw){
   const v=raw.trim().toLowerCase(),box=$('#sugg');box.innerHTML='';if(!v)return;
   const exact=A.find(a=>a.name.toLowerCase()===v);if(exact)return setArea(exact.id);
   const hits=A.filter(a=>a.name.toLowerCase().includes(v));
-  const streets=[...new Map(ev.filter(e=>e.off&&(e.street+' '+e.x).toLowerCase().includes(v)).map(e=>[e.url+e.st.getTime(),e])).values()];
+  const streets=[...new Map(ev.filter(e=>e.off&&e.street.toLowerCase().includes(v)).map(e=>[e.url+e.st.getTime(),e])).values()];
   if(hits.length===1)return setArea(hits[0].id);
   const q=`“${esc(raw.trim().slice(0,60))}”`;
   let h='';
   if(hits.length)h+=`<p>${hits.length} area${hits.length>1?'s':''} match ${q}. Pick yours:</p><div class="chips">${hits.slice(0,12).map(a=>`<button type="button" class="chip" data-go="${esc(a.id)}">${esc(a.name)}</button>`).join('')}</div>`;
-  if(streets.length)h+=`<p style="margin-top:8px">${q} is mentioned in Meralco's notice for ${streets.map(e=>`<b>${esc(fD(e.st))}, ${esc(e.unclear?'time not stated':fR(e.st,e.en))}</b>`).join('; ')}. <a href="${esc(streets[0].url)}" target="_blank" rel="noopener">Read the notice</a></p>`;
+  if(streets.length)h+=`<p style="margin-top:8px">${q} is listed among the affected streets in Meralco's notice for ${streets.map(e=>`<b>${esc(fD(e.st))}, ${esc(e.unclear?'time not stated':fR(e.st,e.en))}</b>`).join('; ')}. <a href="${esc(streets[0].url)}" target="_blank" rel="noopener">Read the notice</a></p>`;
   if(!h)h=`<p><b>Walang naka-schedule na brownout</b> for ${q} in Meralco's current notices${OFF.at?` (checked ${esc(OFF.at)})`:''}. Meralco only lists areas with planned work, and other utilities aren't live here yet. <a href="${MURL}" target="_blank" rel="noopener">Meralco's page</a></p>`;
   box.innerHTML=h;
 }
@@ -554,7 +554,7 @@ $('#share').addEventListener('click',async()=>{
   const a=byId[cur];
   if(a.sample){toast('This is a sample area. Pick a Meralco barangay to share a real schedule.');return}
   const nx=ev.find(e=>e.a===cur&&e.en>now),url=location.origin+location.pathname+'?a='+encodeURIComponent(cur);
-  const text=nx?`Brownout sa ${a.name} (Meralco maintenance): ${fD(nx.st)}, ${nx.unclear?'time not stated':fR(nx.st,nx.en)}.`:`Walang naka-schedule na Meralco maintenance sa ${a.name} as of ${OFF.at||'today'}.`;
+  const text=nx?`Meralco maintenance, posibleng brownout sa ${a.name} (parts may be affected): ${fD(nx.st)}, ${nx.unclear?'time not stated':fR(nx.st,nx.en)}.`:`Walang naka-schedule na Meralco maintenance sa ${a.name} as of ${OFF.at||'today'}.`;
   try{if(navigator.share){await navigator.share({title:'Kuryente Watch',text,url});return}}catch(e){if(e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(text+' '+url);toast('Copied. Paste it in Messenger or your barangay group chat.')}
   catch(e){location.href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)}
@@ -564,7 +564,7 @@ $('#shareX').addEventListener('click',()=>{
   const a=byId[cur],nx=ev.find(e=>e.a===cur&&e.en>now);
   const url=a.sample?location.origin+location.pathname:location.origin+location.pathname+'?a='+encodeURIComponent(cur);
   const text=a.sample?'May brownout ba sa inyo? Check Meralco planned brownouts by barangay:'
-    :nx?`Brownout sa ${a.name} (Meralco maintenance): ${fD(nx.st)}, ${nx.unclear?'time not stated':fR(nx.st,nx.en)}. Check your barangay:`
+    :nx?`Meralco maintenance, posibleng brownout sa ${a.name}: ${fD(nx.st)}, ${nx.unclear?'time not stated':fR(nx.st,nx.en)}. Check your street:`
     :`Walang naka-schedule na Meralco brownout sa ${a.name} ngayon. Check your barangay:`;
   window.open('https://x.com/intent/post?text='+encodeURIComponent(text+' #brownout #Meralco')+'&url='+encodeURIComponent(url),'_blank','noopener');
 });

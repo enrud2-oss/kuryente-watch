@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-16T19:37:06+08:00",
+  "updated_at": "2026-12-16T19:58:11+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -119,7 +119,19 @@
             "town": "Candelaria"
           },
           {
-            "name": "Masalukot I - IV",
+            "name": "Masalukot I",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Masalukot II",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Masalukot III",
+            "town": "Candelaria"
+          },
+          {
+            "name": "Masalukot IV",
             "town": "Candelaria"
           },
           {
@@ -166,10 +178,15 @@
       },
       "reason": "Replacement of pole along Calauan – San Pablo Highway in Bgy. Imok, Calauan, Laguna.",
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-20-1",
-      "hash": "6480382bc1d6",
+      "hash": "b4e0ecc505eb",
       "first_seen": "2026-12-16T19:37:06+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-16T19:58:11+08:00",
+          "old_hash": "6480382bc1d6"
+        }
+      ]
     }
   }
 }
