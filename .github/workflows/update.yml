@@ -4,7 +4,13 @@ on:
   schedule:
     # every 15 minutes, off the busy :00/:15/:30/:45 marks (GitHub delays or drops those under load)
     - cron: "7,22,37,52 * * * *"
-  workflow_dispatch:          # "Run workflow" button
+  # "Run workflow" button, and the external 15-minute trigger (cron-job.org)
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Also read the hourly sources now (VECO, Davao Light, Cotabato Light)"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -59,7 +65,8 @@ jobs:
       - name: Is this the hourly run?
         id: hourly
         run: |
-          if [ "${{ github.event_name }}" != "schedule" ] || [ "$(date -u +%M)" -lt 15 ]; then echo "run=1" >> "$GITHUB_OUTPUT"; fi
+          # push, a manual run with "all" ticked, or the first run of each hour
+          if [ "${{ github.event_name }}" = "push" ] || [ "${{ inputs.all }}" = "true" ] || [ "$(date -u +%M)" -lt 15 ]; then echo "run=1" >> "$GITHUB_OUTPUT"; fi
 
       - name: Collect Visayan Electric
         id: veco
