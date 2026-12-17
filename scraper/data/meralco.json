@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-17T09:50:22+08:00",
+  "updated_at": "2026-12-17T15:50:37+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -678,6 +678,283 @@
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-19-1",
       "hash": "3e2e2aa6b7c5",
       "first_seen": "2026-12-17T09:50:22+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261217-1": {
+      "id": "meralco-maintenance-email-20261217-1",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-26",
+      "dates": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "region": "Bulacan and Pampanga",
+      "title": "December 26-27, 2026 - Bulacan (Doña Remedios Trinidad; San Ildefonso; and San Miguel); and Pampanga (Candaba)",
+      "cities": [
+        "Bulacan",
+        "Pampanga"
+      ],
+      "windows": [
+        {
+          "label": "12:01–12:30 AM",
+          "start": "2026-12-26T00:01:00+08:00",
+          "end": "2026-12-26T00:30:00+08:00"
+        },
+        {
+          "label": "9:00–10:00 PM",
+          "start": "2026-12-26T21:00:00+08:00",
+          "end": "2026-12-26T22:00:00+08:00"
+        },
+        {
+          "label": "4:00–4:30 AM",
+          "start": "2026-12-26T04:00:00+08:00",
+          "end": "2026-12-26T04:30:00+08:00"
+        },
+        {
+          "label": "6:00–7:00 AM",
+          "start": "2026-12-26T06:00:00+08:00",
+          "end": "2026-12-26T07:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 9:00PM AND 10:00PM (SAT., 12/26/26) AND THEN BETWEEN 6:00AM AND 7:00AM (SUN., 12/27/26)",
+          "circuit": "THE WHOLE OF CIRCUIT SAN MIGUEL 314YN; AND PORTION OF CIRCUIT SAN MIGUEL 326YN",
+          "windows": [
+            {
+              "label": "9:00–10:00 PM",
+              "start": "2026-12-26T21:00:00+08:00",
+              "end": "2026-12-26T22:00:00+08:00"
+            },
+            {
+              "label": "6:00–7:00 AM",
+              "start": "2026-12-26T06:00:00+08:00",
+              "end": "2026-12-26T07:00:00+08:00"
+            }
+          ],
+          "text": [
+            "\"Portion of Pan Philippine Highway from Meralco – San Miguel substation in Bgy. Sta. Rita Matanda to Camias – Sibul Road including Divimart and Vscan Radiological Services in Bgys. Sta. Rita Matanda, San Agustin and Camias in San Miguel, Bulacan.",
+            "Portion of Camias – Sibul Road from Pan Philippine Highway to and including Bgy. Kalawakan in Doña Remedios Trinidad; Bgys. Camias, Biak Na Bato, Buliran, Calumpang, Malibay, Masalipit, Partida, San Vicente, Sibul, Sta. Ines, Tartaro and Tigpalas in San Miguel, Bulacan.\""
+          ]
+        },
+        {
+          "when": "BETWEEN 12:01AM AND 12:30AM AND THEN BETWEEN 4:00AM AND 4:30AM (SUN., 12/27/26)",
+          "circuit": "THE WHOLE OF CIRCUITS SAN MIGUEL 315YN AND 324YN",
+          "windows": [
+            {
+              "label": "12:01–12:30 AM",
+              "start": "2026-12-26T00:01:00+08:00",
+              "end": "2026-12-26T00:30:00+08:00"
+            },
+            {
+              "label": "4:00–4:30 AM",
+              "start": "2026-12-26T04:00:00+08:00",
+              "end": "2026-12-26T04:30:00+08:00"
+            }
+          ],
+          "text": [
+            "Portion of Pan Philippine Highway from Meralco – San Miguel substation in Bgy. Sta. Rita Matanda to and including Malinao St., RIIS Access Road, Bagong Pag-asa St. and Candaba – San Miguel Road; Bgys. Sta. Rita Matanda, San Agustin, Camias, San Vicente, San Agustin, Tigpalas, Balite, Salacot, Ilog Pulo, Bagong Silang, Buga, Sapang, Pinambaran, Baritan, Bardias, Maligaya, King Kabayo, Cambio, Cuayang Bugtong, Sacdalan, Bantog, Pulong Duhat, Sapang and Bulualto in San Miguel, Bulacan.",
+            "Along Bagong Pag-asa St. from Pan Philippine Highway in Bgy. Bagong Pag-asa, San Miguel, Bulacan to and including Bgy. Cuayang Bugtong in Candaba, Pampanga.",
+            "Portion of Cagayan Valley Road and Magsaysay Road from Pan Philippine Highway to and including Bgys. Biak na Bato, Pacalag, Pulong Bayabas, Balaong, Labne, Tibagan and Sta. Rita Bata in San Miguel; and Bgys. Buhol na Mangga and Bubulong Munti in San Ildefonso, Bulacan."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Vscan Radiological Services",
+            "town": "Bgys"
+          },
+          {
+            "name": "Kalawakan",
+            "town": "Doña Remedios Trinidad"
+          },
+          {
+            "name": "Camias",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Biak Na Bato",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Buliran",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Calumpang",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Malibay",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Masalipit",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Partida",
+            "town": "San Miguel"
+          },
+          {
+            "name": "San Vicente",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Sibul",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Sta. Ines",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Tartaro",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Tigpalas",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Sta. Rita Matanda",
+            "town": "San Miguel"
+          },
+          {
+            "name": "San Agustin",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Camias",
+            "town": "San Miguel"
+          },
+          {
+            "name": "San Vicente",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Tigpalas",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Balite",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Salacot",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Ilog Pulo",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Bagong Silang",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Buga",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Sapang",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Pinambaran",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Baritan",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Bardias",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Maligaya",
+            "town": "San Miguel"
+          },
+          {
+            "name": "King Kabayo",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Cambio",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Cuayang Bugtong",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Sacdalan",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Bantog",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Pulong Duhat",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Bulualto",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Cuayang Bugtong",
+            "town": "Candaba"
+          },
+          {
+            "name": "Biak na Bato",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Pacalag",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Pulong Bayabas",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Balaong",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Labne",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Tibagan",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Sta. Rita Bata",
+            "town": "San Miguel"
+          },
+          {
+            "name": "Buhol na Mangga",
+            "town": "San Ildefonso"
+          },
+          {
+            "name": "Bubulong Munti",
+            "town": "San Ildefonso"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "Preventive maintenance and testing works inside Meralco – San Miguel substation",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-26-1",
+      "hash": "ee9a7bd1ff6f",
+      "first_seen": "2026-12-17T15:50:37+08:00",
       "status": "listed",
       "changes": []
     }
