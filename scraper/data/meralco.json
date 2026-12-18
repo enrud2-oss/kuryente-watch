@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-17T15:50:37+08:00",
+  "updated_at": "2026-12-19T07:14:31+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -209,11 +209,6 @@
       ],
       "windows": [
         {
-          "label": "5:30–5:59 AM",
-          "start": "2026-12-19T05:30:00+08:00",
-          "end": "2026-12-19T05:59:00+08:00"
-        },
-        {
           "label": "6:01–6:30 PM",
           "start": "2026-12-19T18:01:00+08:00",
           "end": "2026-12-19T18:30:00+08:00"
@@ -225,11 +220,6 @@
           "when": "BETWEEN 5:30AM AND 5:59AM AND THEN BETWEEN 6:01PM AND 6:30PM",
           "circuit": "THE WHOLE OF CIRCUIT BOTOCAN 41D",
           "windows": [
-            {
-              "label": "5:30–5:59 AM",
-              "start": "2026-12-19T05:30:00+08:00",
-              "end": "2026-12-19T05:59:00+08:00"
-            },
             {
               "label": "6:01–6:30 PM",
               "start": "2026-12-19T18:01:00+08:00",
@@ -676,10 +666,15 @@
       },
       "reason": "Maintenance works inside Meralco - Botocan substation.",
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-19-1",
-      "hash": "3e2e2aa6b7c5",
+      "hash": "6a0a6fd9a94b",
       "first_seen": "2026-12-17T09:50:22+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-19T07:14:31+08:00",
+          "old_hash": "3e2e2aa6b7c5"
+        }
+      ]
     },
     "meralco-maintenance-email-20261217-1": {
       "id": "meralco-maintenance-email-20261217-1",
