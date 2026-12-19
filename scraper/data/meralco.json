@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-19T22:22:35+08:00",
+  "updated_at": "2026-12-20T02:46:03+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -20,11 +20,6 @@
       ],
       "windows": [
         {
-          "label": "12:01–12:59 AM",
-          "start": "2026-12-20T00:01:00+08:00",
-          "end": "2026-12-20T00:59:00+08:00"
-        },
-        {
           "label": "7:01–8:00 AM",
           "start": "2026-12-20T07:01:00+08:00",
           "end": "2026-12-20T08:00:00+08:00"
@@ -36,11 +31,6 @@
           "when": "BETWEEN 12:01AM AND 12:59AM AND THEN BETWEEN 7:01AM AND 8:00AM",
           "circuit": "THE WHOLE OF CIRCUIT SAN PABLO II 42WJ; AND PORTION OF CIRCUIT SAN PABLO II 426WJ",
           "windows": [
-            {
-              "label": "12:01–12:59 AM",
-              "start": "2026-12-20T00:01:00+08:00",
-              "end": "2026-12-20T00:59:00+08:00"
-            },
             {
               "label": "7:01–8:00 AM",
               "start": "2026-12-20T07:01:00+08:00",
@@ -178,13 +168,17 @@
       },
       "reason": "Replacement of pole along Calauan – San Pablo Highway in Bgy. Imok, Calauan, Laguna.",
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-20-1",
-      "hash": "b4e0ecc505eb",
+      "hash": "7d567053f562",
       "first_seen": "2026-12-16T19:37:06+08:00",
       "status": "listed",
       "changes": [
         {
           "at": "2026-12-16T19:58:11+08:00",
           "old_hash": "6480382bc1d6"
+        },
+        {
+          "at": "2026-12-20T02:46:03+08:00",
+          "old_hash": "b4e0ecc505eb"
         }
       ]
     },
