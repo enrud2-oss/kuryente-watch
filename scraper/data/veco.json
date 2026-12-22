@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-17T15:50:40+08:00",
+  "updated_at": "2026-12-22T16:03:58+08:00",
   "schedules": {
     "veco-service-interruption-december-13-18-2026-0": {
       "id": "veco-service-interruption-december-13-18-2026-0",
@@ -2505,7 +2505,7 @@
       "dates": [
         "2026-12-21"
       ],
-      "title": "To improve the reliability of the distribution system serving Brgy. Mabolo by facilitating secondary line maintenance.",
+      "title": "",
       "cities": [
         "Cebu City"
       ],
@@ -2523,26 +2523,26 @@
           "circuit": "",
           "windows": [],
           "text": [
-            "Portion of Brgy. Mabolo, Cebu City, along Juan Luna Ave., and Pope John Paul II Ave."
+            ""
           ]
         }
       ],
       "places": {
-        "barangays": [
-          {
-            "name": "Mabolo",
-            "town": "Cebu City"
-          }
-        ],
+        "barangays": [],
         "towns": []
       },
-      "reason": "To improve the reliability of the distribution system serving Brgy. Mabolo by facilitating secondary line maintenance.",
+      "reason": "",
       "source_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
-      "map_url": "https://tinyurl.com/j7h3b92p",
-      "hash": "a6fee1ee67af",
+      "map_url": "",
+      "hash": "a1246d3f441a",
       "first_seen": "2026-12-17T15:50:40+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-22T16:03:58+08:00",
+          "old_hash": "a6fee1ee67af"
+        }
+      ]
     },
     "veco-service-interruption-december-20-23-2026-2": {
       "id": "veco-service-interruption-december-20-23-2026-2",
@@ -2554,7 +2554,7 @@
       ],
       "title": "To increase the capacity of the distribution system serving Brgy. Mabolo by facilitating upgrading of distribution transformer.",
       "cities": [
-        "Cebu City"
+        "Cancelled"
       ],
       "windows": [
         {
@@ -2578,7 +2578,7 @@
         "barangays": [
           {
             "name": "Mabolo",
-            "town": "Cebu City"
+            "town": "Cancelled"
           }
         ],
         "towns": []
@@ -2586,10 +2586,15 @@
       "reason": "To increase the capacity of the distribution system serving Brgy. Mabolo by facilitating upgrading of distribution transformer.",
       "source_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
       "map_url": "https://tinyurl.com/4sk88hsb",
-      "hash": "ae9469447100",
+      "hash": "da7c523c9aba",
       "first_seen": "2026-12-17T15:50:40+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-22T16:03:58+08:00",
+          "old_hash": "ae9469447100"
+        }
+      ]
     },
     "veco-service-interruption-december-20-23-2026-3": {
       "id": "veco-service-interruption-december-20-23-2026-3",
@@ -2601,7 +2606,7 @@
       ],
       "title": "To prevent unnecessary interruptions due to anticipated system fault/damage Brgy. Mambaling by facilitating Hotspot Correction.",
       "cities": [
-        "Cebu City"
+        "Cancelled"
       ],
       "windows": [
         {
@@ -2625,7 +2630,7 @@
         "barangays": [
           {
             "name": "Mambaling",
-            "town": "Cebu City"
+            "town": "Cancelled"
           }
         ],
         "towns": []
@@ -2633,10 +2638,15 @@
       "reason": "To prevent unnecessary interruptions due to anticipated system fault/damage Brgy. Mambaling by facilitating Hotspot Correction.",
       "source_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
       "map_url": "https://tinyurl.com/ymfpbhye",
-      "hash": "4935577ce088",
+      "hash": "82582e0d9be4",
       "first_seen": "2026-12-17T15:50:40+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-22T16:03:58+08:00",
+          "old_hash": "4935577ce088"
+        }
+      ]
     },
     "veco-service-interruption-december-20-23-2026-4": {
       "id": "veco-service-interruption-december-20-23-2026-4",
@@ -2648,7 +2658,7 @@
       ],
       "title": "To improve the reliability of the distribution system serving Brgy. Camputhaw by facilitating installation of primary pole.",
       "cities": [
-        "Cebu City"
+        "Cancelled"
       ],
       "windows": [
         {
@@ -2672,7 +2682,7 @@
         "barangays": [
           {
             "name": "Camputhaw",
-            "town": "Cebu City"
+            "town": "Cancelled"
           }
         ],
         "towns": []
@@ -2680,10 +2690,15 @@
       "reason": "To improve the reliability of the distribution system serving Brgy. Camputhaw by facilitating installation of primary pole.",
       "source_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
       "map_url": "https://tinyurl.com/v9ezuzkh",
-      "hash": "dbd2e4e42858",
+      "hash": "84ce25a582ae",
       "first_seen": "2026-12-17T15:50:40+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-22T16:03:58+08:00",
+          "old_hash": "dbd2e4e42858"
+        }
+      ]
     },
     "veco-service-interruption-december-20-23-2026-5": {
       "id": "veco-service-interruption-december-20-23-2026-5",
@@ -2695,7 +2710,7 @@
       ],
       "title": "To improve the reliability of the distribution system serving Brgy. Inayawan by facilitating installation of primary pole and installation of distribution transformer.",
       "cities": [
-        "Cebu City"
+        "Cancelled"
       ],
       "windows": [
         {
@@ -2719,7 +2734,7 @@
         "barangays": [
           {
             "name": "Inayawan",
-            "town": "Cebu City"
+            "town": "Cancelled"
           }
         ],
         "towns": []
@@ -2727,10 +2742,15 @@
       "reason": "To improve the reliability of the distribution system serving Brgy. Inayawan by facilitating installation of primary pole and installation of distribution transformer.",
       "source_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
       "map_url": "https://tinyurl.com/yc7we5xv",
-      "hash": "03ab4eee1df5",
+      "hash": "3f8bed18c0aa",
       "first_seen": "2026-12-17T15:50:40+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-22T16:03:58+08:00",
+          "old_hash": "03ab4eee1df5"
+        }
+      ]
     },
     "veco-service-interruption-december-20-23-2026-6": {
       "id": "veco-service-interruption-december-20-23-2026-6",
@@ -2742,7 +2762,7 @@
       ],
       "title": "To improve the reliability of the distribution system serving Brgy. Tisa by facilitating installation of distribution transformer and installation of primary pole.",
       "cities": [
-        "Cebu City"
+        "Cancelled"
       ],
       "windows": [
         {
@@ -2766,7 +2786,7 @@
         "barangays": [
           {
             "name": "Tisa",
-            "town": "Cebu City"
+            "town": "Cancelled"
           }
         ],
         "towns": []
@@ -2774,10 +2794,15 @@
       "reason": "To improve the reliability of the distribution system serving Brgy. Tisa by facilitating installation of distribution transformer and installation of primary pole.",
       "source_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
       "map_url": "https://tinyurl.com/2n493eme",
-      "hash": "8d1eb863ece0",
+      "hash": "c0610d4ab886",
       "first_seen": "2026-12-17T15:50:40+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-22T16:03:58+08:00",
+          "old_hash": "8d1eb863ece0"
+        }
+      ]
     },
     "veco-service-interruption-december-20-23-2026-7": {
       "id": "veco-service-interruption-december-20-23-2026-7",
@@ -2789,7 +2814,7 @@
       ],
       "title": "To improve the reliability of the distribution system serving Brgy. San Jose by facilitating secondary line upgrading.",
       "cities": [
-        "Cebu City"
+        "Cancelled"
       ],
       "windows": [
         {
@@ -2813,7 +2838,7 @@
         "barangays": [
           {
             "name": "San Jose",
-            "town": "Cebu City"
+            "town": "Cancelled"
           }
         ],
         "towns": []
@@ -2821,10 +2846,15 @@
       "reason": "To improve the reliability of the distribution system serving Brgy. San Jose by facilitating secondary line upgrading.",
       "source_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
       "map_url": "https://tinyurl.com/yezev72j",
-      "hash": "c81781c49c87",
+      "hash": "0e9740c8db13",
       "first_seen": "2026-12-17T15:50:40+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-22T16:03:58+08:00",
+          "old_hash": "c81781c49c87"
+        }
+      ]
     },
     "veco-service-interruption-december-20-23-2026-8": {
       "id": "veco-service-interruption-december-20-23-2026-8",
