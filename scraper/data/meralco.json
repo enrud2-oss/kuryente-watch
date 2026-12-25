@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-20T08:10:09+08:00",
+  "updated_at": "2026-12-26T04:16:16+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -689,11 +689,6 @@
       ],
       "windows": [
         {
-          "label": "12:01–12:30 AM",
-          "start": "2026-12-26T00:01:00+08:00",
-          "end": "2026-12-26T00:30:00+08:00"
-        },
-        {
           "label": "9:00–10:00 PM",
           "start": "2026-12-26T21:00:00+08:00",
           "end": "2026-12-26T22:00:00+08:00"
@@ -735,11 +730,6 @@
           "when": "BETWEEN 12:01AM AND 12:30AM AND THEN BETWEEN 4:00AM AND 4:30AM (SUN., 12/27/26)",
           "circuit": "THE WHOLE OF CIRCUITS SAN MIGUEL 315YN AND 324YN",
           "windows": [
-            {
-              "label": "12:01–12:30 AM",
-              "start": "2026-12-26T00:01:00+08:00",
-              "end": "2026-12-26T00:30:00+08:00"
-            },
             {
               "label": "4:00–4:30 AM",
               "start": "2026-12-26T04:00:00+08:00",
@@ -944,10 +934,15 @@
       },
       "reason": "Preventive maintenance and testing works inside Meralco – San Miguel substation",
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-26-1",
-      "hash": "ee9a7bd1ff6f",
+      "hash": "4cc243fb347a",
       "first_seen": "2026-12-17T15:50:37+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-26T04:16:16+08:00",
+          "old_hash": "ee9a7bd1ff6f"
+        }
+      ]
     }
   }
 }
