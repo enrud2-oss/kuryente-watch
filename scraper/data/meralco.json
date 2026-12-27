@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-27T09:42:39+08:00",
+  "updated_at": "2026-12-27T15:51:08+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -792,6 +792,497 @@
         }
       ],
       "removed_at": "2026-12-27T09:42:39+08:00"
+    },
+    "meralco-maintenance-email-20261227-1": {
+      "id": "meralco-maintenance-email-20261227-1",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "region": "Cavite",
+      "title": "December 28, 2026 - Cavite (Naic)",
+      "cities": [
+        "Cavite"
+      ],
+      "windows": [
+        {
+          "label": "10:00 AM–12:00 PM",
+          "start": "2026-12-28T10:00:00+08:00",
+          "end": "2026-12-28T12:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 10:00AM AND 12:00NN",
+          "circuit": "PORTION OF CIRCUIT TMC-II 426WA",
+          "windows": [
+            {
+              "label": "10:00 AM–12:00 PM",
+              "start": "2026-12-28T10:00:00+08:00",
+              "end": "2026-12-28T12:00:00+08:00"
+            }
+          ],
+          "text": [
+            "Pasinaya Homes North Subd., Pasinaya Homes North Phase 2 Subd., Pasinaya Homes Northeast Subd., Pasinaya Homes West Subd., Pagsibol Village 1 & 2, Ciudad Nuevo Subd. and Hillsview Royale Subd. Phase 2 in Bgys. Sabang, Timalan Balsahan and Timalan Lontoc."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Line reconstruction works in Ciudad Nuevo Subd., Bgy. Sabang, Naic, Cavite.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-28-1",
+      "hash": "65b4e39c732f",
+      "first_seen": "2026-12-27T15:51:08+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261227-2": {
+      "id": "meralco-maintenance-email-20261227-2",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "region": "Cavite",
+      "title": "December 28, 2026 - Cavite (Naic)",
+      "cities": [
+        "Cavite"
+      ],
+      "windows": [
+        {
+          "label": "2:00–4:00 PM",
+          "start": "2026-12-28T14:00:00+08:00",
+          "end": "2026-12-28T16:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 2:00PM AND 4:00PM",
+          "circuit": "PORTION OF CIRCUIT TMC-II 426WA",
+          "windows": [
+            {
+              "label": "2:00–4:00 PM",
+              "start": "2026-12-28T14:00:00+08:00",
+              "end": "2026-12-28T16:00:00+08:00"
+            }
+          ],
+          "text": [
+            "Pagsibol Village East Subd. and Pagsinag Place East Subd. in Bgys. Sabang and Timalan Balsahan."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Line reconstruction works in Pagsibol Village East Subd., Bgy. Timalan Balsahan, Naic, Cavite.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-28-2",
+      "hash": "4a09349a41af",
+      "first_seen": "2026-12-27T15:51:08+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261227-3": {
+      "id": "meralco-maintenance-email-20261227-3",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "region": "Laguna",
+      "title": "December 29, 2026 - Laguna (Calamba City)",
+      "cities": [
+        "Laguna"
+      ],
+      "windows": [
+        {
+          "label": "9:00 AM–2:00 PM",
+          "start": "2026-12-29T09:00:00+08:00",
+          "end": "2026-12-29T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 9:00AM AND 2:00PM",
+          "circuit": "PORTION OF CIRCUITS REAL 413REA; AND CALAMBA 414CMB",
+          "windows": [
+            {
+              "label": "9:00 AM–2:00 PM",
+              "start": "2026-12-29T09:00:00+08:00",
+              "end": "2026-12-29T14:00:00+08:00"
+            }
+          ],
+          "text": [
+            "Portion of La Mesa Barangay Road from Chipeco Ave. to Bucal Bypass Road including La Mesa Ridge Subd. Phases 1 & 2, Maria Makiling Greenheights Subd. and Pasong Kalabaw Compound in Bgy. La Mesa."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "2",
+            "town": "Bgy"
+          },
+          {
+            "name": "Maria Makiling Greenheights Subd.",
+            "town": "Bgy"
+          },
+          {
+            "name": "Pasong Kalabaw Compound",
+            "town": "Bgy"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "Replacement of poles and line reconstruction works along La Mesa Barangay Road in Bgy. La Mesa, Calamba City, Laguna.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-29-1",
+      "hash": "b625ea1fa4e1",
+      "first_seen": "2026-12-27T15:51:08+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261227-4": {
+      "id": "meralco-maintenance-email-20261227-4",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "region": "Cavite",
+      "title": "December 29-30, 2026 - Cavite (Tanza)",
+      "cities": [
+        "Cavite"
+      ],
+      "windows": [],
+      "time_unclear": true,
+      "areas": [
+        {
+          "when": "BETWEEN 11:30PM (TUE., 12/29/26) AND 12:30AM (WED., 12/30/26)",
+          "circuit": "PORTION OF CIRCUIT TMC-II 46WA",
+          "windows": [],
+          "text": [
+            "Portion of Antero Soriano Highway from South Crest Hills Subd. in Bgy. Calibuyo to and including Glowingfield Village and Cenon Place Subd.; Chowking, JNRAL Family Corporation Hospital and Jollibee in Bgys. Sahud Ulan and Calibuyo.",
+            "Portion of Sahud Ulan Road from Antero Soriano Highway to and including Wellington Tanza Subd., Sanja Mayor Subd., Summercrest Subd., Springfield View Subd., Pineview Subd., Greenville Homes and Suntrust Ecotown in Bgys. Sahud Ulan, Sanja Mayor and Tres Cruses."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Line reconstruction works along Sahud Ulan Road in Bgy. Sahud Ulan, Tanza, Cavite.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-29-2",
+      "hash": "8060897f6d5e",
+      "first_seen": "2026-12-27T15:51:08+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261227-5": {
+      "id": "meralco-maintenance-email-20261227-5",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "region": "Cavite",
+      "title": "December 30, 2026 - Cavite (Carmona City)",
+      "cities": [
+        "Cavite"
+      ],
+      "windows": [
+        {
+          "label": "7:00 AM–7:00 PM",
+          "start": "2026-12-30T07:00:00+08:00",
+          "end": "2026-12-30T19:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 7:00AM AND 7:00PM",
+          "circuit": "PORTION OF CIRCUIT SOUTHWOODS 61/62SOU – LIIP 66WM - ROHM",
+          "windows": [
+            {
+              "label": "7:00 AM–7:00 PM",
+              "start": "2026-12-30T07:00:00+08:00",
+              "end": "2026-12-30T19:00:00+08:00"
+            }
+          ],
+          "text": [
+            "ROHM Electronics Philippines Inc. inside People’s Technology Complex."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Maintenance works inside People’s Technology Complex in Carmona City, Cavite.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-30-1",
+      "hash": "b9da7cc1d472",
+      "first_seen": "2026-12-27T15:51:08+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261227-6": {
+      "id": "meralco-maintenance-email-20261227-6",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "region": "Laguna",
+      "title": "December 30, 2026 - Laguna (Cabuyao City)",
+      "cities": [
+        "Laguna"
+      ],
+      "windows": [
+        {
+          "label": "10:00–10:30 AM",
+          "start": "2026-12-30T10:00:00+08:00",
+          "end": "2026-12-30T10:30:00+08:00"
+        },
+        {
+          "label": "5:00–5:30 PM",
+          "start": "2026-12-30T17:00:00+08:00",
+          "end": "2026-12-30T17:30:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 10:00AM AND 10:30AM AND THEN BETWEEN 5:00PM AND 5:30PM",
+          "circuit": "PORTION OF CIRCUIT BALIBAGO 65XV – ABI – NESTLE 61NPI – CANLUBANG 62XE",
+          "windows": [
+            {
+              "label": "10:00–10:30 AM",
+              "start": "2026-12-30T10:00:00+08:00",
+              "end": "2026-12-30T10:30:00+08:00"
+            },
+            {
+              "label": "5:00–5:30 PM",
+              "start": "2026-12-30T17:00:00+08:00",
+              "end": "2026-12-30T17:30:00+08:00"
+            }
+          ],
+          "text": [
+            "Nestle Philippines Inc. along Cabuyao – Sta. Rosa National Highway (Manila South Road) in Bgy. Niugan.",
+            "Asia Brewery Inc. along Cabuyao – Sta. Rosa National Highway (Manila South Road) in Bgy. Sala."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Maintenance works along Cabuyao – Sta. Rosa National Highway (Manila South Road) in Bgy. Niugan, Cabuyao City, Laguna.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-30-2",
+      "hash": "ae11bc6fd4a6",
+      "first_seen": "2026-12-27T15:51:08+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261227-8": {
+      "id": "meralco-maintenance-email-20261227-8",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-31",
+      "dates": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "region": "Muntinlupa City",
+      "title": "December 31, 2026 - January 1, 2027 - Muntinlupa City (Cupang, Buli, Sucat and Alabang)",
+      "cities": [
+        "Muntinlupa"
+      ],
+      "windows": [
+        {
+          "label": "10:00–10:30 AM",
+          "start": "2026-12-31T10:00:00+08:00",
+          "end": "2026-12-31T10:30:00+08:00"
+        },
+        {
+          "label": "10:00 AM–3:00 PM",
+          "start": "2026-12-31T10:00:00+08:00",
+          "end": "2026-12-31T15:00:00+08:00"
+        },
+        {
+          "label": "2:30–3:00 PM",
+          "start": "2026-12-31T14:30:00+08:00",
+          "end": "2026-12-31T15:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 10:00AM AND 10:30AM AND THEN BETWEEN 2:30PM AND 3:00PM (THU., 12/31/26)",
+          "circuit": "PORTIONS OF CIRCUIT GARDNER 57GG",
+          "windows": [
+            {
+              "label": "10:00–10:30 AM",
+              "start": "2026-12-31T10:00:00+08:00",
+              "end": "2026-12-31T10:30:00+08:00"
+            },
+            {
+              "label": "2:30–3:00 PM",
+              "start": "2026-12-31T14:30:00+08:00",
+              "end": "2026-12-31T15:00:00+08:00"
+            }
+          ],
+          "text": [
+            "Portion of East Service Road from near Sunflower St. to Ikonic Concepts Philippines Retail Inc. including portion of Sitio Rizal, Udings Compound, Bunyi Compound, Sitio East Kabulusan, Liberty Homes, Sitio Tuklas, Martinez Compound and Sitio West Kabulusan; Cadena De Amor, Camia, Dahlia, Daisy, Ilang-Ilang, Rose, Sampaguita, Santan and Sunflower Sts. in Bgys. Alabang and Cupang.",
+            "Portion of East Service Road from near Benby Group Of Companies to Upper Buli Bridge including Anuva Residences in Bgy. Buli.",
+            "Portion of Concepcion St. from East Service Road to Manuel L. Quezon St. including Rhapsody Residences in Bgy. Buli.",
+            "Portion of Manuel L. Quezon St. from Meralco – Gardner substation to Conception St. including portion of Purok 1; and Espeleta St. in Bgys. Sucat and Buli."
+          ]
+        },
+        {
+          "when": "BETWEEN 10:00AM AND 3:00PM (THU., 12/31/26)",
+          "circuit": "PORTION OF CIRCUIT GARDNER 57GG",
+          "windows": [
+            {
+              "label": "10:00 AM–3:00 PM",
+              "start": "2026-12-31T10:00:00+08:00",
+              "end": "2026-12-31T15:00:00+08:00"
+            }
+          ],
+          "text": [
+            "Portion of East Service Road from near Ikonic Concepts Philippines Retail Inc. to and including Benby Group Of Companies in Bgys. Cupang and Buli."
+          ]
+        },
+        {
+          "when": "BETWEEN 10:00AM (THU., 12/31/26) AND 12:00NN (FRI., 01/01/27)",
+          "circuit": "THE WHOLE OF CIRCUIT GARDNER 45GG",
+          "windows": [],
+          "text": [
+            "Amkor Technology Philippines Inc. along East Service Road in Bgy. Cupang."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Installation, relocation and replacement of facilities, and line reconstruction works along East Service Road in Bgy. Cupang, Muntinlupa City.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-31-1",
+      "hash": "96c9fdbb31a1",
+      "first_seen": "2026-12-27T15:51:08+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261227-7": {
+      "id": "meralco-maintenance-email-20261227-7",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "region": "Laguna",
+      "title": "December 31, 2026 - Laguna (Sta. Rosa City)",
+      "cities": [
+        "Laguna"
+      ],
+      "windows": [
+        {
+          "label": "11:00 AM–7:00 PM",
+          "start": "2026-12-31T11:00:00+08:00",
+          "end": "2026-12-31T19:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 11:00AM AND 7:00PM",
+          "circuit": "THE WHOLE OF CIRCUIT STA. ROSA 2 425WL",
+          "windows": [
+            {
+              "label": "11:00 AM–7:00 PM",
+              "start": "2026-12-31T11:00:00+08:00",
+              "end": "2026-12-31T19:00:00+08:00"
+            }
+          ],
+          "text": [
+            "Amkor Anam Advanced Packaging, Inc. along North Science Ave. in Laguna Technopark Phase 2, Bgy. Don Jose."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Maintenance works inside Meralco – Sta. Rosa 2 substation and Amkor Anam Advanced Packaging, Inc. in Laguna Technopark, Bgy. Don Jose, Sta. Rosa City, Laguna.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-31-2",
+      "hash": "c4eca10ae4f6",
+      "first_seen": "2026-12-27T15:51:08+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261227-9": {
+      "id": "meralco-maintenance-email-20261227-9",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2027-01-03",
+      "dates": [
+        "2027-01-03"
+      ],
+      "region": "Manila",
+      "title": "January 3, 2027 - Manila (Binondo, Sta. Cruz and Tondo)",
+      "cities": [
+        "Manila"
+      ],
+      "windows": [
+        {
+          "label": "1:00–1:30 AM",
+          "start": "2027-01-03T01:00:00+08:00",
+          "end": "2027-01-03T01:30:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 1:00AM AND 1:30AM",
+          "circuit": "PORTION OF CIRCUITS TUTUBAN 43VT AND 52VT",
+          "windows": [
+            {
+              "label": "1:00–1:30 AM",
+              "start": "2027-01-03T01:00:00+08:00",
+              "end": "2027-01-03T01:30:00+08:00"
+            }
+          ],
+          "text": [
+            "\"Portion of Quitin Paredes St. from Muelle De La Industria St. to Ongpin St. including Dasmarinas St.; One Financial Center, Paradigma International and Sun Wu Business & Manpower Solutions Corp. in Binondo.",
+            "Portion of Ongpin St. from Quitin Paredes St. to Salazar St. including First Hotel, Mandarin Square, President Grand Palace and Prescon Philippines Inc Binondo.",
+            "Portion of Salazar and Masangkay Sts. from Ongpin St. to Soler St. including Piedad and Benavidez Sts.; Liberty Hall Building, Metrobank Masangkay, RCBC Arranque Branch, Anchor Grandsuites, Royal Tower Condominium, T One Residences, Crystal Plaza, Punta Del Norte Building, Filipino Chinese Wei Due Fraternity, Imarflex Authorized Service Center and Powing Building in Binondo.",
+            "Portion of Soler St. from Topsco Building to and including Sabino Padilla, Benavidez, Masangkay and Gandara St.; Christian Gospel Center, Golden Fortune Seafood Restaurant, Fulin Seafood Restaurant, Best Fortune Hotel, Peace Hotel by RedDoorz, Lee Tower, Manila Downtown YMCA, Philippine Chean Kang Fraternity, Carry All Trading, Guzent Inc. - Construction Equipment Sales & Rental and Noogee Foods Corp. in Binondo, Sta. Cruz and Tondo.",
+            "Portion of Claro M. Recto Ave. from Benavidez St. to and including Gen. Gregorio Del Pilar Elementary School, One Legacy Grandsuites, Sunshine Mansion, Meiling Tower, Skyrise Condominium, Japan Parts Trading Center, Gocheco Brothers Inc; Aguilar, Benavidez and Luzon Sts. in Binondo, Sta. Cruz and Tondo.\""
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Line maintenance works along Benavidez St. in Binondo, Manila.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-january-3-1",
+      "hash": "39a843fee118",
+      "first_seen": "2026-12-27T15:51:08+08:00",
+      "status": "listed",
+      "changes": []
     }
   }
 }
