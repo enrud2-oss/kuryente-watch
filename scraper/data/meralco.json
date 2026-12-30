@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-30T16:33:44+08:00",
+  "updated_at": "2026-12-31T00:29:14+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -838,8 +838,9 @@
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-28-1",
       "hash": "65b4e39c732f",
       "first_seen": "2026-12-27T15:51:08+08:00",
-      "status": "listed",
-      "changes": []
+      "status": "past",
+      "changes": [],
+      "removed_at": "2026-12-31T00:29:14+08:00"
     },
     "meralco-maintenance-email-20261227-2": {
       "id": "meralco-maintenance-email-20261227-2",
@@ -886,8 +887,9 @@
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-28-2",
       "hash": "4a09349a41af",
       "first_seen": "2026-12-27T15:51:08+08:00",
-      "status": "listed",
-      "changes": []
+      "status": "past",
+      "changes": [],
+      "removed_at": "2026-12-31T00:29:14+08:00"
     },
     "meralco-maintenance-email-20261227-3": {
       "id": "meralco-maintenance-email-20261227-3",
@@ -947,8 +949,9 @@
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-29-1",
       "hash": "b625ea1fa4e1",
       "first_seen": "2026-12-27T15:51:08+08:00",
-      "status": "listed",
-      "changes": []
+      "status": "past",
+      "changes": [],
+      "removed_at": "2026-12-31T00:29:14+08:00"
     },
     "meralco-maintenance-email-20261227-4": {
       "id": "meralco-maintenance-email-20261227-4",
@@ -985,8 +988,9 @@
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-29-2",
       "hash": "8060897f6d5e",
       "first_seen": "2026-12-27T15:51:08+08:00",
-      "status": "listed",
-      "changes": []
+      "status": "removed",
+      "changes": [],
+      "removed_at": "2026-12-31T00:29:14+08:00"
     },
     "meralco-maintenance-email-20261227-5": {
       "id": "meralco-maintenance-email-20261227-5",
@@ -1033,8 +1037,9 @@
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-30-1",
       "hash": "b9da7cc1d472",
       "first_seen": "2026-12-27T15:51:08+08:00",
-      "status": "listed",
-      "changes": []
+      "status": "past",
+      "changes": [],
+      "removed_at": "2026-12-31T00:29:14+08:00"
     },
     "meralco-maintenance-email-20261227-6": {
       "id": "meralco-maintenance-email-20261227-6",
@@ -1082,13 +1087,14 @@
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-30-2",
       "hash": "1497890e4d9d",
       "first_seen": "2026-12-27T15:51:08+08:00",
-      "status": "listed",
+      "status": "past",
       "changes": [
         {
           "at": "2026-12-30T16:33:44+08:00",
           "old_hash": "ae11bc6fd4a6"
         }
-      ]
+      ],
+      "removed_at": "2026-12-31T00:29:14+08:00"
     },
     "meralco-maintenance-email-20261227-8": {
       "id": "meralco-maintenance-email-20261227-8",
