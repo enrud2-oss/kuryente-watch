@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-27T15:51:08+08:00",
+  "updated_at": "2026-12-30T16:33:44+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -1051,11 +1051,6 @@
       ],
       "windows": [
         {
-          "label": "10:00–10:30 AM",
-          "start": "2026-12-30T10:00:00+08:00",
-          "end": "2026-12-30T10:30:00+08:00"
-        },
-        {
           "label": "5:00–5:30 PM",
           "start": "2026-12-30T17:00:00+08:00",
           "end": "2026-12-30T17:30:00+08:00"
@@ -1067,11 +1062,6 @@
           "when": "BETWEEN 10:00AM AND 10:30AM AND THEN BETWEEN 5:00PM AND 5:30PM",
           "circuit": "PORTION OF CIRCUIT BALIBAGO 65XV – ABI – NESTLE 61NPI – CANLUBANG 62XE",
           "windows": [
-            {
-              "label": "10:00–10:30 AM",
-              "start": "2026-12-30T10:00:00+08:00",
-              "end": "2026-12-30T10:30:00+08:00"
-            },
             {
               "label": "5:00–5:30 PM",
               "start": "2026-12-30T17:00:00+08:00",
@@ -1090,10 +1080,15 @@
       },
       "reason": "Maintenance works along Cabuyao – Sta. Rosa National Highway (Manila South Road) in Bgy. Niugan, Cabuyao City, Laguna.",
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-30-2",
-      "hash": "ae11bc6fd4a6",
+      "hash": "1497890e4d9d",
       "first_seen": "2026-12-27T15:51:08+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-30T16:33:44+08:00",
+          "old_hash": "ae11bc6fd4a6"
+        }
+      ]
     },
     "meralco-maintenance-email-20261227-8": {
       "id": "meralco-maintenance-email-20261227-8",
