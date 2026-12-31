@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-31T00:29:14+08:00",
+  "updated_at": "2026-12-31T11:00:23+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -1112,11 +1112,6 @@
       ],
       "windows": [
         {
-          "label": "10:00–10:30 AM",
-          "start": "2026-12-31T10:00:00+08:00",
-          "end": "2026-12-31T10:30:00+08:00"
-        },
-        {
           "label": "10:00 AM–3:00 PM",
           "start": "2026-12-31T10:00:00+08:00",
           "end": "2026-12-31T15:00:00+08:00"
@@ -1133,11 +1128,6 @@
           "when": "BETWEEN 10:00AM AND 10:30AM AND THEN BETWEEN 2:30PM AND 3:00PM (THU., 12/31/26)",
           "circuit": "PORTIONS OF CIRCUIT GARDNER 57GG",
           "windows": [
-            {
-              "label": "10:00–10:30 AM",
-              "start": "2026-12-31T10:00:00+08:00",
-              "end": "2026-12-31T10:30:00+08:00"
-            },
             {
               "label": "2:30–3:00 PM",
               "start": "2026-12-31T14:30:00+08:00",
@@ -1180,10 +1170,15 @@
       },
       "reason": "Installation, relocation and replacement of facilities, and line reconstruction works along East Service Road in Bgy. Cupang, Muntinlupa City.",
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-december-31-1",
-      "hash": "96c9fdbb31a1",
+      "hash": "f36f64e41784",
       "first_seen": "2026-12-27T15:51:08+08:00",
       "status": "listed",
-      "changes": []
+      "changes": [
+        {
+          "at": "2026-12-31T11:00:23+08:00",
+          "old_hash": "96c9fdbb31a1"
+        }
+      ]
     },
     "meralco-maintenance-email-20261227-7": {
       "id": "meralco-maintenance-email-20261227-7",
