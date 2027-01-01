@@ -1,6 +1,6 @@
 {
   "source": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance",
-  "updated_at": "2026-12-31T18:37:12+08:00",
+  "updated_at": "2027-01-02T04:34:43+08:00",
   "schedules": {
     "maintenancesched1214-20-1": {
       "id": "maintenancesched1214-20-1",
@@ -1279,9 +1279,693 @@
       "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-january-3-1",
       "hash": "39a843fee118",
       "first_seen": "2026-12-27T15:51:08+08:00",
-      "status": "removed",
-      "changes": [],
-      "removed_at": "2026-12-31T18:37:12+08:00"
+      "status": "listed",
+      "changes": [
+        {
+          "at": "2027-01-02T04:34:43+08:00",
+          "old_hash": "39a843fee118"
+        }
+      ]
+    },
+    "meralco-maintenance-email-20261231-2": {
+      "id": "meralco-maintenance-email-20261231-2",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2027-01-04",
+      "dates": [
+        "2027-01-04"
+      ],
+      "region": "Parañaque City",
+      "title": "January 4, 2027 - Parañaque City (Baclaran)",
+      "cities": [
+        "Paranaque City"
+      ],
+      "windows": [
+        {
+          "label": "5:00–9:00 AM",
+          "start": "2027-01-04T05:00:00+08:00",
+          "end": "2027-01-04T09:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 5:00AM AND 9:00AM",
+          "circuit": "PORTION OF CIRCUIT ASEANA-1 415ASE",
+          "windows": [
+            {
+              "label": "5:00–9:00 AM",
+              "start": "2027-01-04T05:00:00+08:00",
+              "end": "2027-01-04T09:00:00+08:00"
+            }
+          ],
+          "text": [
+            "East Ocean Palace Restaurant along Bradco Ave. in Aseana City."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Maintenance works inside Meralco – Aseana-1 substation.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-january-4-1",
+      "hash": "77691696a1c2",
+      "first_seen": "2027-01-02T04:34:43+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261231-3": {
+      "id": "meralco-maintenance-email-20261231-3",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2027-01-04",
+      "dates": [
+        "2027-01-04"
+      ],
+      "region": "Muntinlupa City",
+      "title": "January 4, 2027 - Muntinlupa City (Alabang)",
+      "cities": [
+        "Muntinlupa"
+      ],
+      "windows": [
+        {
+          "label": "10:00 AM–2:00 PM",
+          "start": "2027-01-04T10:00:00+08:00",
+          "end": "2027-01-04T14:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 10:00AM AND 2:00PM",
+          "circuit": "PORTION OF CIRCUIT FILINVEST 423FIL",
+          "windows": [
+            {
+              "label": "10:00 AM–2:00 PM",
+              "start": "2027-01-04T10:00:00+08:00",
+              "end": "2027-01-04T14:00:00+08:00"
+            }
+          ],
+          "text": [
+            "Acacia Hotel Manila along E Asia Drive in Filinvest City."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Maintenance works along E Asia Drive in Filinvest City, Bgy. Alabang, Muntinlupa City.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-january-4-2",
+      "hash": "5eeba8531f8b",
+      "first_seen": "2027-01-02T04:34:43+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261231-6": {
+      "id": "meralco-maintenance-email-20261231-6",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2027-01-07",
+      "dates": [
+        "2027-01-07"
+      ],
+      "region": "Quezon City",
+      "title": "January 7, 2027 - Quezon City (Pasong Tamo)",
+      "cities": [
+        "Quezon City"
+      ],
+      "windows": [
+        {
+          "label": "10:00 AM–3:00 PM",
+          "start": "2027-01-07T10:00:00+08:00",
+          "end": "2027-01-07T15:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 10:00AM AND 3:00PM",
+          "circuit": "PORTION OF CIRCUIT COMMONWEALTH 415COM",
+          "windows": [
+            {
+              "label": "10:00 AM–3:00 PM",
+              "start": "2027-01-07T10:00:00+08:00",
+              "end": "2027-01-07T15:00:00+08:00"
+            }
+          ],
+          "text": [
+            "Central Bank Employee (C.B.E) Townhomes."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Replacement of poles and line reconductoring works along Peso St. in Central Bank Employee (C.B.E) Townhomes, Bgy. Pasong Tamo, Quezon City.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-january-7-1",
+      "hash": "0e87bb8a3025",
+      "first_seen": "2027-01-02T04:34:43+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261231-7": {
+      "id": "meralco-maintenance-email-20261231-7",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2027-01-08",
+      "dates": [
+        "2027-01-08",
+        "2027-01-09"
+      ],
+      "region": "Quezon City",
+      "title": "January 8-9, 2027 - Quezon City (Bahay Toro)",
+      "cities": [
+        "Quezon City"
+      ],
+      "windows": [
+        {
+          "label": "11:00 PM Jan 8 – 4:00 AM Jan 9",
+          "start": "2027-01-08T20:00:00+08:00",
+          "end": "2027-01-09T04:00:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 11:00PM (FRI., 01/08/27) AND 4:00AM (SAT., 01/09/27)",
+          "circuit": "PORTION OF CIRCUIT BALINTAWAK 55E",
+          "windows": [
+            {
+              "label": "11:00 PM Jan 8 – 4:00 AM Jan 9",
+              "start": "2027-01-08T20:00:00+08:00",
+              "end": "2027-01-09T04:00:00+08:00"
+            }
+          ],
+          "text": [
+            "Portion of Spring Drive from Congressional Ave. to Road 20 including April, May, June, July, August, September, October, November, Simoy, Batis, Agueda, Araw, Dahon, Bayanihan, J. F. Kennedy, R. Kennedy, J. Kennedy and Pariñas Sts.; Senatorial, Autumn and Summer Drives."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [],
+        "towns": []
+      },
+      "reason": "Replacement of poles along Spring Drive in Bgy. Bahay Toro, Quezon City.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-january-8-1",
+      "hash": "0ad5ad52ccb2",
+      "first_seen": "2027-01-02T04:34:43+08:00",
+      "status": "listed",
+      "changes": []
+    },
+    "meralco-maintenance-email-20261231-1": {
+      "id": "meralco-maintenance-email-20261231-1",
+      "utility": "Meralco",
+      "type": "maintenance",
+      "date": "2027-01-09",
+      "dates": [
+        "2027-01-09"
+      ],
+      "region": "Laguna",
+      "title": "January 9, 2027 - Laguna (Liliw; Magdalena; Majayjay; Nagcarlan; Rizal; and Santa Cruz)",
+      "cities": [
+        "Laguna"
+      ],
+      "windows": [
+        {
+          "label": "5:30–5:59 AM",
+          "start": "2027-01-09T05:30:00+08:00",
+          "end": "2027-01-09T05:59:00+08:00"
+        },
+        {
+          "label": "6:01–6:30 PM",
+          "start": "2027-01-09T18:01:00+08:00",
+          "end": "2027-01-09T18:30:00+08:00"
+        }
+      ],
+      "time_unclear": false,
+      "areas": [
+        {
+          "when": "BETWEEN 5:30AM AND 5:59AM AND THEN BETWEEN 6:01PM AND 6:30PM",
+          "circuit": "THE WHOLE OF CIRCUIT BOTOCAN 41D",
+          "windows": [
+            {
+              "label": "5:30–5:59 AM",
+              "start": "2027-01-09T05:30:00+08:00",
+              "end": "2027-01-09T05:59:00+08:00"
+            },
+            {
+              "label": "6:01–6:30 PM",
+              "start": "2027-01-09T18:01:00+08:00",
+              "end": "2027-01-09T18:30:00+08:00"
+            }
+          ],
+          "text": [
+            "Portion of Majayjay – Lucban Road, Liliw – Magdalena Road, Liliw – Majayjay Road, Nagcarlan – Liliw Road, Nagcarlan – Rizal Road and Santa Cruz – Calumpang Road from Bgy. Ilayang Banga, Majayjay to and including portion of Bgys. Entablado, Laguan and Pook in Rizal; Bgys. Abo, Alibungbungan, Alumbrado, Balimbing, Balinacon, Bambang, Banago, Bangkuro, Banilad, Buboy, Buhanginan, Bukal, Cabuyew, Calumpang, Kanluran Kabubuhayan, Kanluran Lazaan, Maiit, Malaya, Malinao, Nagcalbang, Oples, Palayan, Palina, Sabang, San Francisco, Silangan Ilaya, Silangan Kabubuhayan, Silangan Lazaan, Silangan Napapatid, Sinipian, Sta. Lucia, Sulsugin, Talahib, Talangan, Taytay, Yukos and Town Proper in Nagcarlan; Bgys. Bongkol, Bubukal, Cabuyew, Calumpang, Ibabang Palina, Ibabang San Roque, Ibabang Sungi, Ibabang Taykin, Ilayang Palina, Ilayang San Roque, Ilayang Sungi, Ilayang Taykin, Kanlurang Bukal, Laguan, Luquin, Maslun, Mojon, Novaliches, Palayan, San Isidro, San Marcos (Oples), Silangang Bukal, Tuy-Baanan and Town Proper in Liliw; Bgys. Bukal, Coralao, Ibabang Banga, Ibabang Bayucain, Ilayang Banga, Malinao, May-It, Munting Kawayan, Olla, Oobi, Pangil, Panglan, San Isidro, San Roque, Sta. Catalina, Suba, Talortor and Town Proper in Majayjay; Bgys. Alipit, Baanan, Balanac, Bucal, Buenavista, Bungkol, Burlungan, Cigaras, Ibabang Butnong, Ilayang Butnong, Ilog, Malaking Ambling, Malinao, Munting Ambling, Sabang, Salasad, Tipunan and Town Proper in Magdalena; Bgys. Alipit, Bubukal, Labuin, Malinao, Oogong, San Jose and San Juan in Santa Cruz."
+          ]
+        }
+      ],
+      "places": {
+        "barangays": [
+          {
+            "name": "Entablado",
+            "town": "Rizal"
+          },
+          {
+            "name": "Laguan",
+            "town": "Rizal"
+          },
+          {
+            "name": "Pook",
+            "town": "Rizal"
+          },
+          {
+            "name": "Abo",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Alibungbungan",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Alumbrado",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Balimbing",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Balinacon",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Bambang",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Banago",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Bangkuro",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Banilad",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Buboy",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Buhanginan",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Bukal",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Cabuyew",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Calumpang",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Kanluran Kabubuhayan",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Kanluran Lazaan",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Maiit",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Malaya",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Malinao",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Nagcalbang",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Oples",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Palayan",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Palina",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Sabang",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "San Francisco",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Silangan Ilaya",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Silangan Kabubuhayan",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Silangan Lazaan",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Silangan Napapatid",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Sinipian",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Sta. Lucia",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Sulsugin",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Talahib",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Talangan",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Taytay",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Yukos",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Town Proper",
+            "town": "Nagcarlan"
+          },
+          {
+            "name": "Bongkol",
+            "town": "Liliw"
+          },
+          {
+            "name": "Bubukal",
+            "town": "Liliw"
+          },
+          {
+            "name": "Cabuyew",
+            "town": "Liliw"
+          },
+          {
+            "name": "Calumpang",
+            "town": "Liliw"
+          },
+          {
+            "name": "Ibabang Palina",
+            "town": "Liliw"
+          },
+          {
+            "name": "Ibabang San Roque",
+            "town": "Liliw"
+          },
+          {
+            "name": "Ibabang Sungi",
+            "town": "Liliw"
+          },
+          {
+            "name": "Ibabang Taykin",
+            "town": "Liliw"
+          },
+          {
+            "name": "Ilayang Palina",
+            "town": "Liliw"
+          },
+          {
+            "name": "Ilayang San Roque",
+            "town": "Liliw"
+          },
+          {
+            "name": "Ilayang Sungi",
+            "town": "Liliw"
+          },
+          {
+            "name": "Ilayang Taykin",
+            "town": "Liliw"
+          },
+          {
+            "name": "Kanlurang Bukal",
+            "town": "Liliw"
+          },
+          {
+            "name": "Laguan",
+            "town": "Liliw"
+          },
+          {
+            "name": "Luquin",
+            "town": "Liliw"
+          },
+          {
+            "name": "Maslun",
+            "town": "Liliw"
+          },
+          {
+            "name": "Mojon",
+            "town": "Liliw"
+          },
+          {
+            "name": "Novaliches",
+            "town": "Liliw"
+          },
+          {
+            "name": "Palayan",
+            "town": "Liliw"
+          },
+          {
+            "name": "San Isidro",
+            "town": "Liliw"
+          },
+          {
+            "name": "San Marcos (Oples)",
+            "town": "Liliw"
+          },
+          {
+            "name": "Silangang Bukal",
+            "town": "Liliw"
+          },
+          {
+            "name": "Tuy-Baanan",
+            "town": "Liliw"
+          },
+          {
+            "name": "Town Proper",
+            "town": "Liliw"
+          },
+          {
+            "name": "Bukal",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Coralao",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Ibabang Banga",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Ibabang Bayucain",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Ilayang Banga",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Malinao",
+            "town": "Majayjay"
+          },
+          {
+            "name": "May-It",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Munting Kawayan",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Olla",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Oobi",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Pangil",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Panglan",
+            "town": "Majayjay"
+          },
+          {
+            "name": "San Isidro",
+            "town": "Majayjay"
+          },
+          {
+            "name": "San Roque",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Sta. Catalina",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Suba",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Talortor",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Town Proper",
+            "town": "Majayjay"
+          },
+          {
+            "name": "Alipit",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Baanan",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Balanac",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Bucal",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Buenavista",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Bungkol",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Burlungan",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Cigaras",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Ibabang Butnong",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Ilayang Butnong",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Ilog",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Malaking Ambling",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Malinao",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Munting Ambling",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Sabang",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Salasad",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Tipunan",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Town Proper",
+            "town": "Magdalena"
+          },
+          {
+            "name": "Alipit",
+            "town": "Santa Cruz"
+          },
+          {
+            "name": "Bubukal",
+            "town": "Santa Cruz"
+          },
+          {
+            "name": "Labuin",
+            "town": "Santa Cruz"
+          },
+          {
+            "name": "Malinao",
+            "town": "Santa Cruz"
+          },
+          {
+            "name": "Oogong",
+            "town": "Santa Cruz"
+          },
+          {
+            "name": "San Jose",
+            "town": "Santa Cruz"
+          },
+          {
+            "name": "San Juan",
+            "town": "Santa Cruz"
+          }
+        ],
+        "towns": []
+      },
+      "reason": "Maintenance works inside Meralco - Botocan substation.",
+      "source_url": "https://www.meralco.com.ph/residential/outages-center/scheduled-service-maintenance#MaintenanceSchedule-schedules-january-9-1",
+      "hash": "13141dc2916f",
+      "first_seen": "2027-01-02T04:34:43+08:00",
+      "status": "listed",
+      "changes": []
     }
   }
 }
